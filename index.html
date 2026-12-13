@@ -14,12 +14,15 @@
       --muted: #556277;
       --navy: #142b4d;
       --accent: #1d63b8;
-      --accent-bright: #3b82f6;
-      --gold: #d97706;
+      --accent-bright: #2563eb;
+      --max-purple: #6d28d9;
+      --max-purple-hover: #5b21b6;
+      --green: #15803d;
       --border: #dde5f0;
       --radius: 14px;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
       color: var(--text);
@@ -37,6 +40,7 @@
       top: 0;
       z-index: 50;
       color: #fff;
+      backdrop-filter: blur(8px);
     }
     .nav-inner {
       display: flex;
@@ -68,13 +72,29 @@
     }
     .nav-links { display: flex; gap: 22px; font-size: 14px; color: #cbd5e1; }
     .nav-links a:hover { color: #fff; }
+    .nav-actions { display: flex; align-items: center; gap: 10px; }
+    .nav-max {
+      background: linear-gradient(135deg, #7c3aed, #5b21b6);
+      color: #fff;
+      padding: 8px 14px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .nav-max:hover { opacity: 0.92; }
     .nav-cta {
       background: #2563eb;
       color: #fff;
-      padding: 8px 16px;
+      border: none;
+      padding: 9px 18px;
       border-radius: 8px;
       font-size: 13.5px;
-      font-weight: 600;
+      font-weight: 700;
+      cursor: pointer;
+      font-family: inherit;
     }
     .nav-cta:hover { background: #1d4ed8; }
 
@@ -113,28 +133,50 @@
       margin-bottom: 24px;
       max-width: 620px;
     }
-    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 26px; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 26px; }
     .btn-primary {
       background: #2563eb;
       color: #fff;
-      padding: 12px 22px;
+      border: none;
+      padding: 12px 20px;
       border-radius: 10px;
-      font-weight: 600;
+      font-weight: 700;
       font-size: 14.5px;
       display: inline-flex;
       align-items: center;
       gap: 8px;
+      cursor: pointer;
+      font-family: inherit;
     }
     .btn-primary:hover { background: #1d4ed8; }
+    .btn-max {
+      background: linear-gradient(135deg, #7c3aed, #5b21b6);
+      color: #fff;
+      padding: 12px 20px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 14.5px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      box-shadow: 0 4px 14px rgba(124,58,237,0.35);
+    }
+    .btn-max:hover { opacity: 0.93; }
     .btn-outline {
       border: 1px solid rgba(255,255,255,0.28);
+      background: rgba(255,255,255,0.05);
       color: #f8fafc;
-      padding: 12px 20px;
+      padding: 12px 18px;
       border-radius: 10px;
       font-weight: 600;
       font-size: 14.5px;
+      cursor: pointer;
+      font-family: inherit;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
     }
-    .btn-outline:hover { background: rgba(255,255,255,0.08); }
+    .btn-outline:hover { background: rgba(255,255,255,0.12); }
 
     .permit-pills { display: flex; flex-wrap: wrap; gap: 8px; }
     .pill {
@@ -151,7 +193,6 @@
       border: 1px solid rgba(255,255,255,0.14);
       border-radius: var(--radius);
       padding: 24px;
-      backdrop-filter: blur(8px);
     }
     .hero-card h3 {
       font-size: 15px;
@@ -286,37 +327,184 @@
     }
     .read-btn:hover { background: #eaf2ff; }
 
-    /* Footer / Contact */
-    footer {
+    /* Dedicated Contacts Section */
+    .contacts-section {
       background: var(--bg);
-      color: #cbd5e1;
-      padding: 48px 0 36px;
+      color: #fff;
+      padding: 60px 0 40px;
     }
-    .footer-box {
+    .contacts-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 1fr;
+      gap: 28px;
+      align-items: start;
+    }
+    .contacts-section h2 { font-size: 28px; color: #fff; margin-bottom: 8px; }
+    .contacts-section p.sub { color: #94a3b8; font-size: 15px; margin-bottom: 24px; }
+
+    .contact-cards { display: flex; flex-direction: column; gap: 14px; }
+    .c-row {
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.13);
+      border-radius: 12px;
+      padding: 16px 18px;
       display: flex;
-      flex-wrap: wrap;
       justify-content: space-between;
       align-items: center;
-      gap: 24px;
-      padding-bottom: 26px;
-      border-bottom: 1px solid rgba(255,255,255,0.1);
+      gap: 12px;
+      flex-wrap: wrap;
     }
-    .footer-box h3 { color: #fff; font-size: 22px; margin-bottom: 6px; }
-    .contact-links { display: flex; flex-wrap: wrap; gap: 14px; }
-    .contact-chip {
-      background: rgba(255,255,255,0.08);
-      border: 1px solid rgba(255,255,255,0.16);
-      padding: 10px 18px;
-      border-radius: 10px;
-      color: #fff;
+    .c-info .c-lbl { font-size: 12px; color: #94a3b8; text-transform: uppercase; letter-spacing: 0.5px; }
+    .c-info .c-val { font-size: 16px; font-weight: 700; color: #fff; margin-top: 2px; }
+    .c-btns { display: flex; gap: 8px; flex-wrap: wrap; }
+    .sm-btn {
+      padding: 8px 14px;
+      border-radius: 8px;
+      font-size: 13px;
       font-weight: 600;
-      font-size: 14.5px;
+      border: 1px solid rgba(255,255,255,0.2);
+      background: rgba(255,255,255,0.08);
+      color: #fff;
+      cursor: pointer;
+      font-family: inherit;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
     }
-    .contact-chip:hover { background: rgba(37,99,235,0.45); }
-    .copy { margin-top: 20px; font-size: 12.5px; color: #64748b; }
+    .sm-btn:hover { background: rgba(255,255,255,0.18); }
+    .sm-btn.primary { background: #2563eb; border-color: #2563eb; }
+    .sm-btn.primary:hover { background: #1d4ed8; }
+    .sm-btn.max { background: linear-gradient(135deg, #7c3aed, #5b21b6); border-color: #7c3aed; }
+    .sm-btn.max:hover { opacity: 0.92; }
+
+    /* Quick Request Form Card */
+    .form-card {
+      background: #131f36;
+      border: 1px solid rgba(255,255,255,0.14);
+      border-radius: var(--radius);
+      padding: 24px;
+    }
+    .form-card h3 { font-size: 18px; color: #fff; margin-bottom: 6px; }
+    .form-card p { font-size: 13.5px; color: #94a3b8; margin-bottom: 16px; }
+    .field { margin-bottom: 12px; }
+    .field label { display: block; font-size: 12.5px; color: #cbd5e1; margin-bottom: 5px; font-weight: 600; }
+    .field input, .field select, .field textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: 8px;
+      border: 1px solid rgba(255,255,255,0.18);
+      background: rgba(11,18,32,0.8);
+      color: #fff;
+      font-size: 14px;
+      font-family: inherit;
+    }
+    .field textarea { resize: vertical; min-height: 76px; }
+    .form-actions { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 14px; }
+    .form-actions button { flex: 1; min-width: 170px; justify-content: center; }
+
+    .copy-footer {
+      margin-top: 36px;
+      padding-top: 20px;
+      border-top: 1px solid rgba(255,255,255,0.1);
+      font-size: 12.5px;
+      color: #64748b;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    /* Modal Popup for "Связаться" */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(6, 11, 22, 0.72);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 200;
+      padding: 16px;
+      backdrop-filter: blur(4px);
+    }
+    .modal-backdrop.active { display: flex; }
+    .modal-box {
+      background: #fff;
+      color: var(--text);
+      width: 100%;
+      max-width: 480px;
+      border-radius: 16px;
+      padding: 26px;
+      box-shadow: 0 20px 50px rgba(0,0,0,0.4);
+      position: relative;
+    }
+    .modal-close {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      border: none;
+      background: #f1f5f9;
+      color: #334155;
+      font-size: 18px;
+      cursor: pointer;
+    }
+    .modal-close:hover { background: #e2e8f0; }
+    .modal-box h3 { font-size: 21px; color: var(--navy); margin-bottom: 6px; }
+    .modal-box p.m-sub { font-size: 14px; color: var(--muted); margin-bottom: 18px; }
+    .m-list { display: flex; flex-direction: column; gap: 10px; }
+    .m-item {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      border-radius: 12px;
+      padding: 13px 15px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+    .m-item strong { display: block; font-size: 15px; color: var(--navy); }
+    .m-item span { font-size: 12.5px; color: var(--muted); }
+    .m-btn {
+      padding: 8px 14px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 700;
+      border: none;
+      cursor: pointer;
+      color: #fff;
+      background: #2563eb;
+      white-space: nowrap;
+      font-family: inherit;
+    }
+    .m-btn:hover { background: #1d4ed8; }
+    .m-btn.max { background: linear-gradient(135deg, #7c3aed, #5b21b6); }
+    .m-btn.gray { background: #e2e8f0; color: #1e293b; }
+    .m-btn.gray:hover { background: #cbd5e1; }
+
+    /* Toast notification */
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      background: #15803d;
+      color: #fff;
+      padding: 12px 18px;
+      border-radius: 10px;
+      font-size: 14px;
+      font-weight: 600;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.28);
+      opacity: 0;
+      transform: translateY(12px);
+      pointer-events: none;
+      transition: all 0.22s ease;
+      z-index: 300;
+    }
+    .toast.show { opacity: 1; transform: translateY(0); }
 
     @media (max-width: 820px) {
-      .hero-grid, .grid-2, .proj-grid { grid-template-columns: 1fr; }
+      .hero-grid, .grid-2, .proj-grid, .contacts-grid { grid-template-columns: 1fr; }
       .nav-links { display: none; }
       .hero h1 { font-size: 27px; }
     }
@@ -336,7 +524,10 @@
       <a href="#blog">Экспертный блог</a>
       <a href="#contacts">Контакты</a>
     </nav>
-    <a class="nav-cta" href="#contacts">Связаться</a>
+    <div class="nav-actions">
+      <a class="nav-max" href="https://web.max.ru/63103066" target="_blank" rel="noopener">MAX</a>
+      <button type="button" class="nav-cta" onclick="openContactModal()">Связаться</button>
+    </div>
   </div>
 </header>
 
@@ -350,8 +541,9 @@
         3 профильных высших образования (Техносферная безопасность, Юриспруденция, БЖД) и статус судебного эксперта по специальности 33.1.
       </p>
       <div class="hero-actions">
-        <a class="btn-primary" href="tel:+79398861606">+7 (939) 886-16-06</a>
-        <a class="btn-outline" href="/cdn-cgi/l/email-protection#b1c3c4d5d8daded7d7d7f1c8d0dfd5d4c99fc3c4"><span class="__cf_email__" data-cfemail="552720313c3e3a333333152c343b31302d7b2720">[email&#160;protected]</span></a>
+        <button type="button" class="btn-primary" onclick="openContactModal()">Связаться со мной</button>
+        <a class="btn-max" href="https://web.max.ru/63103066" target="_blank" rel="noopener">Написать в MAX</a>
+        <button type="button" class="btn-outline" onclick="copyEmail()">✉ <span class="js-email"></span> (скопировать)</button>
       </div>
       <div class="permit-pills">
         <span class="pill">Ростехнадзор А.1, Б.9.3, Б.9.4</span>
@@ -486,7 +678,7 @@
       <p class="blog-preview">
         Разбираем частую путаницу стройконтроля между зоной действия ФНП № 461, отменённым учётом ПС в Ростехнадзоре, Гостехнадзором и признаками ОПО по Приложению 1 к ФЗ № 116-ФЗ.
       </p>
-      <button class="read-btn" onclick="togglePost(this)">Читать разбор полностью</button>
+      <button type="button" class="read-btn" onclick="togglePost(this)">Читать разбор полностью</button>
       <div class="blog-full">
         <p><strong>Суть вопроса на площадке:</strong> субподрядчик выводит в зрительный зал или на отметку сцены электрические самоходные ножничные подъёмники с рабочей высотой 14–16 м и электродвигателем привода гидронасоса 3,3 кВт. Генподрядчик требует «уведомление о постановке на учёт в РТН и свидетельство ОПО».</p>
         <p><strong>Как по закону в 2026 году:</strong></p>
@@ -504,7 +696,7 @@
       <p class="blog-preview">
         С 1 марта 2027 г. вступает в силу новая ст. 8.1 Закона № 116-ФЗ об обязательной независимой оценке квалификации (НОК). Как совместить процедуры и легально сэкономить бюджет предприятия.
       </p>
-      <button class="read-btn" onclick="togglePost(this)">Читать разбор полностью</button>
+      <button type="button" class="read-btn" onclick="togglePost(this)">Читать разбор полностью</button>
       <div class="blog-full">
         <p><strong>Что меняется:</strong> Федеральный закон от 09.04.2026 № 94-ФЗ вводит с 01.03.2027 обязательную независимую оценку квалификации (НОК) для работников, осуществляющих сварочное производство и руководство сварочными работами на ОПО. До этой даты продолжает действовать привычная аттестация в системе СРО Ассоциация «НАКС».</p>
         <p><strong>Как оптимизировать затраты работодателя:</strong></p>
@@ -522,7 +714,7 @@
       <p class="blog-preview">
         Как аргументированно и со ссылками на конкретные пункты ППР № 1479 и Приказа Минтруда № 849н снимать устные требования, не основанные на законе.
       </p>
-      <button class="read-btn" onclick="togglePost(this)">Читать разбор полностью</button>
+      <button type="button" class="read-btn" onclick="togglePost(this)">Читать разбор полностью</button>
       <div class="blog-full">
         <p>На стройплощадках нередко встречаются устные требования представителей заказчика «запретить заводские вёдра ЛКМ по 20 л, разливать краску вручную в мелкие баночки и выбрасывать их каждый вечер в мусорный контейнер».</p>
         <p><strong>Открываем действующие НПА (ППР № 1479 в ред. ПП РФ № 90 и ПОТ № 849н):</strong></p>
@@ -534,31 +726,225 @@
   </div>
 </section>
 
-<footer id="contacts">
+<!-- ПОЛНОЦЕННЫЙ РАЗДЕЛ КОНТАКТОВ -->
+<section id="contacts" class="contacts-section">
   <div class="container">
-    <div class="footer-box">
+    <div class="contacts-grid">
       <div>
-        <h3>Готов обсудить вашу задачу по ОТ, ПБ и ОПО</h3>
-        <p>Удалённое ведение, разработка пакетов документации, сопровождение подрядчиков и экспертиза по всей России</p>
+        <h2>Контакты для связи</h2>
+        <p class="sub">Выберите удобный способ связи — отвечаю оперативно в мессенджере MAX, по электронной почте и телефону</p>
+
+        <div class="contact-cards">
+          <div class="c-row">
+            <div class="c-info">
+              <div class="c-lbl">Мессенджер MAX (быстрый чат)</div>
+              <div class="c-val">web.max.ru/63103066</div>
+            </div>
+            <div class="c-btns">
+              <a class="sm-btn max" href="https://web.max.ru/63103066" target="_blank" rel="noopener">Открыть чат в MAX</a>
+            </div>
+          </div>
+
+          <div class="c-row">
+            <div class="c-info">
+              <div class="c-lbl">Электронная почта (E-mail)</div>
+              <div class="c-val js-email"></div>
+            </div>
+            <div class="c-btns">
+              <button type="button" class="sm-btn primary" onclick="copyEmail()">Скопировать e-mail</button>
+              <button type="button" class="sm-btn" onclick="openMailClient()">Написать письмо</button>
+            </div>
+          </div>
+
+          <div class="c-row">
+            <div class="c-info">
+              <div class="c-lbl">Телефон для связи</div>
+              <div class="c-val">+7 (939) 886-16-06</div>
+            </div>
+            <div class="c-btns">
+              <a class="sm-btn primary" href="tel:+79398861606">Позвонить</a>
+              <button type="button" class="sm-btn" onclick="copyText('+79398861606', 'Номер +7 (939) 886-16-06 скопирован')">Скопировать</button>
+            </div>
+          </div>
+        </div>
       </div>
-      <div class="contact-links">
-        <a class="contact-chip" href="tel:+79398861606">Тел.: +7 (939) 886-16-06</a>
-        <a class="contact-chip" href="/cdn-cgi/l/email-protection#4c3e39282527232a2a2a0c352d22282934623e39"><span class="__cf_email__" data-cfemail="641611000d0f0b020202241d050a00011c4a1611">[email&#160;protected]</span></a>
+
+      <div class="form-card">
+        <h3>Быстрая заявка по вашей задаче</h3>
+        <p>Заполните 3 поля — текст заявки сразу скопируется для отправки в MAX или откроется в вашей почте</p>
+        <div class="field">
+          <label for="f-name">Ваше имя и компания</label>
+          <input id="f-name" type="text" placeholder="Например: Алексей, ООО «СтройМонтаж»" />
+        </div>
+        <div class="field">
+          <label for="f-contact">Ваш телефон или e-mail для ответа</label>
+          <input id="f-contact" type="text" placeholder="+7 (___) ___-__-__ или почта" />
+        </div>
+        <div class="field">
+          <label for="f-topic">Направление задачи</label>
+          <select id="f-topic">
+            <option value="Удалённый аутсорсинг ОТ, ПБ и экологии">Удалённый аутсорсинг ОТ, ПБ и экологии</option>
+            <option value="Сопровождение подрядчика КНР (документы RU/CN)">Сопровождение подрядчика КНР (документы RU/CN)</option>
+            <option value="Разработка СУОТ, ОПР, ППР на высоте / ОПО">Разработка СУОТ, ОПР, ППР на высоте / ОПО</option>
+            <option value="Аудит перед проверкой / Экспертиза п. 33.1">Аудит перед проверкой / Экспертиза п. 33.1</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="f-msg">Краткое описание (по желанию)</label>
+          <textarea id="f-msg" placeholder="Опишите объект, сроки или задачу..."></textarea>
+        </div>
+        <div class="form-actions">
+          <button type="button" class="btn-max" onclick="sendViaMax()" style="border:none;cursor:pointer;font-family:inherit;">Отправить в MAX</button>
+          <button type="button" class="btn-primary" onclick="sendViaEmail()">Отправить на E-mail</button>
+        </div>
       </div>
     </div>
-    <div class="copy">
-      © 2026 Рудиков Николай Николаевич · Ведущий специалист по ОТ, ПБ и промышленной безопасности · Судебный эксперт (п. 33.1)
+
+    <div class="copy-footer">
+      <div>© 2026 Рудиков Николай Николаевич · Ведущий специалист по ОТ, ПБ и промышленной безопасности · Судебный эксперт (п. 33.1)</div>
+      <div>Самозанятость (НПД) · ИП · Договор ГПХ · ТК РФ</div>
     </div>
   </div>
-</footer>
+</section>
 
-<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+<!-- ВСПЛЫВАЮЩЕЕ ОКНО ПРИ НАЖАТИИ «СВЯЗАТЬСЯ» -->
+<div id="contactModal" class="modal-backdrop" onclick="if(event.target===this)closeContactModal()">
+  <div class="modal-box">
+    <button type="button" class="modal-close" onclick="closeContactModal()">✕</button>
+    <h3>Связаться со мной</h3>
+    <p class="m-sub">Николай Рудиков — эксперт по ОТ, ПБ и промышленной безопасности</p>
+
+    <div class="m-list">
+      <div class="m-item">
+        <div>
+          <strong>Мессенджер MAX</strong>
+          <span>Личный чат: web.max.ru/63103066</span>
+        </div>
+        <a class="m-btn max" href="https://web.max.ru/63103066" target="_blank" rel="noopener">Написать в MAX</a>
+      </div>
+
+      <div class="m-item">
+        <div>
+          <strong class="js-email"></strong>
+          <span>Электронная почта для ТЗ и договоров</span>
+        </div>
+        <div style="display:flex;gap:6px;">
+          <button type="button" class="m-btn" onclick="copyEmail()">Скопировать</button>
+          <button type="button" class="m-btn gray" onclick="openMailClient()">Почта</button>
+        </div>
+      </div>
+
+      <div class="m-item">
+        <div>
+          <strong>+7 (939) 886-16-06</strong>
+          <span>Прямой телефон</span>
+        </div>
+        <div style="display:flex;gap:6px;">
+          <a class="m-btn" href="tel:+79398861606">Позвонить</a>
+          <button type="button" class="m-btn gray" onclick="copyText('+79398861606', 'Номер скопирован')">Копия</button>
+        </div>
+      </div>
+    </div>
+
+    <div style="margin-top:16px;text-align:center;">
+      <a href="#contacts" onclick="closeContactModal()" style="font-size:13.5px;color:#1d63b8;font-weight:600;">Перейти к форме быстрой заявки на странице ↓</a>
+    </div>
+  </div>
+</div>
+
+<div id="toast" class="toast">Скопировано!</div>
+
+<script>
+  // Собираем e-mail динамически, чтобы внешние прокси не скрывали его как [email protected]
+  const EMAIL_USER = 'rudikofff';
+  const EMAIL_HOST = 'yandex.ru';
+  const FULL_EMAIL = EMAIL_USER + '@' + EMAIL_HOST;
+
+  document.querySelectorAll('.js-email').forEach(function(el) {
+    el.textContent = FULL_EMAIL;
+  });
+
+  function showToast(msg) {
+    const t = document.getElementById('toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    clearTimeout(window._toastTimer);
+    window._toastTimer = setTimeout(function() {
+      t.classList.remove('show');
+    }, 2800);
+  }
+
+  function copyText(str, msg) {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(str).then(function() {
+        showToast('✓ ' + msg);
+      }).catch(function() {
+        fallbackCopy(str, msg);
+      });
+    } else {
+      fallbackCopy(str, msg);
+    }
+  }
+
+  function fallbackCopy(str, msg) {
+    const ta = document.createElement('textarea');
+    ta.value = str;
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); } catch (e) {}
+    document.body.removeChild(ta);
+    showToast('✓ ' + msg);
+  }
+
+  function copyEmail() {
+    copyText(FULL_EMAIL, 'E-mail скопирован: ' + FULL_EMAIL);
+  }
+
+  function openMailClient() {
+    window.location.href = 'mailto:' + FULL_EMAIL + '?subject=' + encodeURIComponent('Запрос по охране труда / ПБ / ОПО');
+  }
+
+  function openContactModal() {
+    document.getElementById('contactModal').classList.add('active');
+  }
+
+  function closeContactModal() {
+    document.getElementById('contactModal').classList.remove('active');
+  }
+
+  function buildFormText() {
+    const name = document.getElementById('f-name').value.trim() || 'Не указано';
+    const contact = document.getElementById('f-contact').value.trim() || 'Не указано';
+    const topic = document.getElementById('f-topic').value;
+    const msg = document.getElementById('f-msg').value.trim();
+    return 'Здравствуйте, Николай!\nЗаявка с сайта:\n• Имя / компания: ' + name +
+           '\n• Контакт для ответа: ' + contact +
+           '\n• Направление: ' + topic +
+           (msg ? '\n• Описание задачи: ' + msg : '');
+  }
+
+  function sendViaMax() {
+    const text = buildFormText();
+    copyText(text, 'Текст заявки скопирован — вставьте его в открывшемся чате MAX');
+    setTimeout(function() {
+      window.open('https://web.max.ru/63103066', '_blank', 'noopener');
+    }, 450);
+  }
+
+  function sendViaEmail() {
+    const topic = document.getElementById('f-topic').value;
+    const text = buildFormText();
+    copyText(text, 'Текст заявки скопирован и подготовлен для отправки на ' + FULL_EMAIL);
+    window.location.href = 'mailto:' + FULL_EMAIL +
+      '?subject=' + encodeURIComponent('Заявка с сайта: ' + topic) +
+      '&body=' + encodeURIComponent(text);
+  }
+
   function togglePost(btn) {
     const full = btn.nextElementSibling;
     const isOpen = full.classList.toggle('open');
     btn.textContent = isOpen ? 'Свернуть разбор' : 'Читать разбор полностью';
   }
 </script>
-<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a682dd1bbcb307e7',t:'MTc5Njk3NTA2Mg=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a682dd1bbcb307e7',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"1954b47c125f43f8b4338b3c4f804e4f","spa":2}' crossorigin="anonymous"></script>
 </body>
 </html>
