@@ -266,6 +266,118 @@
       left: 2px;
     }
 
+    /* LMS / Online Course Banner Section */
+    .lms-section { padding: 12px 0 56px; }
+    .lms-box {
+      background: linear-gradient(135deg, #0b1528 0%, #162f59 100%);
+      border: 1px solid rgba(59, 130, 246, 0.38);
+      border-radius: 18px;
+      padding: 34px;
+      color: #fff;
+      box-shadow: 0 16px 40px rgba(11, 18, 32, 0.16);
+      display: grid;
+      grid-template-columns: 1.35fr 1fr;
+      gap: 28px;
+      align-items: center;
+    }
+    .lms-badge {
+      display: inline-block;
+      background: rgba(37, 99, 235, 0.28);
+      border: 1px solid rgba(147, 197, 253, 0.45);
+      color: #bfdbfe;
+      font-size: 11.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      padding: 5px 11px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    .lms-box h2 {
+      font-size: 25px;
+      line-height: 1.26;
+      color: #fff;
+      margin-bottom: 12px;
+    }
+    .lms-box p.lms-desc {
+      color: #cbd5e1;
+      font-size: 14.8px;
+      margin-bottom: 18px;
+    }
+    .lms-chips {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 9px;
+      margin-bottom: 22px;
+    }
+    .lms-chip {
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px solid rgba(255, 255, 255, 0.13);
+      border-radius: 9px;
+      padding: 8px 11px;
+      font-size: 13px;
+      color: #e2e8f0;
+      font-weight: 500;
+    }
+    .lms-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+    .btn-lms-go {
+      background: linear-gradient(135deg, #2563eb, #1d4ed8);
+      color: #fff;
+      padding: 13px 22px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 14.5px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      box-shadow: 0 6px 18px rgba(37, 99, 235, 0.42);
+    }
+    .btn-lms-go:hover { background: #1d4ed8; }
+    .lms-panel {
+      background: rgba(11, 18, 32, 0.68);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 14px;
+      padding: 22px;
+    }
+    .lms-panel h3 {
+      font-size: 14px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: #93c5fd;
+      margin-bottom: 12px;
+    }
+    .lms-mod-list {
+      list-style: none;
+      margin-bottom: 16px;
+    }
+    .lms-mod-list li {
+      font-size: 13.2px;
+      color: #e2e8f0;
+      padding: 6px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .lms-mod-list li:last-child { border-bottom: none; }
+    .lms-mod-list span.tag-mini {
+      color: #93c5fd;
+      font-weight: 700;
+      white-space: nowrap;
+      font-size: 12px;
+    }
+    .lms-note {
+      font-size: 12.5px;
+      color: #94a3b8;
+      line-height: 1.45;
+      margin-bottom: 12px;
+    }
+
     /* Projects strip */
     .projects-wrap { background: #fff; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
     .proj-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
@@ -504,9 +616,10 @@
     .toast.show { opacity: 1; transform: translateY(0); }
 
     @media (max-width: 820px) {
-      .hero-grid, .grid-2, .proj-grid, .contacts-grid { grid-template-columns: 1fr; }
+      .hero-grid, .grid-2, .proj-grid, .contacts-grid, .lms-box, .lms-chips { grid-template-columns: 1fr; }
       .nav-links { display: none; }
       .hero h1 { font-size: 27px; }
+      .lms-box { padding: 24px 20px; }
     }
   </style>
 </head>
@@ -520,6 +633,7 @@
     </div>
     <nav class="nav-links">
       <a href="#services">Услуги B2B</a>
+      <a href="#lms">Онлайн-курс (СДО)</a>
       <a href="#projects">Кейсы и объекты</a>
       <a href="#blog">Экспертный блог</a>
       <a href="#contacts">Контакты</a>
@@ -543,6 +657,7 @@
       <div class="hero-actions">
         <button type="button" class="btn-primary" onclick="openContactModal()">Связаться со мной</button>
         <a class="btn-max" href="https://web.max.ru/63103066" target="_blank" rel="noopener">Написать в MAX</a>
+        <a class="btn-outline" href="#lms">Онлайн-курс ОТ (СДО)</a>
         <button type="button" class="btn-outline" onclick="copyEmail()">✉ <span class="js-email"></span> (скопировать)</button>
       </div>
       <div class="permit-pills">
@@ -631,6 +746,52 @@
           <li>Досудебные заключения специалиста и рецензии на экспертизы по п. 33.1</li>
           <li>Правовая экспертиза договоров подряда в части распределения ответственности по ОТ и ПБ</li>
         </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="lms" class="lms-section">
+  <div class="container">
+    <div class="lms-box">
+      <div>
+        <div class="lms-badge">СДО для клиентов и подрядчиков · ПП РФ № 2464</div>
+        <h2>Дистанционный курс и интерактивный тренажёр по охране труда</h2>
+        <p class="lms-desc">
+          Готовая онлайн-платформа на базе CoreApp для проведения вводного инструктажа, внутреннего обучения персонала работодателя (п. 65–66, п. 96 ПП РФ № 2464) и предэкзаменационной подготовки к ЕИСОТ со смартфона или ПК — с автоматической выгрузкой ведомости прохождения.
+        </p>
+        <div class="lms-chips">
+          <div class="lms-chip">✓ Программы А, Б и В (высота № 782н)</div>
+          <div class="lms-chip">✓ СИЗ по ЕТН (№ 766н / № 767н)</div>
+          <div class="lms-chip">✓ Тренажёр первой помощи (№ 220н)</div>
+          <div class="lms-chip">✓ Двуязычный модуль RU / CN (КНР)</div>
+        </div>
+        <div class="lms-actions">
+          <a class="btn-lms-go" href="https://coreapp.ai/app/player/lesson/6b209d57aedb300b6717e88b" target="_blank" rel="noopener">
+            Перейти к онлайн-курсу →
+          </a>
+          <button type="button" class="btn-outline" onclick="copyText('V5GH', 'Код быстрого входа V5GH скопирован (сайт urok.io)')">
+            Код урока: V5GH (копия)
+          </button>
+        </div>
+      </div>
+
+      <div class="lms-panel">
+        <h3>Программа онлайн-модулей</h3>
+        <ul class="lms-mod-list">
+          <li><span>1. Вводный модуль и права работника</span><span class="tag-mini">ТК РФ</span></li>
+          <li><span>2. СУОТ, СОУТ и оценка профрисков</span><span class="tag-mini">Прогр. А</span></li>
+          <li><span>3. Безопасные методы работ и СИЗ</span><span class="tag-mini">Прогр. Б</span></li>
+          <li><span>4. Кейс-тренажёр первой помощи</span><span class="tag-mini">№ 220н</span></li>
+          <li><span>5. Итоговая контрольная (10 вопросов)</span><span class="tag-mini">Тест</span></li>
+          <li><span>6. Работы на высоте + модуль RU/CN</span><span class="tag-mini">№ 782н</span></li>
+        </ul>
+        <div class="lms-note">
+          Для сотрудников заказчика вход <strong>без сложной регистрации</strong>: достаточно нажать «Войти без регистрации» и указать Фамилию и Имя для протокола учёта.
+        </div>
+        <button type="button" class="sm-btn primary" style="width:100%;justify-content:center;padding:10px 14px;" onclick="selectLmsTopic()">
+          Подключить курс для вашей компании ↓
+        </button>
       </div>
     </div>
   </div>
@@ -784,6 +945,7 @@
           <label for="f-topic">Направление задачи</label>
           <select id="f-topic">
             <option value="Удалённый аутсорсинг ОТ, ПБ и экологии">Удалённый аутсорсинг ОТ, ПБ и экологии</option>
+            <option value="Подключение онлайн-курса / внутреннее обучение ОТ (ПП РФ № 2464)">Подключение онлайн-курса / внутреннее обучение ОТ (ПП РФ № 2464)</option>
             <option value="Сопровождение подрядчика КНР (документы RU/CN)">Сопровождение подрядчика КНР (документы RU/CN)</option>
             <option value="Разработка СУОТ, ОПР, ППР на высоте / ОПО">Разработка СУОТ, ОПР, ППР на высоте / ОПО</option>
             <option value="Аудит перед проверкой / Экспертиза п. 33.1">Аудит перед проверкой / Экспертиза п. 33.1</option>
@@ -945,6 +1107,18 @@
     const isOpen = full.classList.toggle('open');
     btn.textContent = isOpen ? 'Свернуть разбор' : 'Читать разбор полностью';
   }
+
+  function selectLmsTopic() {
+    const sel = document.getElementById('f-topic');
+    if (sel) {
+      sel.value = 'Подключение онлайн-курса / внутреннее обучение ОТ (ПП РФ № 2464)';
+    }
+    const el = document.getElementById('contacts');
+    if (el) {
+      el.scrollIntoView({ behavior: 'smooth' });
+    }
+  }
 </script>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6a1ef476886f109',t:'MTc5NzMwMDg2NQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6a1ef476886f109',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"1954b47c125f43f8b4338b3c4f804e4f","spa":2}' crossorigin="anonymous"></script>
 </body>
 </html>
