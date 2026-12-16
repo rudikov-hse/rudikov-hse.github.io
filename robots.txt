@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /my-en.html
+
+Host: https://rudikov-hse.ru
+Sitemap: https://rudikov-hse.ru/sitemap.xml
