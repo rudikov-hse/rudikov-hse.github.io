@@ -12,6 +12,7 @@
   <link rel="me" href="https://dzen.ru/rudikov_hse" />
   <link rel="me" href="https://tenchat.ru/5345110" />
   <link rel="me" href="https://setka.ru/users/019d1de7-03dc-7181-83bc-577d7e5fa9d9" />
+  <link rel="me" href="https://ok.ru/profile/910601134072" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://rudikov-hse.ru/" />
   <meta property="og:title" content="Рудиков Николай Николаевич — Эксперт по охране труда, ПБ и ОПО" />
@@ -52,6 +53,7 @@
       "https://dzen.ru/rudikov_hse",
       "https://tenchat.ru/5345110",
       "https://setka.ru/users/019d1de7-03dc-7181-83bc-577d7e5fa9d9",
+      "https://ok.ru/profile/910601134072",
       "https://max.ru/u/f9LHodD0cOJn1wUfu-JrQL4ZayuokqPIDhYw40J_uacid8xKgyHHrLqVGoU"
     ]
   }
@@ -1220,7 +1222,17 @@
       el.scrollIntoView({ behavior: 'smooth' });
     }
   }
+
+  // Защита авторских разборов и текстов от копирования без ссылки на первоисточник (ст. 1270 ГК РФ)
+  document.addEventListener('copy', function(e) {
+    const sel = window.getSelection ? window.getSelection().toString() : '';
+    if (sel && sel.trim().length > 90 && e.clipboardData) {
+      const credit = '\n\n— Источник: Рудиков Николай Николаевич (ИП Рудиков Н.Н., ОГРНИП 326237500589229) — эксперт по охране труда, ПБ и ОПО. Официальный сайт: https://rudikov-hse.ru/ (копирование без активной ссылки запрещено, ст. 1270 ГК РФ).';
+      e.clipboardData.setData('text/plain', sel + credit);
+      e.preventDefault();
+    }
+  });
 </script>
-<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"1954b47c125f43f8b4338b3c4f804e4f","spa":2}' crossorigin="anonymous"></script>
-<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6bdbfc1ac97e921',t:'MTc5NzU5MjUxOQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6bdbfc1ac97e921',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6bdff106957e927',t:'MTc5NzU5NTExMw=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6bdff106957e927',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"1954b47c125f43f8b4338b3c4f804e4f","spa":2}' crossorigin="anonymous"></script>
+</body>
 </html>
