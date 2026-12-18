@@ -1057,7 +1057,7 @@
 
     <div class="copy-footer">
       <div>© 2026 Индивидуальный предприниматель Рудиков Николай Николаевич · Работа по всей России · Судебный эксперт (п. 33.1)</div>
-      <div>ИНН 263119657674 · ОГРНИП 326237500589229 · Адрес регистрации ИП: 354200, Краснодарский край, г. Сочи, ул. Изумрудная, д. 38, кв. 85 · Тел.: +7 (939) 886-16-06 · E-mail: <span class="js-email"></span></div>
+      <div>ИНН 263119657674 · ОГРНИП 326237500589229 · <!--noindex-->Адрес регистрации ИП: <span class="js-reg-addr"></span> · <!--/noindex-->Тел.: +7 (939) 886-16-06 · E-mail: <span class="js-email"></span></div>
     </div>
   </div>
 </section>
@@ -1117,6 +1117,11 @@
 
   document.querySelectorAll('.js-email').forEach(function(el) {
     el.textContent = FULL_EMAIL;
+  });
+
+  const REG_ADDR_CODES = [51,53,52,50,48,48,44,32,1050,1088,1072,1089,1085,1086,1076,1072,1088,1089,1082,1080,1081,32,1082,1088,1072,1081,44,32,1075,46,32,1057,1086,1095,1080,44,32,1091,1083,46,32,1048,1079,1091,1084,1088,1091,1076,1085,1072,1103,44,32,1076,46,32,51,56,44,32,1082,1074,46,32,56,53];
+  document.querySelectorAll('.js-reg-addr').forEach(function(el) {
+    el.textContent = String.fromCharCode.apply(null, REG_ADDR_CODES);
   });
 
   function showToast(msg) {
@@ -1217,5 +1222,5 @@
   }
 </script>
 <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"1954b47c125f43f8b4338b3c4f804e4f","spa":2}' crossorigin="anonymous"></script>
-<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6bd3d0d1c23f112',t:'MTc5NzU4NzE2Ng=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6bd3d0d1c23f112',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6bdbfc1ac97e921',t:'MTc5NzU5MjUxOQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6bdbfc1ac97e921',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
 </html>
