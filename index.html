@@ -822,47 +822,87 @@
   <div class="container">
     <div class="lms-box">
       <div>
-        <div class="lms-badge">СДО для клиентов и подрядчиков · ПП РФ № 2464</div>
-        <h2>Дистанционный курс и интерактивный тренажёр по охране труда</h2>
+        <div class="lms-badge">Авторские цифровые продукты ИП Рудикова Н.Н. · Демо + PRO</div>
+        <h2>Онлайн-курс по охране труда и голосовой тренажёр HSE English</h2>
         <p class="lms-desc">
-          Готовая онлайн-платформа на базе CoreApp для проведения вводного инструктажа, внутреннего обучения персонала работодателя (п. 65–66, п. 96 ПП РФ № 2464) и предэкзаменационной подготовки к ЕИСОТ со смартфона или ПК — с автоматической выгрузкой ведомости прохождения.
+          Интерактивная онлайн-платформа для предэкзаменационной подготовки специалистов к ЕИСОТ, работы на международных проектах (EPC / ОПО) и проведения внутреннего обучения персонала комиссией работодателя (п. 46, 59, 68, 96 ПП РФ № 2464) с автоматической выгрузкой ведомостей.
         </p>
         <div class="lms-chips">
-          <div class="lms-chip">✓ Программы А, Б и В (высота № 782н)</div>
-          <div class="lms-chip">✓ СИЗ по ЕТН (№ 766н / № 767н)</div>
-          <div class="lms-chip">✓ Тренажёр первой помощи (№ 220н)</div>
-          <div class="lms-chip">✓ Международные модули RU / CN / EN</div>
+          <div class="lms-chip">✓ Программы А, Б и высота (№ 782н)</div>
+          <div class="lms-chip">✓ СИЗ по ЕТН и первая помощь (№ 220н)</div>
+          <div class="lms-chip">✓ Тренажёр HSE English (168 фраз)</div>
+          <div class="lms-chip">✓ Оплата по СБП / карте или счёту ИП</div>
         </div>
         <div class="lms-actions">
-          <a class="btn-lms-go" href="https://coreapp.ai/app/player/lesson/6b209d57aedb300b6717e88b" target="_blank" rel="noopener">
-            Перейти к онлайн-курсу →
-          </a>
-          <a class="btn-lms-en" href="./hse-english.html">
-            🌐 Тренажёр HSE English (RU/EN) →
-          </a>
-          <button type="button" class="btn-outline" onclick="copyText('V5GH', 'Код быстрого входа V5GH скопирован (сайт urok.io)')">
-            Код урока: V5GH (копия)
+          <button type="button" class="btn-lms-go" style="border:none;cursor:pointer;font-family:inherit;" onclick="openBuyModal('bundle')">
+            💳 Купить полный доступ (от 1 490 ₽) →
           </button>
+          <a class="btn-lms-en" href="./hse-english.html">
+            🌐 Тренажёр HSE English (Бесплатное Демо) →
+          </a>
         </div>
       </div>
 
       <div class="lms-panel">
-        <h3>Программа онлайн-модулей</h3>
+        <h3>Состав модулей платформы</h3>
         <ul class="lms-mod-list">
-          <li><span>1. Вводный модуль и права работника</span><span class="tag-mini">ТК РФ</span></li>
+          <li><span>1. Вводный модуль + Stop Work (21)</span><span class="tag-mini" style="background:rgba(16,185,129,0.25);color:#6ee7b7;">Демо 0 ₽</span></li>
           <li><span>2. СУОТ, СОУТ и оценка профрисков</span><span class="tag-mini">Прогр. А</span></li>
           <li><span>3. Безопасные методы работ и СИЗ</span><span class="tag-mini">Прогр. Б</span></li>
           <li><span>4. Кейс-тренажёр первой помощи</span><span class="tag-mini">№ 220н</span></li>
-          <li><span>5. Итоговая контрольная (10 вопросов)</span><span class="tag-mini">Тест</span></li>
+          <li><span>5. Итоговая контрольная (ЕИСОТ)</span><span class="tag-mini">Тест</span></li>
           <li><span>6. Работы на высоте + модуль RU/CN</span><span class="tag-mini">№ 782н</span></li>
-          <li><span>7. Голосовой тренажёр HSE English (168)</span><span class="tag-mini">EPC / EN</span></li>
+          <li><span>7. Полный тренажёр HSE English (168)</span><span class="tag-mini">PRO / EN</span></li>
         </ul>
         <div class="lms-note">
-          Для сотрудников заказчика вход <strong>без сложной регистрации</strong>: достаточно нажать «Войти без регистрации» и указать Фамилию и Имя для протокола учёта.
+          Физлицам направляется электронный чек (54-ФЗ) и персональный ключ; юрлицам и ИП — <strong>официальный счёт и закрывающий Акт</strong> без онлайн-кассы.
         </div>
-        <button type="button" class="sm-btn primary" style="width:100%;justify-content:center;padding:10px 14px;" onclick="selectLmsTopic()">
-          Подключить курс для вашей компании ↓
+        <button type="button" class="sm-btn primary" style="width:100%;justify-content:center;padding:10px 14px;" onclick="openBuyModal('corp')">
+          🏢 Запросить корпоративный счёт (19 900 ₽ / год) →
         </button>
+      </div>
+    </div>
+
+    <!-- ТАРИФНАЯ СЕТКА (ДЛЯ ПОКУПАТЕЛЕЙ И МОДЕРАЦИИ ПЛАТЁЖНЫХ СИСТЕМ) -->
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(235px,1fr));gap:16px;margin-top:18px;">
+      <div class="card" style="display:flex;flex-direction:column;justify-content:space-between;border-top:3px solid #0d9488;">
+        <div>
+          <span class="card-tag" style="background:#ccfbf1;color:#0f766e;">Бессрочный PRO-ключ</span>
+          <h3>Тренажёр HSE English PRO</h3>
+          <div style="font-size:26px;font-weight:800;color:#0f1f3a;margin:6px 0 10px;">1 490 ₽ <span style="font-size:13px;color:#64748b;font-weight:500;">навсегда</span></div>
+          <p style="font-size:13.8px;">Все 168 голосовых карточек EPC/ОПО, 8 спецразделов, конструктор замечаний прорабу и 5 ролевых споров на стройке.</p>
+        </div>
+        <button type="button" class="btn-primary" style="width:100%;justify-content:center;padding:11px;" onclick="openBuyModal('hse')">Купить PRO-ключ →</button>
+      </div>
+
+      <div class="card" style="display:flex;flex-direction:column;justify-content:space-between;border-top:3px solid #2563eb;">
+        <div>
+          <span class="card-tag">Онлайн-практикум CoreApp</span>
+          <h3>Курс и тренажёр по ОТ</h3>
+          <div style="font-size:26px;font-weight:800;color:#0f1f3a;margin:6px 0 10px;">1 990 ₽ <span style="font-size:13px;color:#64748b;font-weight:500;">/ 90 дней</span></div>
+          <p style="font-size:13.8px;">Индивидуальный доступ ко всем 6 модулям (СУОТ, ОПР, СИЗ по ЕТН, первая помощь, высота № 782н и тесты к ЕИСОТ).</p>
+        </div>
+        <button type="button" class="btn-primary" style="width:100%;justify-content:center;padding:11px;" onclick="openBuyModal('course')">Купить доступ к курсу →</button>
+      </div>
+
+      <div class="card" style="display:flex;flex-direction:column;justify-content:space-between;border:2px solid #f59e0b;background:linear-gradient(180deg,#fffbeb 0%,#ffffff 45%);">
+        <div>
+          <span class="card-tag" style="background:#fef3c7;color:#b45309;">★ Хит · Выгода 580 ₽</span>
+          <h3>Комплект «Курс ОТ + English PRO»</h3>
+          <div style="font-size:26px;font-weight:800;color:#0f1f3a;margin:6px 0 10px;">2 900 ₽ <span style="font-size:13px;color:#94a3b8;text-decoration:line-through;font-weight:600;">3 480 ₽</span></div>
+          <p style="font-size:13.8px;">Полный практикум по охране труда на CoreApp + бессрочный PRO-ключ к голосовому тренажёру HSE English Standard.</p>
+        </div>
+        <button type="button" class="btn-primary" style="width:100%;justify-content:center;padding:11px;background:linear-gradient(135deg,#d97706,#b45309);border:none;" onclick="openBuyModal('bundle')">Взять комплект за 2 900 ₽ →</button>
+      </div>
+
+      <div class="card" style="display:flex;flex-direction:column;justify-content:space-between;border-top:3px solid #0f1f3a;">
+        <div>
+          <span class="card-tag" style="background:#e2e8f0;color:#0f172a;">Для юрлиц и ИП · Безнал</span>
+          <h3>Корпоративный доступ B2B</h3>
+          <div style="font-size:26px;font-weight:800;color:#0f1f3a;margin:6px 0 10px;">19 900 ₽ <span style="font-size:13px;color:#64748b;font-weight:500;">/ год</span></div>
+          <p style="font-size:13.8px;">Подключение до 50 сотрудников (внутреннее обучение по ПП РФ № 2464 + ведомости + тренажёры RU/CN/EN + Акт от ИП).</p>
+        </div>
+        <button type="button" class="btn-primary" style="width:100%;justify-content:center;padding:11px;background:#0f1f3a;" onclick="openBuyModal('corp')">Выставить счёт компании →</button>
       </div>
     </div>
   </div>
@@ -1058,11 +1098,50 @@
     </div>
 
     <div class="copy-footer">
-      <div>© 2026 Индивидуальный предприниматель Рудиков Николай Николаевич · Работа по всей России · Судебный эксперт (п. 33.1)</div>
+      <div>© 2026 Индивидуальный предприниматель Рудиков Николай Николаевич · Работа по всей России · Судебный эксперт (п. 33.1) · <a href="./oferta.html" style="color:#93c5fd;text-decoration:underline;">Публичная оферта</a></div>
       <div>ИНН 263119657674 · ОГРНИП 326237500589229 · <!--noindex-->Адрес регистрации ИП: <span class="js-reg-addr"></span> · <!--/noindex-->Тел.: +7 (939) 886-16-06 · E-mail: <span class="js-email"></span></div>
     </div>
   </div>
 </section>
+
+<!-- МОДАЛЬНОЕ ОКНО ПОКУПКИ ДОСТУПА К КУРСУ / ТРЕНАЖЁРУ -->
+<div id="buyModal" class="modal-backdrop" onclick="if(event.target===this)closeBuyModal()">
+  <div class="modal-box" style="max-width:500px;">
+    <button type="button" class="modal-close" onclick="closeBuyModal()">✕</button>
+    <div style="font-size:11.5px;font-weight:700;color:#2563eb;text-transform:uppercase;letter-spacing:0.5px;margin-bottom:4px;">Цифровая платформа ИП Рудикова Н.Н.</div>
+    <h3 id="buyModalTitle" style="margin-bottom:4px;">Оформление доступа</h3>
+    <p class="m-sub" id="buyModalDesc" style="margin-bottom:12px;"></p>
+
+    <div style="margin-bottom:12px;">
+      <label style="display:block;font-size:12.5px;font-weight:700;color:#334155;margin-bottom:5px;">Выберите тариф:</label>
+      <select id="buyPlanSelect" onchange="updateBuyModalUI()" style="width:100%;padding:10px 12px;border-radius:10px;border:1.5px solid #cbd5e1;font-size:14px;font-weight:700;color:#0f172a;background:#f8fafc;">
+        <option value="hse">Тренажёр HSE English PRO (168 фраз навсегда) — 1 490 ₽</option>
+        <option value="course">Онлайн-практикум по ОТ на CoreApp (90 дней) — 1 990 ₽</option>
+        <option value="bundle">Комплект «Курс ОТ + HSE English PRO» — 2 900 ₽</option>
+        <option value="corp">Корпоративный доступ до 50 чел. (счёт ИП) — 19 900 ₽ / год</option>
+      </select>
+    </div>
+
+    <div id="buyDirectWrap" style="display:none;margin-bottom:12px;">
+      <a id="buyDirectLink" href="#" target="_blank" rel="noopener" class="btn-primary" style="width:100%;justify-content:center;padding:13px;font-size:15px;text-decoration:none;background:linear-gradient(135deg,#059669,#047857);">
+        💳 Перейти к онлайн-оплате (СБП / Карта РФ, чек 54-ФЗ) →
+      </a>
+    </div>
+
+    <div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:13px;margin-bottom:12px;">
+      <label id="buyInputLbl" style="display:block;font-size:12.5px;font-weight:700;color:#334155;margin-bottom:6px;">Ваш контакт (куда направить платёжную ссылку СБП / счёт и ключ доступа):</label>
+      <input id="buyContactInp" type="text" placeholder="Телефон, E-mail или ИНН организации" style="width:100%;padding:10px 12px;border-radius:9px;border:1px solid #cbd5e1;font-size:14px;margin-bottom:10px;" />
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
+        <button type="button" class="btn-max" onclick="submitBuyOrder('max')" style="border:none;cursor:pointer;font-family:inherit;justify-content:center;padding:11px;font-size:13.5px;">💬 Получить в MAX</button>
+        <button type="button" class="btn-primary" onclick="submitBuyOrder('mail')" style="justify-content:center;padding:11px;font-size:13.5px;">✉️ На E-mail</button>
+      </div>
+    </div>
+
+    <div style="font-size:12px;color:#64748b;text-align:center;">
+      Уже есть PRO-ключ тренажёра? <a href="./hse-english.html" style="color:#1d4ed8;font-weight:700;">Ввести ключ в тренажёре →</a> · <a href="./oferta.html" style="color:#64748b;text-decoration:underline;">Публичная оферта</a>
+    </div>
+  </div>
+</div>
 
 <!-- ВСПЛЫВАЮЩЕЕ ОКНО ПРИ НАЖАТИИ «СВЯЗАТЬСЯ» -->
 <div id="contactModal" class="modal-backdrop" onclick="if(event.target===this)closeContactModal()">
@@ -1213,13 +1292,79 @@
   }
 
   function selectLmsTopic() {
-    const sel = document.getElementById('f-topic');
-    if (sel) {
-      sel.value = 'Подключение онлайн-курса / внутреннее обучение ОТ (ПП РФ № 2464)';
+    openBuyModal('corp');
+  }
+
+  // Платёжные ссылки Робокассы / Продамуса / Кассы CoreApp (вставьте при подключении для автооплаты в 1 клик)
+  const PAY_LINKS = {
+    hse: '',
+    course: '',
+    bundle: ''
+  };
+
+  const BUY_PLANS_META = {
+    hse: {
+      title: 'Тренажёр HSE English PRO — 1 490 ₽',
+      desc: 'Разовый платёж · бессрочный персональный PRO-ключ ко всем 168 терминам, 8 разделам ОПО/EPC и 5 кейсам + электронный чек 54-ФЗ.'
+    },
+    course: {
+      title: 'Онлайн-практикум по ОТ (CoreApp) — 1 990 ₽',
+      desc: 'Индивидуальный доступ на 90 дней ко всем 6 модулям (СУОТ, ОПР, СИЗ по ЕТН, первая помощь, высота № 782н и контрольные тесты к ЕИСОТ).'
+    },
+    bundle: {
+      title: 'Комплект «Курс ОТ + HSE English PRO» — 2 900 ₽',
+      desc: 'Максимальная выгода (экономия 580 ₽): полный курс ОТ на CoreApp (90 дней) + бессрочный PRO-ключ к голосовому тренажёру HSE English.'
+    },
+    corp: {
+      title: 'Корпоративный доступ B2B — 19 900 ₽ / год',
+      desc: 'Оплата по безналичному счёту от ИП Рудикова Н.Н. (без НДС, без онлайн-кассы по п. 9 ст. 2 54-ФЗ): до 50 сотрудников + ведомости + закрывающий Акт.'
     }
-    const el = document.getElementById('contacts');
-    if (el) {
-      el.scrollIntoView({ behavior: 'smooth' });
+  };
+
+  function openBuyModal(planKey) {
+    const sel = document.getElementById('buyPlanSelect');
+    if (sel && BUY_PLANS_META[planKey]) sel.value = planKey;
+    updateBuyModalUI();
+    document.getElementById('buyModal').classList.add('active');
+  }
+
+  function closeBuyModal() {
+    document.getElementById('buyModal').classList.remove('active');
+  }
+
+  function updateBuyModalUI() {
+    const key = document.getElementById('buyPlanSelect').value || 'bundle';
+    const meta = BUY_PLANS_META[key] || BUY_PLANS_META.bundle;
+    document.getElementById('buyModalTitle').textContent = meta.title;
+    document.getElementById('buyModalDesc').textContent = meta.desc;
+    const directWrap = document.getElementById('buyDirectWrap');
+    const directLink = document.getElementById('buyDirectLink');
+    if (PAY_LINKS[key]) {
+      directWrap.style.display = 'block';
+      directLink.href = PAY_LINKS[key];
+    } else {
+      directWrap.style.display = 'none';
+    }
+    document.getElementById('buyInputLbl').textContent = key === 'corp'
+      ? 'Укажите название организации / ИНН и контакт для выставления счёта ИП:'
+      : 'Ваш телефон или E-mail (куда прислать ссылку СБП с чеком и ключ доступа):';
+  }
+
+  function submitBuyOrder(channel) {
+    const key = document.getElementById('buyPlanSelect').value || 'bundle';
+    const meta = BUY_PLANS_META[key] || BUY_PLANS_META.bundle;
+    const cnt = (document.getElementById('buyContactInp').value || '').trim() || 'укажу в сообщении';
+    const text = 'Здравствуйте, Николай!\nЗаказ платного доступа с сайта rudikov-hse.ru:\n• Выбранный тариф: ' + meta.title + '\n• Контакт / реквизиты: ' + cnt;
+    if (channel === 'max') {
+      copyText(text, 'Заказ скопирован — вставьте его в открывшемся чате MAX');
+      setTimeout(function() {
+        window.open('https://max.ru/u/f9LHodD0cOJn1wUfu-JrQL4ZayuokqPIDhYw40J_uacid8xKgyHHrLqVGoU', '_blank', 'noopener');
+      }, 450);
+    } else {
+      copyText(text, 'Заказ скопирован и открыт в почтовом клиенте');
+      window.location.href = 'mailto:' + FULL_EMAIL +
+        '?subject=' + encodeURIComponent('Покупка доступа: ' + meta.title) +
+        '&body=' + encodeURIComponent(text);
     }
   }
 
@@ -1233,6 +1378,6 @@
     }
   });
 </script>
-<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6bdff106957e927',t:'MTc5NzU5NTExMw=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6bdff106957e927',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"1954b47c125f43f8b4338b3c4f804e4f","spa":2}' crossorigin="anonymous"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"1954b47c125f43f8b4338b3c4f804e4f","spa":2}' crossorigin="anonymous"></script>
 </body>
 </html>
