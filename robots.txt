@@ -1,6 +1,5 @@
 User-agent: *
 Allow: /
-Disallow: /my-en.html
-
-Host: https://rudikov-hse.ru
+Disallow: /oferta.html
+Disallow: /privacy.html
 Sitemap: https://rudikov-hse.ru/sitemap.xml
