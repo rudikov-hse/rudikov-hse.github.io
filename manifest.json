@@ -1,0 +1,43 @@
+{
+  "name": "Rudikov HSE — Тренажёры ЕИСОТ, ЭБ, Промбезопасность и HSE English",
+  "short_name": "Rudikov HSE",
+  "description": "Офлайн-тренажёры подготовки к ЕИСОТ Минтруда РФ, ЕПТ Ростехнадзора (Электробезопасность II–V гр. и Промышленная безопасность А.1/Б) и HSE English PRO.",
+  "start_url": "./eisot.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0b192c",
+  "theme_color": "#0b192c",
+  "lang": "ru-RU",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "ЕИСОТ + Электробезопасность",
+      "short_name": "ЕИСОТ / ЭБ",
+      "url": "./eisot.html"
+    },
+    {
+      "name": "Промбезопасность РТН",
+      "short_name": "Промбез РТН",
+      "url": "./prombez.html"
+    },
+    {
+      "name": "HSE English PRO",
+      "short_name": "HSE English",
+      "url": "./hse-english.html"
+    }
+  ]
+}

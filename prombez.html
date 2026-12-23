@@ -1,0 +1,1257 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Тренажёр Промышленная безопасность ЕПТ Ростехнадзора 2026–2027 (А.1, Б.9, Б.8, Б.7, Б.1/Б.2) онлайн | ИП Рудиков Н.Н.</title>
+<meta name="description" content="Онлайн-тренажёр подготовки к аттестации в ЕПТ Ростехнадзора по промышленной безопасности (Приказ РТН № 285, ПП РФ № 13 в ред. 2026 г.): билеты 20 вопросов на 20 минут, порог 90% (18 из 20). Области А.1, Б.9.3/Б.9.4 (ПС), Б.8 (давление), Б.7 (газ), Б.1.11/Б.1/Б.2 с ответами и НПА.">
+<link rel="canonical" href="https://rudikov-hse.ru/prombez.html">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="120x120" href="/favicon.png">
+<link rel="shortcut icon" href="/favicon.ico">
+<link rel="manifest" href="./manifest.json">
+<meta name="theme-color" content="#0b192c">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Rudikov HSE">
+<link rel="apple-touch-icon" href="./icon-192.png">
+<script src="./pay-config.js"></script>
+<meta property="og:type" content="website">
+<meta property="og:title" content="Тренажёр ЕПТ Ростехнадзора — Промышленная безопасность 2026 (А.1, Б.9, Б.8, Б.7, Б.1/Б.2)">
+<meta property="og:description" content="Реальный формат ЕПТ Ростехнадзора: 20 вопросов за 20 минут (не более 2 ошибок — 18/20), умный поиск-шпаргалка с разбором ФНП и именная ведомость А4.">
+<meta property="og:url" content="https://rudikov-hse.ru/prombez.html">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Тренажёр ЕПТ Ростехнадзора — Промышленная безопасность (А.1, Б.9, Б.8, Б.7, Б.1/Б.2)",
+  "url": "https://rudikov-hse.ru/prombez.html",
+  "applicationCategory": "EducationalApplication",
+  "operatingSystem": "All",
+  "author": {
+    "@type": "Person",
+    "name": "Рудиков Николай Николаевич",
+    "url": "https://rudikov-hse.ru/"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "1990",
+    "priceCurrency": "RUB"
+  }
+}
+</script>
+<style>
+  :root {
+    --navy: #0f172a;
+    --navy-2: #11324d;
+    --teal: #0f766e;
+    --teal-light: #0d9488;
+    --blue: #1d4ed8;
+    --green: #059669;
+    --amber: #d97706;
+    --red: #dc2626;
+    --bg: #f1f5f9;
+    --card: #ffffff;
+    --text: #0f172a;
+    --muted: #64748b;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+    padding-bottom: 84px;
+  }
+  .topbar {
+    background: linear-gradient(135deg, #091526 0%, #0f3d3e 100%);
+    color: #fff;
+    position: sticky;
+    top: 0;
+    z-index: 90;
+    box-shadow: 0 4px 18px rgba(9, 21, 38, 0.28);
+  }
+  .topbar-inner {
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 11px 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .brand-wrap { display: flex; align-items: center; gap: 11px; }
+  .brand-logo {
+    width: 38px; height: 38px; border-radius: 10px;
+    background: linear-gradient(135deg, #0d9488, #f59e0b);
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 900; font-size: 13px; color: #fff; flex-shrink: 0;
+  }
+  .brand-title { font-size: 15px; font-weight: 800; line-height: 1.2; }
+  .brand-sub { font-size: 11.5px; color: #99f6e4; }
+  .top-actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .top-link {
+    color: #cbd5e1; text-decoration: none; font-size: 12.5px; font-weight: 600;
+    padding: 6px 10px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.18);
+  }
+  .top-link:hover { background: rgba(255,255,255,0.1); color: #fff; }
+  .pro-pill {
+    border: none; cursor: pointer; font-family: inherit;
+    padding: 7px 13px; border-radius: 999px; font-size: 12.5px; font-weight: 800;
+    background: linear-gradient(135deg, #f59e0b, #d97706); color: #fff;
+    box-shadow: 0 3px 10px rgba(245, 158, 11, 0.35);
+  }
+  .pro-pill.unlocked {
+    background: linear-gradient(135deg, #10b981, #059669);
+    box-shadow: 0 3px 10px rgba(16, 185, 129, 0.35);
+  }
+
+  .container { max-width: 1080px; margin: 0 auto; padding: 16px 16px 32px; }
+
+  .tabs-desk {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+    background: #e2e8f0;
+    padding: 6px;
+    border-radius: 14px;
+    margin-bottom: 16px;
+  }
+  .tab-btn {
+    border: none; background: transparent; padding: 10px; border-radius: 10px;
+    font-family: inherit; font-size: 13.5px; font-weight: 800; color: #334155;
+    cursor: pointer; transition: all 0.16s;
+  }
+  .tab-btn.active {
+    background: #fff; color: var(--navy);
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.08);
+  }
+  @media (max-width: 720px) { .tabs-desk { display: none; } }
+
+  .card {
+    background: var(--card);
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    padding: 22px;
+    box-shadow: 0 6px 22px rgba(15, 23, 42, 0.04);
+    margin-bottom: 16px;
+  }
+  @media (max-width: 600px) { .card { padding: 16px; } }
+
+  .hero-banner {
+    background: linear-gradient(135deg, #091526 0%, #0f4c5c 60%, #0f766e 100%);
+    color: #fff;
+    border-radius: 16px;
+    padding: 20px 24px;
+    margin-bottom: 16px;
+  }
+  .hero-banner h1 { margin: 0 0 6px; font-size: 20.5px; line-height: 1.28; }
+  .hero-banner p { margin: 0; font-size: 13.5px; color: #e2e8f0; max-width: 840px; }
+  .stat-badges { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 11px; }
+  .s-badge {
+    background: rgba(255,255,255,0.14);
+    border: 1px solid rgba(255,255,255,0.22);
+    border-radius: 8px;
+    padding: 4px 10px;
+    font-size: 12px;
+    font-weight: 700;
+    color: #fff;
+  }
+
+  .prog-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(305px, 1fr));
+    gap: 14px;
+  }
+  .prog-card {
+    border: 1.5px solid #e2e8f0;
+    border-radius: 14px;
+    padding: 16px;
+    background: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: border-color 0.16s, transform 0.16s;
+  }
+  .prog-card:hover { border-color: #2dd4bf; transform: translateY(-1px); }
+  .prog-tag {
+    display: inline-block; font-size: 11px; font-weight: 800; padding: 3px 9px;
+    border-radius: 999px; margin-bottom: 8px; text-transform: uppercase; letter-spacing: 0.4px;
+  }
+  .tag-free { background: #dcfce7; color: #166534; }
+  .tag-pro { background: #fef3c7; color: #b45309; }
+  .prog-card h3 { margin: 0 0 6px; font-size: 15.8px; color: var(--navy); }
+  .prog-card p { margin: 0 0 14px; font-size: 13px; color: var(--muted); }
+
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 7px;
+    padding: 10px 15px; border-radius: 10px; border: none; cursor: pointer;
+    font-family: inherit; font-size: 13.5px; font-weight: 800; transition: all 0.15s;
+    text-decoration: none;
+  }
+  .btn-primary { background: var(--teal); color: #fff; }
+  .btn-primary:hover { background: #115e59; }
+  .btn-green { background: var(--green); color: #fff; }
+  .btn-green:hover { background: #047857; }
+  .btn-amber { background: linear-gradient(135deg, #d97706, #b45309); color: #fff; }
+  .btn-outline { background: #f8fafc; color: #1e293b; border: 1.5px solid #cbd5e1; }
+  .btn-outline:hover { background: #e2e8f0; }
+  .btn-danger { background: #fee2e2; color: #b91c1c; border: 1px solid #fecaca; }
+
+  .exam-hud {
+    display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap;
+    gap: 10px; padding: 12px 16px; background: #091526; color: #fff;
+    border-radius: 13px; margin-bottom: 14px;
+  }
+  .timer-box {
+    font-variant-numeric: tabular-nums; font-size: 20px; font-weight: 900;
+    color: #5eead4; background: rgba(255,255,255,0.09); padding: 5px 13px; border-radius: 9px;
+  }
+  .timer-box.warn { color: #fca5a5; background: rgba(220,38,38,0.28); }
+
+  .q-matrix { display: flex; flex-wrap: wrap; gap: 5px; margin-bottom: 16px; }
+  .q-num {
+    width: 32px; height: 32px; border-radius: 7px; border: 1px solid #cbd5e1;
+    background: #fff; color: #475569; font-size: 12px; font-weight: 800;
+    cursor: pointer; display: flex; align-items: center; justify-content: center;
+  }
+  .q-num.answered { background: #ccfbf1; border-color: #14b8a6; color: #115e59; }
+  .q-num.flagged { background: #fef3c7; border-color: #f59e0b; color: #92400e; }
+  .q-num.current { outline: 2.5px solid #0f172a; font-weight: 900; }
+
+  .q-type-pill {
+    display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px;
+    border-radius: 7px; font-size: 12px; font-weight: 800; margin-bottom: 10px;
+  }
+  .q-type-single { background: #f0fdfa; color: #0f766e; }
+  .q-type-multi { background: #fef3c7; color: #b45309; }
+
+  .q-text { font-size: 16.8px; font-weight: 800; color: #0f172a; margin: 0 0 15px; line-height: 1.42; }
+
+  .opt-list { display: flex; flex-direction: column; gap: 9px; margin-bottom: 16px; }
+  .opt-row {
+    display: flex; align-items: flex-start; gap: 11px; padding: 13px 14px;
+    border: 1.5px solid #cbd5e1; border-radius: 12px; background: #fff;
+    cursor: pointer; transition: all 0.14s; font-size: 14.5px; color: #1e293b;
+  }
+  .opt-row:hover { border-color: #14b8a6; background: #f8fafc; }
+  .opt-row.selected { border-color: #0f766e; background: #f0fdfa; font-weight: 600; }
+  .opt-row.correct { border-color: #059669; background: #ecfdf5; color: #065f46; font-weight: 700; }
+  .opt-row.wrong { border-color: #dc2626; background: #fef2f2; color: #991b1b; }
+  .opt-marker {
+    width: 22px; height: 22px; border-radius: 50%; border: 2px solid #94a3b8;
+    flex-shrink: 0; margin-top: 1px; display: flex; align-items: center; justify-content: center;
+    font-size: 12px; font-weight: 900; color: #fff;
+  }
+  .opt-marker.box { border-radius: 6px; }
+  .opt-row.selected .opt-marker { border-color: #0f766e; background: #0f766e; }
+  .opt-row.correct .opt-marker { border-color: #059669; background: #059669; }
+  .opt-row.wrong .opt-marker { border-color: #dc2626; background: #dc2626; }
+
+  .npa-box {
+    background: #f0fdf4; border-left: 4px solid #059669; border-radius: 10px;
+    padding: 13px 15px; font-size: 13.5px; color: #14532d; margin-top: 12px;
+  }
+  .npa-box.err { background: #fff7ed; border-left-color: #ea580c; color: #7c2d12; }
+
+  .chip-bar { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 14px; }
+  .chip {
+    border: 1px solid #cbd5e1; background: #fff; color: #334155;
+    padding: 6px 12px; border-radius: 999px; font-size: 12.5px; font-weight: 700; cursor: pointer;
+  }
+  .chip.active { background: #0f3d3e; color: #fff; border-color: #0f3d3e; }
+
+  .search-inp {
+    width: 100%; padding: 13px 15px; border-radius: 12px; border: 2px solid #cbd5e1;
+    font-size: 15px; font-family: inherit; margin-bottom: 12px;
+  }
+  .search-inp:focus { outline: none; border-color: var(--teal); }
+
+  .bottom-nav {
+    display: none; position: fixed; bottom: 0; left: 0; right: 0;
+    background: #fff; border-top: 1px solid #cbd5e1; z-index: 95;
+    grid-template-columns: repeat(4, 1fr); padding: 6px 4px;
+  }
+  .b-tab {
+    border: none; background: none; display: flex; flex-direction: column;
+    align-items: center; gap: 2px; font-size: 11px; font-weight: 700; color: #64748b;
+    padding: 5px 2px; cursor: pointer; font-family: inherit;
+  }
+  .b-tab.active { color: var(--teal); font-weight: 800; }
+  @media (max-width: 720px) { .bottom-nav { display: grid; } }
+
+  .modal-bg {
+    position: fixed; inset: 0; background: rgba(15, 23, 42, 0.72);
+    display: none; align-items: center; justify-content: center; z-index: 200; padding: 16px;
+  }
+  .modal-bg.active { display: flex; }
+  .modal-card {
+    background: #fff; border-radius: 18px; max-width: 500px; width: 100%;
+    padding: 24px; position: relative; max-height: 92vh; overflow-y: auto;
+  }
+  .modal-x {
+    position: absolute; top: 14px; right: 14px; width: 32px; height: 32px;
+    border-radius: 8px; border: none; background: #f1f5f9; cursor: pointer; font-size: 16px;
+  }
+  .inp {
+    width: 100%; padding: 11px 13px; border-radius: 10px; border: 1.5px solid #cbd5e1;
+    font-size: 14px; font-family: inherit; margin-bottom: 10px;
+  }
+
+  #printArea { display: none; }
+  @media print {
+    body { background: #fff !important; padding: 0 !important; color: #000 !important; }
+    .topbar, .tabs-desk, .bottom-nav, .no-print, .modal-bg { display: none !important; }
+    .container { max-width: 100% !important; padding: 0 !important; margin: 0 !important; }
+    #tabExam, #tabTrain, #tabSearch, #tabCert .no-print-card { display: none !important; }
+    #printArea {
+      display: block !important;
+      padding: 8mm 10mm;
+      font-family: "Times New Roman", Times, serif;
+      color: #000;
+      line-height: 1.38;
+    }
+    .pr-table { width: 100%; border-collapse: collapse; margin: 10px 0; font-size: 11pt; }
+    .pr-table th, .pr-table td { border: 1px solid #000; padding: 5px 8px; text-align: left; }
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand-wrap">
+      <div class="brand-logo">ОПО</div>
+      <div>
+        <div class="brand-title">Тренажёр ЕПТ Ростехнадзора — Промышленная безопасность (2026–2027)</div>
+        <div class="brand-sub">ИП Рудиков Н.Н. · Приказ РТН № 285 и ПП РФ № 13 · А.1, Б.9, Б.8, Б.7, Б.1/Б.2</div>
+      </div>
+    </div>
+    <div class="top-actions">
+      <a class="top-link" href="./">← На главную</a>
+      <a class="top-link" href="./eisot.html">🏛⚡ ЕИСОТ и ЭБ</a>
+      <a class="top-link" href="./hse-english.html">🌐 HSE English</a>
+      <button type="button" id="pwaInstallBtn" class="top-link" style="background:rgba(255,255,255,0.08);cursor:pointer;font-family:inherit;" onclick="installHseApp()">📲 Приложение</button>
+      <button type="button" id="topProBtn" class="pro-pill" onclick="openProModal()">⚡ Демо · Открыть PRO</button>
+    </div>
+  </div>
+</header>
+
+<div class="container">
+  <div class="tabs-desk">
+    <button type="button" class="tab-btn active" id="dtab-exam" onclick="switchTab('exam')">🎯 Экзамен ЕПТ (20 мин)</button>
+    <button type="button" class="tab-btn" id="dtab-train" onclick="switchTab('train')">📚 Тренировка (А.1 и Б)</button>
+    <button type="button" class="tab-btn" id="dtab-search" onclick="switchTab('search')">🔍 Шпаргалка (150 вопр.)</button>
+    <button type="button" class="tab-btn" id="dtab-cert" onclick="switchTab('cert')">🖨 Ведомость / PRO</button>
+  </div>
+
+  <!-- ==================== ВКЛАДКА 1: ЭКЗАМЕН ЕПТ ==================== -->
+  <section id="tabExam">
+    <div id="examLobby">
+      <div class="hero-banner">
+        <h1>🏭 Симулятор экзамена ЕПТ Ростехнадзора по промышленной безопасности</h1>
+        <p>Точное соответствие Постановлению Правительства РФ № 13 (в ред. 2026 г.) и Перечню областей аттестации по <b>Приказу Ростехнадзора № 285</b>: билет из <b>20 случайных вопросов на 20 минут</b>, проходной балл — <b>не менее 18 верных ответов из 20 (90% — не более 2 ошибок!)</b>.</p>
+        <div class="stat-badges">
+          <span class="s-badge">✓ 150 вопросов ЕПТ (редакция 2026 г.)</span>
+          <span class="s-badge">✓ А.1 · Б.9.3/Б.9.4 · Б.8.1–Б.8.3 · Б.7.1/Б.7.4 · Б.1.11/Б.1/Б.2</span>
+          <span class="s-badge">✓ Одиночный и множественный выбор + ссылки на ФНП</span>
+        </div>
+      </div>
+
+      <div class="prog-grid" id="examProgGrid"></div>
+    </div>
+
+    <div id="examRunner" style="display:none;">
+      <div class="exam-hud">
+        <div>
+          <div style="font-size:11.5px;color:#5eead4;font-weight:700;" id="examProgTitle">Область аттестации</div>
+          <div style="font-size:14px;font-weight:800;" id="examProgressTxt">Вопрос 1 из 20</div>
+        </div>
+        <div style="display:flex;align-items:center;gap:10px;">
+          <div class="timer-box" id="examTimer">20:00</div>
+          <button type="button" class="btn btn-danger" style="padding:8px 12px;font-size:12.5px;" onclick="finishExam(false)">Завершить</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="q-matrix" id="examMatrix"></div>
+        <div id="examQuestionBox"></div>
+        <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-top:14px;padding-top:14px;border-top:1px solid #e2e8f0;">
+          <div style="display:flex;gap:8px;">
+            <button type="button" class="btn btn-outline" onclick="stepExam(-1)">← Назад</button>
+            <button type="button" class="btn btn-outline" id="flagBtn" onclick="toggleFlag()">⚑ На проверку</button>
+          </div>
+          <div style="display:flex;gap:8px;">
+            <button type="button" class="btn btn-primary" id="nextExamBtn" onclick="stepExam(1)">Сохранить и далее →</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="examResult" style="display:none;"></div>
+  </section>
+
+  <!-- ==================== ВКЛАДКА 2: ТРЕНИРОВКА ==================== -->
+  <section id="tabTrain" style="display:none;">
+    <div class="card">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:12px;">
+        <div>
+          <h2 style="margin:0;font-size:19px;color:var(--navy);">Пошаговая тренировка по областям Приказа Ростехнадзора № 285</h2>
+          <div style="font-size:13px;color:var(--muted);">Мгновенная проверка ответа и разбор статей 116-ФЗ и отраслевых ФНП</div>
+        </div>
+        <div style="font-size:13px;font-weight:800;color:var(--green);" id="trainStatsLbl">Изучено: 0</div>
+      </div>
+      <div class="chip-bar" id="trainBlockChips"></div>
+      <div id="trainCardWrap"></div>
+    </div>
+  </section>
+
+  <!-- ==================== ВКЛАДКА 3: ШПАРГАЛКА ==================== -->
+  <section id="tabSearch" style="display:none;">
+    <div class="card">
+      <h2 style="margin:0 0 6px;font-size:19px;color:var(--navy);">🔍 Умная шпаргалка по Промышленной безопасности (150 вопросов ЕПТ)</h2>
+      <p style="margin:0 0 12px;font-size:13.5px;color:var(--muted);">Введите ключевое слово из вопроса, шифр области или номер ФНП — тренажёр мгновенно покажет правильные ответы и нормативное обоснование:</p>
+      <input type="text" id="searchInput" class="search-inp" placeholder="Например: ПМЛА, декларация, 116-ФЗ, 461, манометр, баллон, 536, одорант, 528, наряд-допуск..." oninput="renderSearch()">
+      <div class="chip-bar">
+        <button type="button" class="chip" onclick="quickSearch('116-ФЗ')">🏛 116-ФЗ (А.1)</button>
+        <button type="button" class="chip" onclick="quickSearch('1437')">📋 ПМЛА № 1437</button>
+        <button type="button" class="chip" onclick="quickSearch('461')">🏗 ПС и краны № 461</button>
+        <button type="button" class="chip" onclick="quickSearch('536')">🌡 Давление № 536</button>
+        <button type="button" class="chip" onclick="quickSearch('баллон')">🧪 Газовые баллоны</button>
+        <button type="button" class="chip" onclick="quickSearch('531')">🔥 Газопроводы № 531</button>
+        <button type="button" class="chip" onclick="quickSearch('528')">🧨 Огневые и газоопасные № 528</button>
+      </div>
+      <div id="searchResults"></div>
+    </div>
+  </section>
+
+  <!-- ==================== ВКЛАДКА 4: ВЕДОМОСТЬ / PRO ==================== -->
+  <section id="tabCert" style="display:none;">
+    <div class="card no-print-card">
+      <h2 style="margin:0 0 6px;font-size:19px;color:var(--navy);">🖨 Именная контрольная ведомость предаттестационной подготовки (А4)</h2>
+      <p style="margin:0 0 14px;font-size:13.5px;color:var(--muted);">Формирует официальный печатный лист контроля знаний перед направлением специалиста в ТАК Ростехнадзора или аттестационную комиссию организации (АКО) по Постановлению Правительства РФ № 13.</p>
+
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px;margin-bottom:12px;">
+        <div>
+          <label style="font-size:12px;font-weight:700;color:#334155;">ФИО аттестуемого специалиста:</label>
+          <input type="text" id="certFio" class="inp" placeholder="Петров Сергей Александрович">
+        </div>
+        <div>
+          <label style="font-size:12px;font-weight:700;color:#334155;">Должность и заявленные области РТН:</label>
+          <input type="text" id="certRole" class="inp" placeholder="Главный инженер / Ответственный за ПК (А.1, Б.9.3, Б.8.3)">
+        </div>
+        <div>
+          <label style="font-size:12px;font-weight:700;color:#334155;">Эксплуатирующая / подрядная организация:</label>
+          <input type="text" id="certOrg" class="inp" placeholder="ООО «ПромСтройМонтаж»">
+        </div>
+      </div>
+
+      <div id="certStatusBox" style="padding:13px 15px;border-radius:12px;background:#f8fafc;border:1px solid #cbd5e1;margin-bottom:14px;font-size:13.5px;"></div>
+
+      <div style="display:flex;flex-wrap:wrap;gap:10px;">
+        <button type="button" class="btn btn-green" onclick="printProtocol()">🖨 Распечатать ведомость А4 / Сохранить в PDF</button>
+        <button type="button" class="btn btn-amber" onclick="openProModal()">🔑 Ввести PRO-ключ или выбрать тариф</button>
+      </div>
+    </div>
+
+    <div class="card no-print-card">
+      <h3 style="margin:0 0 8px;font-size:16.5px;color:var(--navy);">О разработчике тренажёра</h3>
+      <p style="font-size:13.5px;color:#475569;margin:0 0 10px;">
+        Авторский электронный тренажёр разработан действующим экспертом в области охраны труда и промышленной безопасности (аттестация Ростехнадзора А.1, Б.9.3, Б.9.4; IV группа по электробезопасности с правом инспектирования) <b>ИП Рудиковым Николаем Николаевичем</b> (ИНН 263119657674, ОГРНИП 326237500589229).
+      </p>
+      <p style="font-size:12.5px;color:#64748b;margin:0 0 12px;">
+        Платформа предназначена для самостоятельной предэкзаменационной подготовки руководителей и ИТР перед компьютерным тестированием в ЕПТ Ростехнадзора (ПП РФ № 13, Приказ РТН № 285; информационно-консультационный сервис по ст. 779, 1286 ГК РФ и ч. 1 ст. 91 ФЗ № 273-ФЗ).
+      </p>
+      <div style="display:flex;flex-wrap:wrap;gap:10px;">
+        <a href="./" class="btn btn-outline">🌐 Основной сайт rudikov-hse.ru</a>
+        <a href="./eisot.html" class="btn btn-outline">🏛⚡ Тренажёр ЕИСОТ + Электробезопасность</a>
+        <a href="./oferta.html" class="btn btn-outline">📄 Публичная оферта</a>
+        <a href="./privacy.html" class="btn btn-outline">🔒 Политика ПДн (152-ФЗ)</a>
+      </div>
+    </div>
+  </section>
+
+  <div id="printArea"></div>
+</div>
+
+<nav class="bottom-nav">
+  <button type="button" class="b-tab active" id="mtab-exam" onclick="switchTab('exam')"><span>🎯</span><span>Экзамен</span></button>
+  <button type="button" class="b-tab" id="mtab-train" onclick="switchTab('train')"><span>📚</span><span>Области</span></button>
+  <button type="button" class="b-tab" id="mtab-search" onclick="switchTab('search')"><span>🔍</span><span>Шпаргалка</span></button>
+  <button type="button" class="b-tab" id="mtab-cert" onclick="switchTab('cert')"><span>🖨</span><span>Ведомость</span></button>
+</nav>
+
+<div class="modal-bg" id="proModal" onclick="if(event.target===this)closeProModal()">
+  <div class="modal-card">
+    <button type="button" class="modal-x" onclick="closeProModal()">✕</button>
+    <div style="font-size:11.5px;font-weight:800;color:#0f766e;text-transform:uppercase;">Единый PRO-ключ экосистемы RUDIKOV-HSE.RU</div>
+    <h2 style="margin:4px 0 8px;font-size:20px;color:var(--navy);">Открыть все области Промбезопасности</h2>
+    <p style="margin:0 0 12px;font-size:13.2px;color:var(--muted);">
+      Один персональный PRO-ключ открывает все области <b>А.1, Б.9.3/Б.9.4, Б.8, Б.7, Б.1/Б.2</b>, безлимитную генерацию случайных билетов ЕПТ (20 вопр. / 20 мин), умную шпаргалку и печать ведомостей А4 (и одновременно подходит к тренажёру ЕИСОТ + Электробезопасность!).
+    </p>
+
+    <div style="background:#f0fdf4;border:1.5px solid #86efac;border-radius:12px;padding:13px;margin-bottom:14px;">
+      <div style="font-size:13px;font-weight:800;color:#14532d;margin-bottom:6px;">🔑 Уже есть PRO-ключ? Введите ниже:</div>
+      <div style="display:flex;gap:8px;">
+        <input type="text" id="proKeyInp" class="inp" style="margin-bottom:0;text-transform:uppercase;font-weight:800;" placeholder="HSE-XXXX-XXXX">
+        <button type="button" class="btn btn-green" onclick="activateKey()">Открыть</button>
+      </div>
+      <div id="keyMsg" style="font-size:12px;margin-top:6px;font-weight:700;display:none;"></div>
+    </div>
+
+    <div style="background:#091526;color:#fff;border-radius:13px;padding:14px 16px;margin-bottom:12px;">
+      <div style="font-size:12px;color:#5eead4;font-weight:700;margin-bottom:6px;">ТАРИФЫ НА ПЛАТФОРМЕ RUDIKOV-HSE.RU:</div>
+      <div style="font-size:13.2px;line-height:1.55;">
+        • <b>Индивидуальный доступ PRO (90 дней):</b> <b>1 990 ₽</b><br>
+        • <b>Полный комплект PRO (Промбезопасность + ЕИСОТ/ЭБ + HSE English):</b> <b>2 900 ₽</b><br>
+        • <b>Корпоративный доступ B2B для ИТР предприятия (до 50 чел. / 12 мес.):</b> <b>19 900 ₽</b>
+      </div>
+    </div>
+
+    <div id="directPayWrap" style="display:none;margin-bottom:10px;gap:8px;flex-direction:column;">
+      <a id="directPayCourseBtn" href="#" target="_blank" rel="noopener" class="btn btn-green" style="width:100%;display:none;">💳 Оплатить доступ на 90 дней — 1 990 ₽ (СБП / Карта, чек НПД) →</a>
+      <a id="directPayBundleBtn" href="#" target="_blank" rel="noopener" class="btn btn-amber" style="width:100%;display:none;">★ Оплатить Полный Комплект PRO — 2 900 ₽ (СБП / Карта, чек НПД) →</a>
+    </div>
+
+    <input type="text" id="orderContact" class="inp" placeholder="Ваш телефон, E-mail или ИНН компании (для счёта)">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
+      <button type="button" class="btn" style="background:#6d28d9;color:#fff;" onclick="sendOrder('max')">💬 Получить в MAX</button>
+      <button type="button" class="btn btn-primary" onclick="sendOrder('mail')">✉️ На E-mail</button>
+    </div>
+
+    <div style="margin-top:12px;font-size:11.5px;color:#64748b;text-align:center;">
+      Оплачивая доступ, вы соглашаетесь с <a href="./oferta.html" style="color:#0f766e;font-weight:700;">Публичной офертой</a> и <a href="./privacy.html" style="color:#0f766e;font-weight:700;">Политикой ПДн</a>.
+    </div>
+  </div>
+</div>
+
+<script>
+const PAYMENT_URL = "";
+const EMAIL_FULL = "rudikofff" + String.fromCharCode(64) + "yandex.ru";
+const MAX_URL = "https://max.ru/u/f9LHodD0cOJn1wUfu-JrQL4ZayuokqPIDhYw40J_uacid8xKgyHHrLqVGoU";
+
+const PRO_KEY_HASHES = ["959fe2c4093e", "da0c8516e8f8", "2d3496c5f8c9", "14c3ff13b2d9", "f338f648ab81", "b3d0839b5d0a", "eb4ddd4c9e54", "c989d5a861bb", "b3f1f683df79", "bfab6dd628fc", "c81d046c6a53", "5ed19069418c", "4f2473a5ab7f", "66983e2367a4", "7550a699019d", "ea0afa2957f6", "6de905f7593a", "be25215f3770", "65bcfd540d07", "ea6d1c2188e9", "180f54110f5e", "07fba5fc9a8c", "5f3733e1d9f9", "ab3f7fbe6ab4", "7e5238651f65", "82132e9c71ed", "0f5ac718d3dc", "d220584c86da", "390bd7a5d184", "c666ff465d97", "22659bb6b963", "e2e7d609a743", "2b9485422a7f", "fbcbbbe62e2c", "f273a5c72247", "4b1fd50b1797", "f13468429964", "0e4d0a110e9b", "ba9213ba6063", "c5dcc74b7724", "f5c5f99c3975", "80eb83ae1d9c", "60ed10167430", "8fe1d5c9b36d", "8f34070f0e92", "44619638e977", "53f6876ba8f7", "52b479bcd677", "bdcf127e71f7", "0c1fd0ded951", "932ff4d6e03a", "0b63d4b8d286", "730f29dab2f4", "65273cdd2993", "34aa70d1790b", "0175015975fd", "03d5dab1b5b2", "5b75066aa9d4", "a7111f724537", "514e2837184f", "7eeef3c02ce4", "da7c410b2fd2", "7fb4043ca975", "5771264ed5e7", "6a97d222ed08", "7209e27a5109", "22642ea09a86", "ff5e57895772", "71b6819046bb", "5f43d9087a89", "722aaf2e014a", "269fa3679b71", "c3255d097053", "ea29100cb240", "45851487a72d", "a29a170383ff", "fe4adf2c6d24", "4a6b6eee362d", "a5b18c71cc41", "59e186ad1c7a", "e83fd918214e", "4ca90b67cd3b", "c8261aa2c27a", "3032bf2c8245", "f8d54388c5e4", "6744d755a54b", "f67b3815c1d9", "bf4a46cd0bfc", "0fa0f95830b1", "891fd0243330", "e4ee6932d890", "5a3fe5dfffe9", "e9ee526e1a9e", "64948e1fc2c9", "47927a75993f", "2a764fc94c70", "e5ce29cd45f3", "c988ae065372", "8164524aef81", "0dd78656e439", "c4c42fd89e7c", "a3ba7553e589", "392529df4a8c", "d23e84e694b1", "7b034a56469d", "0517eb8345d3", "f8b82fd703cf", "9358d5991d9f", "48d8c0307a26", "e29207b7f6c6", "63af9544b387", "c7b6ae051863", "53f099fa0b58", "7fe3552312ad", "464dacc6eb1b", "d13a18e0cee3", "d4428a728dd9", "634b8b4beb76", "7130d4f2b0bc", "c597f247744d", "f8d8c0cf9351", "c2761f9e50ca", "414d9fdc8d5e", "8647f922d0de", "51f8020b47aa", "d2835ab5fc6a", "eca5d1fb4bf6", "afcd4c9561f2", "4c35b0e07fb7", "ee78b783f3c8", "955c46ae1c6f", "5e142a1d9b9a", "a68e7abd2ba7", "a9827301f8d0", "2834a6e20956", "7ca7a719a1d1", "8f1e1f2cad26", "5cfe6119a963", "10924ce80bdc", "0840d532295d", "7bbeccfce63e", "7a6377de7f90", "4523c3159f98", "da9a973b0ef9", "7f303dbd3f31", "36467c52d0fe", "c7e6c24ab24f", "2bcb3e4dbc85", "833191f417fc", "11b4877afd1d", "c01ddfed6fb1", "4cad45f615ed", "12d8f7a6156b", "0dfaaadfe336", "59695d41ffbd", "f85c521cbe09", "8c46835ff513", "399adc2c4bc9", "d0f4e67dc7e0", "5898388a37d5", "a2c083d1c9d5", "5ba8510c944d", "84715b50eab3", "4f8e78787980", "4665d34f306d", "29efaa157065", "27f9abe433d9", "60c450f5ba73", "05400bd778a7", "14cb73c5026d", "bf05292097ab", "e019c4bcf5a0", "f601dc0d5b04", "c7e70f699604", "786b11c4bca2", "1b251f6ea292", "f6b25b7495b1", "a31fe23da4f7", "b491470319ae", "bde60b0b8840", "140017e9a7b9", "1e7c42317a19", "d52d975a7592", "3e0b32b7ae6e", "9ca14124405a", "e8a75f047f30", "83ce5550f465", "5d65ff41b707", "ee597a7a6fab", "3589ee67a2c8", "fdaa9d9af04b", "f48a67ff7e09", "40268f6b36d1", "a801b9d8bc1f", "f4429dbf698d", "e5c29472e549", "379041357878", "c452e0e00c82", "dd5bba818738", "35df47fd8389", "3853f5d0010a", "49fc3a809cc9", "2b6c734b0c36", "0f73f20b7865", "50fc361ebca9", "7bf831f3d2cb", "f351a33c670b", "3a563fa8f92a", "85060c505ee4", "66ceabe6a8dd", "28c3b9fb96cc", "b686283884da", "afd3b3c31505", "6e98be36e273", "6253b5f9d357", "72e9b3b47f3e", "289e5005c0f9", "ba1bfbedd314", "01f6381320f2", "9a2afd5ad3ac", "87c48c1480e0", "5729aa6f37d9", "0036f59778ff", "14b16a0f0e11", "97533d226f1f", "93f10ed663df", "a2a672966142", "cbb4d8e25dc7", "f0b4d56e010e", "21941b7c315d", "9c60f93816da", "c9fbb884f899", "c7e09a3d4cf3", "56fc4aa36390", "bb460b4c3652", "6cd04d5430f6", "e542b35bfb96", "49a785e895c4", "a95512ca934b", "6570ff8c1c50", "d5c670af0967", "4d6bbf596a33", "988b87f97342", "4fea885724ee", "cbe7332a39a0", "4cd13fc0f0ab", "8c9986704d22", "f7edc24a6fb6", "ee30e5e248fc", "be3bb750f1a9", "1dee3dabd943", "53fd835c41cd", "c347e4c7f91a", "0d0a934eb58e", "9c2f85971328", "ae3675e69697", "b29d5cbcbc68", "4d8d457ad536", "ee923e11f41d", "9069d1c918d5", "69ee0023d164", "ed7dc35639ca", "e716f9f4e490", "dcf31939513e", "2564d632ecf8", "0c563d51409e", "523d65cf991e", "8d5e57830295", "2bc7868711fe", "f0e361605535", "ca133d6188e6", "6feb63180000", "42c246899f2b", "71362ff1d87c", "5207261f5ce1", "6385762779a7", "98a17c2a4450", "821b65831d5f", "83be6e9adbb9", "90b7bbc05cfa", "1896b7652d59", "3702b1119446", "ceb2324b284f", "cba76a16022a", "863521d29f64", "c854f054c7bf", "63f00b9607a2", "cea9f25b002e", "07e41cf7e55d", "cd900ba6d314", "c6d863ea4553", "9ac4411530cd", "d1609c17c2fb", "b372bae978da", "001552873777", "672bb3b7c29a", "bcf726bc5b15", "9b63b58d15fb", "adb47fb22e1c", "55df5ebc397d"];
+
+function sha256Hex(ascii) {
+  function rightRotate(value, amount) { return (value >>> amount) | (value << (32 - amount)); }
+  var mathPow = Math.pow, maxWord = mathPow(2, 32), lengthProperty = 'length', i, j, result = '';
+  var words = [], asciiBitLength = ascii[lengthProperty] * 8;
+  var hash = [], k = [], primeCounter = 0, isComposite = {};
+  for (var candidate = 2; primeCounter < 64; candidate++) {
+    if (!isComposite[candidate]) {
+      for (i = 0; i < 313; i += candidate) isComposite[i] = candidate;
+      hash[primeCounter] = (mathPow(candidate, .5) * maxWord) | 0;
+      k[primeCounter++] = (mathPow(candidate, 1 / 3) * maxWord) | 0;
+    }
+  }
+  ascii += '\x80';
+  while (ascii[lengthProperty] % 64 - 56) ascii += '\x00';
+  for (i = 0; i < ascii[lengthProperty]; i++) {
+    j = ascii.charCodeAt(i);
+    words[i >> 2] |= j << ((3 - i) % 4) * 8;
+  }
+  words[words[lengthProperty]] = ((asciiBitLength / maxWord) | 0);
+  words[words[lengthProperty]] = (asciiBitLength);
+  for (j = 0; j < words[lengthProperty];) {
+    var w = words.slice(j, j += 16), oldHash = hash.slice(0);
+    for (i = 0; i < 64; i++) {
+      var w15 = w[i - 15], w2 = w[i - 2], a = hash[0], e = hash[4];
+      var temp1 = hash[7]
+        + (rightRotate(e, 6) ^ rightRotate(e, 11) ^ rightRotate(e, 25))
+        + ((e & hash[5]) ^ ((~e) & hash[6]))
+        + k[i]
+        + (w[i] = (i < 16) ? w[i] : (
+            w[i - 16]
+            + (rightRotate(w15, 7) ^ rightRotate(w15, 18) ^ (w15 >>> 3))
+            + w[i - 7]
+            + (rightRotate(w2, 17) ^ rightRotate(w2, 19) ^ (w2 >>> 10))
+          ) | 0);
+      var temp2 = (rightRotate(a, 2) ^ rightRotate(a, 13) ^ rightRotate(a, 22))
+        + ((a & hash[1]) ^ (a & hash[2]) ^ (hash[1] & hash[2]));
+      hash = [(temp1 + temp2) | 0].concat(hash);
+      hash[4] = (hash[4] + temp1) | 0;
+      hash.pop();
+    }
+    for (i = 0; i < 8; i++) hash[i] = (hash[i] + oldHash[i]) | 0;
+  }
+  for (i = 0; i < 8; i++) {
+    for (j = 3; j + 1; j--) {
+      var b = (hash[i] >> (j * 8)) & 255;
+      result += ((b < 16) ? 0 : '') + b.toString(16);
+    }
+  }
+  return result;
+}
+
+function verifyProKey(rawKey) {
+  if (!rawKey) return false;
+  var clean = String(rawKey).trim().toUpperCase().replace(/[^A-Z0-9]/g, "");
+  if (clean.length === 11 && clean.indexOf("HSE") === 0) {
+    clean = "HSE-" + clean.slice(3, 7) + "-" + clean.slice(7, 11);
+  }
+  var digest = sha256Hex("RUDIKOV_HSE_PRO_2026::" + clean).slice(0, 12);
+  return PRO_KEY_HASHES.indexOf(digest) !== -1 ? clean : false;
+}
+
+const PROGRAMS = [
+  { id: "a1",  code: "Область А.1", name: "Основы промышленной безопасности (общие требования)", desc: "ФЗ № 116-ФЗ (в ред. 2026 г.), ПП РФ № 13 (аттестация), ПП № 2168 (производственный контроль), ПП № 1437 (ПМЛА), аудит СУПБ, ЭПБ № 420, аварии № 503, декларация ПБ.", demoFree: true },
+  { id: "mix", code: "ЕПТ-СВОД", name: "Комплексный билет Руководителя / Ответственного за ПК (А.1 + спецобласти Б)", desc: "20 вопросов на 20 минут по всем 5 направлениям (А.1, подъёмные сооружения, сосуды/котлы, газ, огневые и газоопасные работы). Порог — 18 из 20 (90%).", demoFree: true },
+  { id: "b9",  code: "Б.9.3 / Б.9.4", name: "Подъёмные сооружения (эксплуатация, строительство и капремонт ОПО с ПС)", desc: "ФНП № 461 и ТР ТС 010/2011: краны всех типов и автовышки, учёт в РТН, ЧТО/ПТО (1,25Q и 1,1Q), работа ближе 30 м от ЛЭП, подъём людей в люльке, ППРк и браковка стропов.", demoFree: false },
+  { id: "b8",  code: "Б.8.1 / Б.8.2 / Б.8.3", name: "Оборудование, работающее под избыточным давлением (котлы, сосуды, трубопроводы)", desc: "ФНП № 536 и ТР ТС 032/2013: критерии учёта в РТН (п. 223), манометры и клапаны, аварийный останов котла, НВО и ГИ сосудов, эксплуатация и окраска баллонов.", demoFree: false },
+  { id: "b7",  code: "Б.7.1 / Б.7.4", name: "Сети газораспределения и газопотребления и объекты СУГ", desc: "ФНП № 531, ФНП № 532 и Техрегламент № 870: категории давления газа, охранные зоны № 878, одорант и пороги 10/20% НКПР, продувка (≤ 1% O2), ГРП и резервуары СУГ (≤ 85%).", demoFree: false },
+  { id: "b1",  code: "Б.1.11 / Б.1 / Б.2", name: "Газоопасные, огневые и ремонтные работы, ХОПО и нефтегазовый комплекс", desc: "ФНП № 528 (в ред. 2026 г.), ФНП № 500, № 529, № 534: наряды-допуски I и II групп, ёмкости (≥ 20% O2), заглушки с хвостовиками, категории взрывоопасности Qв, ПАЗ, РВС и H2S.", demoFree: false }
+];
+
+const QUESTIONS = [{"id": 801, "block": "a1", "multi": false, "q": "Сколько классов опасности опасных производственных объектов (ОПО) установлено Федеральным законом № 116-ФЗ и какой класс присваивается объектам чрезвычайно высокой опасности?", "opts": ["Четыре класса опасности (I, II, III и IV); объектам чрезвычайно высокой опасности присваивается I класс опасности", "Три класса опасности (I, II и III); объектам чрезвычайно высокой опасности присваивается III класс опасности", "Пять классов опасности (I–V); объектам чрезвычайно высокой опасности присваивается V класс опасности", "Четыре класса опасности (А, Б, В, Г); объектам чрезвычайно высокой опасности присваивается класс А"], "ans": [0], "ref": "П. 3 ст. 2 и Приложение 2 к Федеральному закону от 21.07.1997 № 116-ФЗ: устанавливаются 4 класса опасности ОПО — I класс (чрезвычайно высокой опасности), II (высокой), III (средней), IV (низкой опасности)."}, {"id": 802, "block": "a1", "multi": false, "q": "Каковы параметры компьютерного тестирования в Едином портале тестирования (ЕПТ) Ростехнадзора по каждой заявленной области аттестации по промышленной безопасности и минимальный порог сдачи?", "opts": ["20 вопросов за 20 минут; результат признается удовлетворительным при не менее чем 18 правильных ответах (не более 2 ошибок — 90%)", "10 вопросов за 20 минут; минимум 8 правильных ответов (80%)", "30 вопросов за 60 минут; минимум 24 правильных ответа (80%)", "25 вопросов за 45 минут; минимум 20 правильных ответов"], "ans": [0], "ref": "Пп. 37, 38 и 41 Положения об аттестации в области промышленной безопасности, утв. Постановлением Правительства РФ от 13.01.2023 № 13 (в ред. ПП РФ № 1489): 20 вопросов на 20 минут, минимум 18 верных ответов."}, {"id": 803, "block": "a1", "multi": false, "q": "В какой срок работник обязан пройти первичную аттестацию в области промышленной безопасности при назначении на соответствующую должность или переводе на другую работу?", "opts": ["Не позднее 1 месяца при назначении на должность, переводе на другую работу или переходе в другую организацию (если требуется первичная аттестация)", "В течение 60 календарных дней со дня заключения трудового договора", "Не позднее 3 месяцев со дня издания приказа о приеме на работу", "До подписания трудового договора за собственный счет работника"], "ans": [0], "ref": "П. 3 ст. 14.1 Федерального закона № 116-ФЗ и п. 11 Положения, утв. Постановлением Правительства РФ № 13: первичная аттестация проводится не позднее 1 месяца."}, {"id": 804, "block": "a1", "multi": false, "q": "С какой периодичностью проводится периодическая аттестация специалистов в области промышленной безопасности и сохраняется ли она при переходе в другую организацию?", "opts": ["Один раз в 5 лет; ранее пройденная аттестация сохраняет действие до истечения 5-летнего срока и при переходе в другую организацию по тем же областям", "Один раз в 3 года; при смене работодателя аттестация аннулируется в день увольнения", "Ежегодно в территориальной комиссии Ростехнадзора", "Один раз в 5 лет, но только внутри одного субъекта РФ"], "ans": [0], "ref": "Пп. 3–4 ст. 14.1 Федерального закона № 116-ФЗ: периодическая аттестация проводится не реже 1 раза в 5 лет и действует на всей территории РФ при переходе к другому работодателю в рамках тех же областей."}, {"id": 805, "block": "a1", "multi": true, "q": "Какие категории работников обязаны получать дополнительное профессиональное образование (повышение квалификации) в области промышленной безопасности (выберите все верные варианты)?", "opts": ["Работник, на которого возложены функции лица, ответственного за осуществление производственного контроля на ОПО I, II или III класса опасности", "Работники, являющиеся членами аттестационных комиссий организаций, осуществляющих деятельность в области промышленной безопасности", "Работники, осуществляющие авторский надзор и строительный контроль при строительстве, реконструкции и капремонте ОПО", "Руководитель организации (единоличный исполнительный орган), эксплуатирующей ОПО I, II или III класса опасности", "Все рабочие основных профессий ОПО IV класса опасности"], "ans": [0, 1, 2, 3], "ref": "П. 1 ст. 14.1 ФЗ № 116-ФЗ и п. 1 Постановления Правительства РФ № 13: ДПО в области ПБ обязательно для руководителей организаций (ОПО I–III кл.), ответственных за ПК (I–III кл.), членов АК организаций и специалистов авторского надзора / стройконтроля."}, {"id": 806, "block": "a1", "multi": false, "q": "Для эксплуатирующих организаций каких классов опасности ОПО обязательно получение лицензии Ростехнадзора на эксплуатацию взрывопожароопасных и химически опасных производственных объектов?", "opts": ["Для взрывопожароопасных и химически опасных производственных объектов I, II и III классов опасности", "Для абсолютно всех ОПО I, II, III и IV классов опасности, включая объекты только с подъемными кранами", "Только для объектов I класса опасности", "Только для объектов I и II классов опасности"], "ans": [0], "ref": "П. 12 ч. 1 ст. 12 ФЗ № 99-ФЗ и Постановление Правительства РФ № 1661 (действие продлено ПП РФ № 247 до 01.09.2032): лицензируется эксплуатация взрывопожароопасных и химически опасных ОПО I, II и III классов опасности."}, {"id": 807, "block": "a1", "multi": false, "q": "В какой срок эксплуатирующая организация обязана ежегодно подавать сведения об организации производственного контроля за соблюдением требований промышленной безопасности в территориальный орган Ростехнадзора?", "opts": ["Ежегодно до 1 апреля соответствующего календарного года (в письменной форме либо в форме электронного документа, подписанного УКЭП)", "Ежегодно до 25 января следующего за отчетным года", "Ежеквартально до 10-го числа месяца, следующего за отчетным кварталом", "Один раз в 5 лет одновременно с переоформлением лицензии"], "ans": [0], "ref": "П. 2 ст. 11 Федерального закона № 116-ФЗ и п. 17 Правил организации и осуществления производственного контроля (ПП РФ от 18.12.2020 № 2168): сведения представляются ежегодно до 1 апреля."}, {"id": 808, "block": "a1", "multi": false, "q": "Каким требованиям должен соответствовать работник, на которого возложены функции лица, ответственного за осуществление производственного контроля на ОПО I–III классов опасности?", "opts": ["Высшее техническое образование, стаж работы на ОПО отрасли не менее 3 лет, аттестация в области ПБ и ДПО в области ПБ не реже 1 раза в 5 лет", "Любое среднее профессиональное образование и стаж работы специалистом по охране труда не менее 1 года", "Высшее юридическое образование и удостоверение о проверке знаний по охране труда по программе 46А", "Стаж работы на данном предприятии не менее 10 лет без требований к образованию"], "ans": [0], "ref": "П. 11 Правил организации и осуществления производственного контроля, утв. Постановлением Правительства РФ № 2168."}, {"id": 809, "block": "a1", "multi": false, "q": "Для каких организаций с сентября 2025 – 2026 гг. законодательством установлена обязанность обеспечивать проведение аудита системы управления промышленной безопасностью (СУПБ) и до какой даты его результаты представляются учредителям?", "opts": ["Для организаций, эксплуатирующих ОПО I класса опасности; сведения о результатах аудита СУПБ представляются коллегиальным органам управления и учредителям ежегодно до 1 апреля", "Для всех организаций, имеющих ОПО IV класса опасности; результаты подаются в ГИТ до 1 июля", "Только для проектных организаций при разработке декларации ПБ", "Для всех подрядных СМО без собственных ОПО; ежемесячно до 5-го числа"], "ans": [0], "ref": "Ст. 11 Федерального закона № 116-ФЗ (в ред. ФЗ от 25.12.2023 № 637-ФЗ) и Приказ Ростехнадзора № 318: обязательный аудит СУПБ установлен для эксплуатирующих ОПО I класса опасности с отчетом учредителям до 1 апреля."}, {"id": 810, "block": "a1", "multi": false, "q": "На каких опасных производственных объектах в обязательном порядке создаются системы управления промышленной безопасностью (СУПБ)?", "opts": ["На опасных производственных объектах I и II классов опасности", "Только на объектах IV класса опасности", "На всех объектах I, II, III и IV классов опасности без исключений", "Только на атомных электростанциях и объектах Минобороны"], "ans": [0], "ref": "П. 3 ст. 11 Федерального закона № 116-ФЗ: организации, эксплуатирующие ОПО I или II класса опасности, обязаны создать СУПБ и обеспечивать ее функционирование."}, {"id": 811, "block": "a1", "multi": false, "q": "Какой срок действия Плана мероприятий по локализации и ликвидации последствий аварий (ПМЛА) установлен для ОПО I, II и III классов опасности (за исключением объектов подземных и открытых горных работ)?", "opts": ["5 лет (для подземных горных работ и угольных шахт — 6 месяцев, для открытых горных работ — 1 год)", "2 года для I класса, 3 года для II класса и 5 лет для III класса опасности", "Бессрочно до первой аварии на объекте", "1 год для всех классов опасности ОПО"], "ans": [0], "ref": "П. 5 Положения о разработке ПМЛА, утв. Постановлением Правительства РФ от 15.09.2020 № 1437 (в ред. ПП РФ от 05.08.2026 № 982): 6 мес. — подземные горные работы, 1 год — открытые горные работы, 5 лет — остальные ОПО I–III классов."}, {"id": 812, "block": "a1", "multi": false, "q": "Кем утверждается и с кем согласовывается План мероприятий по локализации и ликвидации последствий аварий (ПМЛА) на ОПО?", "opts": ["Утверждается руководителем (зам. руководителя) эксплуатирующей организации и согласовывается руководителем профессиональной аварийно-спасательной службы (формирования), привлекаемой для локализации аварий", "Утверждается инспектором Ростехнадзора и согласовывается главой администрации города", "Утверждается специалистом по охране труда и согласовывается профсоюзным комитетом", "Утверждается главным бухгалтером и согласовывается страховой компанией"], "ans": [0], "ref": "Пп. 8–9 Положения о разработке ПМЛА, утв. Постановлением Правительства РФ № 1437."}, {"id": 813, "block": "a1", "multi": false, "q": "Не менее чем за сколько календарных дней до истечения срока действия предыдущего ПМЛА он должен быть пересмотрен, и в какой срок ПМЛА пересматривается после реконструкции или техперевооружения ОПО?", "opts": ["Не менее чем за 15 календарных дней до истечения срока действия; и не позднее 30 календарных дней после реконструкции, техперевооружения или изменения технологии", "За 60 рабочих дней до истечения срока; и в течение 6 месяцев после реконструкции", "В день истечения срока действия; и через 1 год после реконструкции", "За 3 дня до истечения срока; после реконструкции пересмотр не требуется"], "ans": [0], "ref": "П. 7 Положения о разработке ПМЛА, утв. Постановлением Правительства РФ № 1437."}, {"id": 814, "block": "a1", "multi": true, "q": "Для каких опасных производственных объектов обязательна разработка декларации промышленной безопасности и в каких случаях она разрабатывается вновь на эксплуатируемом ОПО (выберите все верные варианты)?", "opts": ["Обязательна для ОПО I и II классов опасности, на которых обращаются опасные вещества в количествах согласно приложению 2 к ФЗ № 116-ФЗ", "Разрабатывается вновь по истечении 10 лет со дня внесения в реестр последней декларации ПБ", "Разрабатывается вновь при увеличении более чем на 20% количества опасных веществ на ОПО", "Разрабатывается вновь при изменении требований промышленной безопасности или по предписанию Ростехнадзора при выявлении несоответствия сведений", "Разрабатывается ежегодно для всех объектов IV класса опасности"], "ans": [0, 1, 2, 3], "ref": "Ст. 14 Федерального закона № 116-ФЗ и Приказ Ростехнадзора от 26.05.2026 № 184 (электронный реестр деклараций ПБ)."}, {"id": 815, "block": "a1", "multi": false, "q": "При превышении какого фактического срока службы техническое устройство, применяемое на ОПО, подлежит экспертизе промышленной безопасности, если в технической документации отсутствуют данные о сроке его службы?", "opts": ["Если фактический срок службы такого технического устройства превышает 10 лет (в соответствии с действующей редакцией ст. 7 ФЗ № 116-ФЗ)", "Только если фактический срок службы превышает 35 лет", "Через каждые 6 месяцев со дня ввода в эксплуатацию", "При отсутствии данных о сроке службы экспертиза промышленной безопасности вообще не проводится"], "ans": [0], "ref": "П. 2 ст. 7 Федерального закона № 116-ФЗ (в ред. ФЗ № 637-ФЗ, действ. с 01.09.2024): порог снижен с 20 лет до 10 лет при отсутствии в техдокументации данных о сроке службы."}, {"id": 816, "block": "a1", "multi": false, "q": "С какого момента заключение экспертизы промышленной безопасности (ЭПБ) может использоваться в целях, установленных Федеральным законом № 116-ФЗ?", "opts": ["Только со дня внесения этого заключения ЭПБ в реестр заключений экспертизы промышленной безопасности Ростехнадзором (его территориальным органом)", "С момента подписания договора на проведение экспертизы между заказчиком и экспертной организацией", "С момента устного сообщения эксперта главному инженеру предприятия", "Через 90 дней после оплаты счета экспертной организации независимо от регистрации в реестре"], "ans": [0], "ref": "Пп. 4–5 ст. 13 Федерального закона № 116-ФЗ и ФНП «Правила проведения экспертизы промышленной безопасности» (Приказ Ростехнадзора № 420)."}, {"id": 817, "block": "a1", "multi": false, "q": "В каком документе могут быть установлены обоснованные отступления от требований федеральных норм и правил в области промышленной безопасности, если при проектировании, строительстве или реконструкции ОПО недостаточно существующих требований или требуется отступление от них?", "opts": ["В обосновании безопасности опасного производственного объекта, подлежащем обязательной экспертизе промышленной безопасности", "В служебной записке главного механика на имя генерального директора", "В журнале приема-сдачи смен оперативного персонала", "В коллективном договоре предприятия по согласованию с профсоюзом"], "ans": [0], "ref": "П. 4 ст. 3 Федерального закона № 116-ФЗ: требования безопасности в таком случае устанавливаются в обосновании безопасности ОПО при наличии положительного заключения ЭПБ."}, {"id": 818, "block": "a1", "multi": false, "q": "Какой срок рассмотрения заявления о регистрации опасного производственного объекта в государственном реестре ОПО установлен Правилами регистрации с 1 марта 2026 года?", "opts": ["Не более 10 рабочих дней со дня регистрации заявления в регистрирующем органе (при подаче в электронной форме через ЕПГУ/систему РТН)", "Не более 60 рабочих дней со дня подачи бумажного заявления", "90 календарных дней с обязательным выездом комиссии министерства", "Регистрация происходит раз в год единым списком 31 декабря"], "ans": [0], "ref": "Постановление Правительства РФ № 1363 (действует с 01.03.2026): срок рассмотрения заявления о регистрации ОПО сокращен с 20 до 10 рабочих дней."}, {"id": 819, "block": "a1", "multi": false, "q": "В какой срок эксплуатирующая организация обязана направить заявление о регистрации введенного в эксплуатацию опасного производственного объекта в государственном реестре ОПО?", "opts": ["Не позднее 10 рабочих дней со дня начала эксплуатации опасного производственного объекта", "До начала проектирования объекта", "В течение 1 года после пуска объекта на полную мощность", "Не позднее 90 календарных дней после первой плановой проверки"], "ans": [0], "ref": "Административный регламент и Правила регистрации ОПО в государственном реестре ОПО: заявление подается не позднее 10 рабочих дней со дня начала эксплуатации ОПО."}, {"id": 820, "block": "a1", "multi": false, "q": "Что в соответствии со статьей 1 Федерального закона № 116-ФЗ признается АВАРИЕЙ, а что — ИНЦИДЕНТОМ на опасном производственном объекте?", "opts": ["Авария — разрушение сооружений и (или) технических устройств на ОПО, неконтролируемые взрыв и (или) выброс опасных веществ; инцидент — отказ или повреждение технических устройств на ОПО, отклонение от установленного режима технологического процесса", "Авария — любое микроповреждение работника; инцидент — опоздание работника на смену", "Авария — плановая остановка цеха на капремонт; инцидент — отключение бытового кондиционера в офисе", "Понятия «авария» и «инцидент» в 116-ФЗ полностью тождественны"], "ans": [0], "ref": "Ст. 1 Федерального закона № 116-ФЗ: четкое разграничение понятий «авария» и «инцидент»."}, {"id": 821, "block": "a1", "multi": false, "q": "В какой срок эксплуатирующая организация обязана передать оперативное сообщение об аварии или инциденте на ОПО в территориальный орган Ростехнадзора и каков базовый срок технического расследования причин аварии?", "opts": ["Оперативное сообщение — в течение 24 часов с момента возникновения аварии (инцидента); срок технического расследования аварии — не более 15 рабочих дней (с правом продления не более чем на 15 рабочих дней)", "Оперативное сообщение — в течение 10 суток; срок расследования — 6 месяцев", "Оперативное сообщение — при сдаче годового отчета до 1 апреля; расследование не проводится", "Оперативное сообщение — в течение 30 дней; срок расследования — 3 календарных дня"], "ans": [0], "ref": "Порядок проведения технического расследования причин аварий, инцидентов и случаев утраты взрывчатых материалов промышленного назначения, утв. Приказом Ростехнадзора от 08.12.2020 № 503."}, {"id": 822, "block": "a1", "multi": false, "q": "Кто возглавляет специальную комиссию по техническому расследованию причин аварии на опасном производственном объекте и кто финансирует расходы на такое расследование?", "opts": ["Комиссию возглавляет представитель Ростехнадзора (или его территориального органа); финансирование расходов на техническое расследование осуществляется организацией, эксплуатирующей ОПО", "Комиссию возглавляет генеральный директор самой организации; расходы оплачиваются из федерального бюджета", "Комиссию возглавляет представитель страховой компании; расходы делятся поровну между работниками цеха", "Комиссию возглавляет инспектор ГИТ; расходы несет фонд социального страхования"], "ans": [0], "ref": "Пп. 2 и 7 ст. 12 Федерального закона № 116-ФЗ."}, {"id": 823, "block": "a1", "multi": false, "q": "С какой периодичностью эксплуатирующая организация направляет в территориальный орган Ростехнадзора информацию о произошедших инцидентах на ОПО?", "opts": ["Не реже одного раза в квартал (информацию о количестве инцидентов, их причинах и принятых мерах)", "Один раз в 5 лет", "Ежедневно до 08:00 утра даже при отсутствии инцидентов", "Только при ликвидации юридического лица"], "ans": [0], "ref": "Раздел III Порядка, утв. Приказом Ростехнадзора № 503: учет инцидентов ведется организацией с ежеквартальной подачей сводной информации в территориальный орган РТН."}, {"id": 824, "block": "a1", "multi": false, "q": "Какой вид государственного надзора устанавливается в отношении опасных производственных объектов I класса опасности?", "opts": ["Режим постоянного государственного надзора, а также плановые проверки не чаще чем 1 раз в течение 1 года", "Плановые проверки не чаще 1 раза в 5 лет без постоянного надзора", "Полное освобождение от проверок на весь срок действия лицензии", "Только муниципальный земельный контроль"], "ans": [0], "ref": "П. 5.1 и п. 11 ст. 16 Федерального закона № 116-ФЗ: в отношении ОПО I класса опасности устанавливается режим постоянного государственного надзора."}, {"id": 825, "block": "a1", "multi": false, "q": "Какова периодичность проведения плановых проверок Ростехнадзором в отношении ОПО II, III и IV классов опасности?", "opts": ["Для ОПО II класса — не чаще 1 раза в год; для ОПО III класса — не чаще 1 раза в 3 года; в отношении ОПО IV класса опасности плановые проверки НЕ проводятся", "Для всех классов опасности II, III и IV — ежегодно", "Для II класса — раз в 5 лет, для IV класса — каждые полгода", "Для III и IV классов — только документарные проверки каждые 6 месяцев"], "ans": [0], "ref": "Пп. 5.1–5.2 ст. 16 Федерального закона № 116-ФЗ: для IV класса опасности плановые проверки не проводятся."}, {"id": 826, "block": "a1", "multi": false, "q": "Обязан ли владелец опасного производственного объекта заключить договор обязательного страхования гражданской ответственности за причинение вреда в результате аварии (ОСГОП) и какова страховая выплата в части возмещения вреда жизни каждого потерпевшего?", "opts": ["Да, обязан до ввода ОПО в эксплуатацию (регистрации); размер страховой выплаты за вред жизни потерпевшего по ФЗ № 225-ФЗ составляет 3 миллиона рублей (с учетом повышенного лимита)", "Страхование является сугубо добровольным для объектов I–III классов опасности", "Обязан только после первой аварии на объекте; лимит выплаты — 100 тысяч рублей", "Договор ОСГОП заменяется полисом ОСАГО на служебный транспорт директора"], "ans": [0], "ref": "Ст. 15 ФЗ № 116-ФЗ и ст. 4, 6.1 Федерального закона от 27.07.2010 № 225-ФЗ (в действующей редакции): эксплуатация без договора ОСГОП запрещена; страховая сумма за вред жизни/здоровью каждого потерпевшего — до 3 млн руб."}, {"id": 827, "block": "a1", "multi": false, "q": "Какие категории экспертов в области промышленной безопасности установлены законодательством в зависимости от класса опасности ОПО, в отношении которых они вправе проводить экспертизу?", "opts": ["Эксперт I категории (вправе проводить ЭПБ для ОПО I, II, III и IV классов), II категории (для ОПО II, III и IV классов), III категории (для ОПО III и IV классов опасности)", "Только одна единая категория эксперта без деления по классам ОПО", "Пять разрядов экспертов — с 1-го по 5-й разряд", "Эксперты делятся только на штатных и внештатных без аттестации в Ростехнадзоре"], "ans": [0], "ref": "Положение об аттестации экспертов в области промышленной безопасности (Постановление Правительства РФ от 02.06.2022 № 1009): установлены I, II и III категории экспертов."}, {"id": 828, "block": "a1", "multi": false, "q": "Кто несет ответственность за полноту и достоверность сведений, содержащихся в декларации промышленной безопасности опасного производственного объекта?", "opts": ["Руководитель организации, эксплуатирующей опасный производственный объект, утвердивший декларацию промышленной безопасности", "Системный администратор, отправивший файл через портал Госуслуг", "Инспектор территориального управления Ростехнадзора", "Специалист кадровой службы предприятия"], "ans": [0], "ref": "П. 6 ст. 14 Федерального закона № 116-ФЗ: декларацию утверждает руководитель эксплуатирующей организации, который несет ответственность за полноту и достоверность сведений."}, {"id": 829, "block": "a1", "multi": false, "q": "Какой минимальный количественный состав аттестационной комиссии организации (АКО) должен обеспечиваться при проведении аттестации работников по промышленной безопасности с применением ЕПТ?", "opts": ["Комиссия формируется локальным актом организации; при этом проверка знаний (тестирование) проводится исключительно с применением средств Единого портала тестирования (ЕПТ), а члены комиссии сами должны быть аттестованы по соответствующим областям", "Любой 1 человек из бухгалтерии без использования ЕПТ по бумажным билетам", "Не менее 15 человек с обязательным участием прокурора района", "Аттестационные комиссии организаций полностью запрещены с 2024 года"], "ans": [0], "ref": "Пп. 5, 9 и 36 Положения об аттестации, утв. Постановлением Правительства РФ № 13: тестирование в комиссии организации проводится через ЕПТ, а члены АК обязаны иметь ДПО и аттестацию."}, {"id": 830, "block": "a1", "multi": false, "q": "Что является юридическим подтверждением прохождения работником аттестации в области промышленной безопасности и с какого момента работник считается аттестованным?", "opts": ["Запись в реестре аттестованных лиц (проверка через сервис ЕПТ / выписка из протокола); лицо считается аттестованным со дня внесения сведений в реестр аттестованных лиц", "Только ламинированное бумажное удостоверение с гербовой сургучной печатью", "Справка от учебного центра о прослушивании курса лекций", "Запись в трудовой книжке работника"], "ans": [0], "ref": "П. 8 ст. 14.1 Федерального закона № 116-ФЗ и пп. 48–52 Положения, утв. Постановлением Правительства РФ № 13: подтверждением является запись в реестре аттестованных лиц."}, {"id": 831, "block": "b9", "multi": false, "q": "Какой класс опасности присваивается опасному производственному объекту, если единственным признаком опасности на нем является эксплуатация стационарно установленных грузоподъемных механизмов (кранов, подъемников/вышек)?", "opts": ["IV класс опасности (низкая опасность) — за исключением канатных дорог и фуникулеров, которым могут присваиваться более высокие классы", "I класс опасности (чрезвычайно высокая опасность)", "II класс опасности", "Такие объекты вообще не регистрируются в госреестре ОПО ни при каких условиях"], "ans": [0], "ref": "П. 3 Приложения 2 к Федеральному закону № 116-ФЗ: для ОПО со стационарно установленными грузоподъемными механизмами устанавливается IV класс опасности."}, {"id": 832, "block": "b9", "multi": true, "q": "Какие подъемные сооружения НЕ подлежат учету в территориальных органах Ростехнадзора согласно ФНП № 461 (выберите все верные варианты)?", "opts": ["Краны мостового типа и консольные краны грузоподъемностью до 10 т включительно, управляемые с пола посредством кнопочного аппарата, подвешенного на кране, или со стационарного пульта, а также дистанционно по радиоканалу", "Краны стрелового типа грузоподъемностью до 1 т включительно", "Краны стрелового типа с постоянным вылетом или не снабженные механизмом поворота", "Подъемные сооружения с ручным приводом механизмов передвижения и подъема", "Автомобильные стреловые краны грузоподъемностью 25 т и башенные краны"], "ans": [0, 1, 2, 3], "ref": "П. 145 ФНП «Правила безопасности опасных производственных объектов, на которых используются подъемные сооружения» (Приказ Ростехнадзора от 26.11.2020 № 461)."}, {"id": 833, "block": "b9", "multi": false, "q": "Какие три категории ответственных инженерно-технических работников (специалистов) обязана назначить распорядительным актом организация, эксплуатирующая ОПО с подъемными сооружениями?", "opts": ["1) Специалиста, ответственного за осуществление производственного контроля при эксплуатации ПС; 2) специалиста, ответственного за содержание ПС в исправном состоянии; 3) специалиста, ответственного за безопасное производство работ с применением ПС", "Главного энергетика, инспектора отдела кадров и кладовщика склада стропов", "Только одного крановщика старшего разряда с правом самоконтроля", "Специалиста по пожарной безопасности, эколога и механика гаража"], "ans": [0], "ref": "Пп. 22 («ж»–«и») ФНП по ПС (Приказ Ростехнадзора № 461)."}, {"id": 834, "block": "b9", "multi": false, "q": "Допускается ли возлагать обязанности специалиста, ответственного за содержание ПС в исправном состоянии, и специалиста, ответственного за безопасное производство работ с применением ПС, на одного инженерно-технического работника?", "opts": ["Да, допускается по решению эксплуатирующей организации (при этом НЕ допускается совмещать обязанности специалиста по производственному контролю при эксплуатации ПС с обязанностями ответственного за исправное состояние или безопасное производство работ — кроме отдельных случаев, установленных ФНП)", "Категорически запрещено на любых предприятиях независимо от численности кранов", "Обязанности всех трех специалистов обязан выполнять лично машинист крана", "Допускается возлагать только на стропальщика 2-го разряда"], "ans": [0], "ref": "П. 22 ФНП по ПС (Приказ Ростехнадзора № 461) и разъяснения Ростехнадзора по областям Б.9.3."}, {"id": 835, "block": "b9", "multi": false, "q": "Какие области аттестации Ростехнадзора по Приказу № 285 соответствуют эксплуатации ОПО с подъемными сооружениями (включая подъем грузов и людей) и проектированию/строительству/реконструкции/капремонту таких ОПО?", "opts": ["Шифр Б.9.3 — эксплуатация ОПО с ПС (объединившая прежние Б.9.3 и Б.9.4); шифр Б.9.4 — проектирование, строительство, реконструкция, техперевооружение, капремонт, консервация, ликвидация ОПО с ПС; шифр Б.9.5 — монтаж, наладка, обслуживание и ремонт ПС", "Шифр Б.8.1 и Б.8.3", "Шифр Б.7.1 и Б.7.4", "Шифр Г.1.1 и В.1"], "ans": [0], "ref": "Пп. 77–79 Перечня областей аттестации, утв. Приказом Ростехнадзора от 09.08.2023 № 285 (действует до 01.09.2030)."}, {"id": 836, "block": "b9", "multi": false, "q": "С какой периодичностью должны проводиться частичное (ЧТО) и полное (ПТО) техническое освидетельствование подъемных сооружений в течение нормативного срока службы?", "opts": ["Частичное (ЧТО) — не реже 1 раза в 12 месяцев; полное (ПТО) — не реже 1 раза в 3 года (для редко используемых ПС — не реже 1 раза в 5 лет)", "ЧТО — ежемесячно; ПТО — ежегодно", "ЧТО — 1 раз в 3 года; ПТО — 1 раз в 10 лет", "Техническое освидетельствование проводится только один раз перед утилизацией крана"], "ans": [0], "ref": "Пп. 166–167 ФНП по ПС (Приказ Ростехнадзора № 461)."}, {"id": 837, "block": "b9", "multi": false, "q": "Какой испытательной нагрузкой, на какой высоте от земли и в течение какого времени проводятся статические испытания стреловых и мостовых кранов при полном техническом освидетельствовании?", "opts": ["Нагрузкой 125% (1,25 × Q) от паспортной грузоподъемности, груз поднимается на высоту 100–200 мм и выдерживается в течение 10 минут", "Нагрузкой 110% на высоте 2 метров в течение 30 минут", "Нагрузкой 200% на максимальной высоте подъема крюка в течение 1 часа", "Нагрузкой 100% на высоте 500 мм в течение 3 минут"], "ans": [0], "ref": "Пп. 172, 179 ФНП по ПС (Приказ Ростехнадзора № 461): статические испытания кранов проводятся нагрузкой на 25% превышающей паспортную г/п на высоте 100–200 мм в течение 10 минут."}, {"id": 838, "block": "b9", "multi": false, "q": "Какой нагрузкой проводятся динамические испытания грузоподъемного крана и какова их основная цель?", "opts": ["Грузом, масса которого на 10% превышает паспортную грузоподъемность (1,1 × Q), с целью проверки действия механизмов крана и их тормозов", "Грузом на 50% больше паспортной грузоподъемности для проверки прочности металлоконструкции моста", "Без груза на холостом ходу для проверки звукового сигнала", "Грузом 80% от номинала для калибровки анемометра"], "ans": [0], "ref": "П. 174 ФНП по ПС (Приказ Ростехнадзора № 461)."}, {"id": 839, "block": "b9", "multi": false, "q": "В каком случае при производстве работ стреловым самоходным краном вблизи воздушной линии электропередачи (ВЛ) обязательно оформление наряда-допуска, определяющего безопасные условия работы?", "opts": ["При работе на расстоянии ближе 30 м от подъемной выдвижной части крана (или груза) в любом ее положении до вертикальной плоскости, образуемой проекцией на землю ближайшего провода ВЛ напряжением более 50 В", "Только при работе непосредственно под проводами ВЛ 110 кВ на расстоянии менее 2 м", "Только при работе в ночное время ближе 100 м от трансформаторной подстанции", "Наряд-допуск вблизи ВЛ требуется только для гусеничных кранов г/п свыше 50 т"], "ans": [0], "ref": "Пп. 113–115 ФНП по ПС (Приказ Ростехнадзора № 461): охранно-контрольная зона выдачи наряда-допуска для стреловых кранов — менее 30 м от крайнего провода ВЛ свыше 50 В."}, {"id": 840, "block": "b9", "multi": false, "q": "Кто выдает крановщику наряд-допуск на работу стрелового крана на расстоянии менее 30 м от крайнего провода ВЛ и требуется ли письменное разрешение владельца линии при работе непосредственно в охранной зоне ВЛ?", "opts": ["Наряд-допуск выдается эксплуатирующей кран организацией (подписывается руководителем/гл. инженером); а при работе в пределах охранной зоны ВЛ или воздушной сети — только при наличии разрешения организации, эксплуатирующей линию электропередачи", "Наряд-допуск выписывает сам крановщик в путевом листе без участия ИТР и энергетиков", "Разрешение выдает диспетчер ГИБДД", "Достаточно устного инструктажа от стропальщика"], "ans": [0], "ref": "Пп. 114–116 ФНП по ПС (Приказ Ростехнадзора № 461)."}, {"id": 841, "block": "b9", "multi": false, "q": "В каких случаях решение о пуске подъемного сооружения в работу принимается комиссией с участием представителя территориального органа Ростехнадзора?", "opts": ["При пуске в работу после монтажа на новом объекте башенных кранов (кроме быстромонтируемых), мостовых кранов, кранов портальных, подъемников (вышек) для перемещения людей, а также после реконструкции или смены эксплуатирующей организации для ПС, требующих монтажа", "Ежедневно перед началом каждой рабочей смены", "После замены перегоревшей лампы в кабине крановщика", "После проведения ежегодного частичного технического освидетельствования автокрана"], "ans": [0], "ref": "Пп. 136–139 ФНП по ПС (Приказ Ростехнадзора № 461)."}, {"id": 842, "block": "b9", "multi": false, "q": "На какую высоту следует предварительно поднять груз перед началом его горизонтального перемещения для проверки правильности строповки и надежности действия тормоза ПС?", "opts": ["Не более чем на 200–300 мм от уровня площадки", "На 1,0–1,5 м", "На 50 мм", "Сразу на проектную высоту этажа"], "ans": [0], "ref": "Пп. 107, 152 ФНП по ПС (Приказ Ростехнадзора № 461)."}, {"id": 843, "block": "b9", "multi": false, "q": "На какую минимальную высоту выше встречающихся на пути предметов необходимо предварительно поднять груз при его горизонтальном перемещении краном?", "opts": ["Не менее чем на 500 мм (0,5 м) выше встречающихся на пути предметов", "Не менее чем на 2,0 м", "Достаточно зазора 50 мм", "На высоту роста стропальщика (1,8 м)"], "ans": [0], "ref": "П. 111 ФНП по ПС (Приказ Ростехнадзора № 461): при горизонтальном перемещении груз должен быть предварительно поднят на 500 мм выше встречающихся на пути предметов."}, {"id": 844, "block": "b9", "multi": false, "q": "При какой максимальной скорости ветра и каких условиях допускается подъем и транспортировка людей с применением кранов в специализированной люльке (кабине)?", "opts": ["По специально разработанному ППРк, в паспортизированной люльке с жестким ограждением не ниже 1,1 м, при скорости ветра не более 10 м/с и использовании страховочных привязей с креплением к точкам анкеровки внутри люльки", "При скорости ветра до 20 м/с в деревянном строительном поддоне для кирпича", "На крюковой подвеске на текстильных стропах без люльки при ветре до 15 м/с", "Подъем людей кранами запрещен ФНП № 461 в любых ситуациях без исключений"], "ans": [0], "ref": "Пп. 73, 237–246 ФНП по ПС (Приказ Ростехнадзора № 461): скорость ветра при подъеме людей в люльке не должна превышать 10 м/с."}, {"id": 845, "block": "b9", "multi": false, "q": "Какое минимальное расстояние по горизонтали должно соблюдаться между выступающими частями передвигающегося наземного крана (или складываемым грузом) и строениями, штабелями грузов и другими предметами на высоте до 2 м от уровня земли?", "opts": ["Не менее 700 мм (а на высоте более 2 м — не менее 400 мм); при складировании грузов у стен, колонн и оборудования — не менее 1,0 м от стен/колонн", "Не менее 150 мм на любой высоте", "Не менее 5 метров во всех направлениях", "Вплотную без зазора при наличии сигнальщика"], "ans": [0], "ref": "Пп. 102, 121 ФНП по ПС (Приказ Ростехнадзора № 461)."}, {"id": 846, "block": "b9", "multi": true, "q": "В каких случаях категорически ЗАПРЕЩАЕТСЯ подъем и перемещение груза грузоподъемными кранами согласно ФНП № 461 (выберите все верные варианты)?", "opts": ["Груза, масса которого неизвестна или превышает грузоподъемность крана для данного вылета стрелы", "Груза, засыпанного землей, примерзшего к земле, заложенного другими грузами, укрепленного болтами или залитого бетоном", "Подтягивание груза по земле, полу или рельсам крюком крана при наклонном положении грузовых канатов без применения направляющих блоков", "Нахождение людей под стрелой при ее подъеме и опускании, а также нахождение людей на поднимаемом грузе или в полувагоне/кузове автомобиля при опускании и подъеме груза грейфером или электромагнитом", "Перемещение пачки металла с применением траверсы по утвержденной схеме строповки"], "ans": [0, 1, 2, 3], "ref": "П. 119 и п. 152 ФНП по ПС (Приказ Ростехнадзора № 461)."}, {"id": 847, "block": "b9", "multi": false, "q": "В каком случае при производстве работ кранами обязательно должен назначаться сигнальщик из числа аттестованных стропальщиков?", "opts": ["Когда зона, обслуживаемая подъемным сооружением, полностью не просматривается из кабины управления крановщика (оператора), и при отсутствии между крановщиком и стропальщиком радио- или телефонной связи", "Только при массе груза менее 50 кг", "Только при работе ручной талью", "Сигнальщика назначает водитель грузовика из числа случайных прохожих"], "ans": [0], "ref": "П. 109 ФНП по ПС (Приказ Ростехнадзора № 461): сигнальщик назначается специалистом, ответственным за безопасное производство работ с применением ПС, из числа стропальщиков."}, {"id": 848, "block": "b9", "multi": false, "q": "Как оформляется и выполняется работа по подъему и перемещению одного груза одновременно двумя или несколькими кранами («спаренная работа ПС»)?", "opts": ["Только в соответствии с ППРк, в котором приведены схемы строповки и перемещения с указанием последовательности операций, положения грузовых канатов и распределения нагрузки (не выше грузоподъемности каждого крана), под непосредственным руководством специалиста, ответственного за безопасное производство работ с применением ПС", "По устной команде старшего крановщика без разработки ППРк", "Разрешается перегрузка одного из кранов до 125% при недогрузке второго", "Спаренная работа двух кранов полностью запрещена в РФ"], "ans": [0], "ref": "П. 106 ФНП по ПС (Приказ Ростехнадзора № 461)."}, {"id": 849, "block": "b9", "multi": false, "q": "Какой прибор безопасности автоматически отключает механизмы подъема груза и изменения вылета стрелы при превышении грузового момента свыше допустимого и какую погрешность срабатывания имеет ограничитель грузоподъемности?", "opts": ["Ограничитель грузоподъемности (ОНК / ОГМ): должен автоматически отключать механизмы подъема груза и механизмы, включение которых увеличивает грузовой момент, при перегрузке, превышающей грузоподъемность для данного вылета более чем на 10% (для башенных/портальных/мостовых — согласно паспорту, не более 10–15%)", "Анемометр: отключает двигатель шасси при порыве ветра 5 м/с", "Крен-указатель: блокирует лебедку при наклоне 0,5 градуса", "Тахометр: ограничивает обороты вентилятора отопителя кабины"], "ans": [0], "ref": "Пп. 86–92 ФНП по ПС (Приказ Ростехнадзора № 461) и ТР ТС 010/2011."}, {"id": 850, "block": "b9", "multi": false, "q": "Каким прибором должны быть оснащены башенные краны (высотой до верха оголовка более 15 м), козловые краны (пролетом более 16 м), портальные и кабельные краны для контроля ветровой нагрузки?", "opts": ["Анемометром (или сигнализатором давления ветра), автоматически включающим звуковую и световую сигнализацию при достижении предельно допустимой скорости ветра, указанной в паспорте крана", "Барометром-анероидом на вахте КПП", "Гигрометром влажности воздуха в кабине", "Только тканевым ветровым конусом без сигнализации"], "ans": [0], "ref": "ТР ТС 010/2011 и ФНП по ПС (Приказ Ростехнадзора № 461)."}, {"id": 851, "block": "b9", "multi": false, "q": "С какой периодичностью специалист, ответственный за безопасное производство работ с применением ПС (или назначенное лицо), обязан проводить осмотр съемных грузозахватных приспособлений (стропов, захватов, траверс) и тары в процессе эксплуатации?", "opts": ["Траверс, клещей, захватов и тары — каждый месяц; стропов (за исключением редко используемых) — каждые 10 дней; редко используемых СГП — перед выдачей их в работу (кроме того, стропальщик осматривает их перед каждым применением)", "Один раз в год во время инвентаризации склада", "Один раз в 3 года одновременно с ПТО крана", "Только при покупке новых стропов"], "ans": [0], "ref": "П. 225 ФНП по ПС (Приказ Ростехнадзора № 461): траверсы/захваты/тара — раз в месяц, стропы — каждые 10 дней с записью в журнале учета и осмотра СГП."}, {"id": 852, "block": "b9", "multi": false, "q": "При каком поверхностном износе или коррозии проволок стальной канат стропа или крана подлежит обязательной браковке (даже при отсутствии обрывов проволок)?", "opts": ["При уменьшении диаметра каната в результате поверхностного износа или коррозии на 7% и более по сравнению с номинальным диаметром (или на 40% и более первоначального диаметра наружных проволок), а также при наличии оборванной пряди, «корзинообразной» деформации, выдавливания сердечника или местного перегиба", "Только при уменьшении диаметра каната на 50%", "При легком потемнении смазки без износа проволок", "Канаты бракуются исключительно по истечении 10 лет хранения"], "ans": [0], "ref": "Приложение № 3 и № 4 к ФНП по ПС (Приказ Ростехнадзора № 461): нормы браковки стальных канатов ПС и канатных стропов."}, {"id": 853, "block": "b9", "multi": false, "q": "При каком износе зева грузового крюка и при каком удлинении звена цепного стропа они подлежат изъятию из эксплуатации (браковке)?", "opts": ["Крюк бракуется при износе зева более 10% от первоначальной высоты вертикального сечения (а также при трещинах и неисправности предохранительного замка); цепной строп бракуется при удлинении звена цепи более 3% от первоначального размера или уменьшении диаметра сечения звена вследствие износа более 10%", "Крюк бракуется при износе зева более 30%; цепной строп — при удлинении звена на 25%", "Предохранительный замок на крюке не является обязательным при подъеме поддонов", "Цепные стропы не подлежат браковке и разрешается соединять порванные звенья болтами"], "ans": [0], "ref": "П. 199 и Приложение № 4 к ФНП по ПС (Приказ Ростехнадзора № 461)."}, {"id": 854, "block": "b9", "multi": false, "q": "При каком предельном угле наклона площадки допускается установка стрелового самоходного крана или подъемника (вышки) на выносные опоры (аутригеры)?", "opts": ["Угол наклона не должен превышать величины, указанной в паспорте и руководстве по эксплуатации ПС (как правило, не более 3°); при этом кран/подъемник должен быть установлен на все имеющиеся выносные опоры с инвентарными подкладками на прочном основании", "Допускается установка под углом до 15° с выдвижением аутригеров только с одной стороны", "Разрешается подкладывать под опоры случайные обрезки досок, силикатный кирпич и куски льда", "Угол наклона не контролируется, если груз легче 3 тонн"], "ans": [0], "ref": "Пп. 99–101, 129–133 ФНП по ПС (Приказ Ростехнадзора № 461)."}, {"id": 855, "block": "b9", "multi": false, "q": "На каком минимальном расстоянии от основания откоса котлована или канавы глубиной 2 м в песчаном и гравийном грунте (при ненасыпном грунте без крепления стенок) разрешается устанавливать стреловой кран или автовышку?", "opts": ["На расстоянии не менее 2,5 м от основания откоса (согласно таблице ФНП № 461 для глубины 2 м и песчаного/гравийного грунта; при невозможности соблюдения расстояния откос должен быть укреплен в соответствии с ППРк)", "Прямо на бровке откоса в 0,3 м от края ямы", "Для песчаного грунта расстояние от края котлована не нормируется", "На расстоянии 0,8 м независимо от глубины котлована"], "ans": [0], "ref": "П. 101 и Приложение № 1 к ФНП по ПС (Приказ Ростехнадзора № 461): минимальное расстояние от основания откоса котлована до ближайших опор ПС."}, {"id": 856, "block": "b9", "multi": false, "q": "Кто разрабатывает и утверждает проекты производства работ с применением подъемных сооружений (ППРк) и технологические карты (ТК) погрузочно-разгрузочных работ?", "opts": ["Разрабатываются специалистами, имеющими опыт работы с ПС и аттестованными в области промышленной безопасности (Б.9.3 / Б.9.4), и утверждаются руководителем эксплуатирующей или подрядной организации, выполняющей работы; крановщики и стропальщики знакомятся с ними под подпись до начала работ", "Разрабатываются водителем длинномера устно прямо перед разгрузкой", "Утверждаются исключительно в центральном аппарате Ростехнадзора в Москве", "Для строительно-монтажных работ башенными и автомобильными кранами ППРк не требуется"], "ans": [0], "ref": "Пп. 103, 155–163 ФНП по ПС (Приказ Ростехнадзора № 461)."}, {"id": 857, "block": "b9", "multi": false, "q": "Где должен храниться ключ-марка (ключ блокировки пульта управления) башенного, мостового или козлового крана в перерывах и по окончании смены, а также на время ремонта или осмотра крана на крановом пути?", "opts": ["При уходе с крана крановщик обязан перевести все контроллеры в нулевое положение, отключить вводной рубильник, запереть кабину и изъять ключ-марку; при выходе ремонтного персонала на галерею/мост крана ключ-марка передается лицу, производящему осмотр или ремонт (по наряду-допуску)", "Ключ-марка приваривается к пульту, чтобы не потерялся", "Ключ-марка всегда остается вставленным во включенном положении", "Ключ-марку забирает любой разнорабочий цеха"], "ans": [0], "ref": "ФНП по ПС (Приказ Ростехнадзора № 461): марочная система допуска и исключение несанкционированного пуска ПС."}, {"id": 858, "block": "b9", "multi": false, "q": "С какой периодичностью должна проводиться комплексная проверка состояния рельсового кранового пути наземных и надземных рельсовых ПС?", "opts": ["Плановая проверка состояния рельсовых путей проводится не реже 1 раза в 12 месяцев (после каждых 24 смен проводится периодический осмотр), а комплексное обследование рельсовых путей — не реже 1 раза в 3 года", "Только один раз при строительстве цеха", "Один раз в 10 лет без нивелировки", "Рельсовые пути мостовых кранов обследованию не подлежат"], "ans": [0], "ref": "Раздел «Рельсовые пути» (пп. 203–214) ФНП по ПС (Приказ Ростехнадзора № 461)."}, {"id": 859, "block": "b9", "multi": false, "q": "Какое минимальное число витков каната должно оставаться на грузовом барабане лебедки крана при самом низшем возможном положении грузозахватного органа (крюковой подвески)?", "opts": ["Не менее 1,5 витка, не считая витков, находящихся под зажимным устройством", "Допускается полное сматывание всех витков до зажима", "Не менее 10 витков для любых талей", "Ровно полвитка"], "ans": [0], "ref": "ТР ТС 010/2011 и ФНП по ПС (Приказ Ростехнадзора № 461): запас каната на барабане — не менее 1,5 витка без учета закрепленных под зажимом."}, {"id": 860, "block": "b9", "multi": false, "q": "В каком случае отработавшее назначенный срок службы подъемное сооружение (подлежащее учету в РТН) может быть допущено к дальнейшей эксплуатации?", "opts": ["Только при наличии положительного заключения экспертизы промышленной безопасности (ЭПБ), внесенного в реестр заключений ЭПБ Ростехнадзора", "По устному распоряжению главного механика после покраски стрелы", "Автоматически продлевается на 10 лет при отсутствии трещин при визуальном осмотре крановщиком", "По акту бухгалтерии о полной амортизации основного средства"], "ans": [0], "ref": "Пп. 24, 253–260 ФНП по ПС (Приказ Ростехнадзора № 461) и ст. 7, 13 ФЗ № 116-ФЗ."}, {"id": 861, "block": "b8", "multi": false, "q": "На какое оборудование распространяются требования ФНП «Правила промышленной безопасности при использовании оборудования, работающего под избыточным давлением» (Приказ Ростехнадзора № 536)?", "opts": ["На оборудование, работающее под избыточным давлением более 0,07 МПа пара, газа (в газообразном, сжиженном состоянии) или воды при температуре нагрева более 115 °C, а также иных жидкостей при температуре, превышающей температуру их кипения при избыточном давлении 0,07 МПа", "На любые водопроводные трубы холодной воды давлением 0,3 МПа и бытовые термосы", "Только на оборудование с давлением свыше 10 МПа", "На вакуумные сушильные камеры и воздушные резервуары тормозов автомобилей"], "ans": [0], "ref": "Пп. 2–5 ФНП ОРПД (Приказ Ростехнадзора от 15.12.2020 № 536)."}, {"id": 862, "block": "b8", "multi": true, "q": "Какое оборудование под избыточным давлением НЕ подлежит постановке на учет в территориальных органах Ростехнадзора согласно п. 223 ФНП № 536 (выберите все верные варианты)?", "opts": ["Сосуды со средой 1-й группы (по ТР ТС 032/2013) при температуре стенки не более 200 °C, у которых произведение рабочего давления (МПа) на вместимость (м³) не превышает 0,05", "Сосуды со средой 2-й группы (по ТР ТС 032/2013) при температуре стенки не более 200 °C, у которых произведение рабочего давления (МПа) на вместимость (м³) не превышает 1,0", "Бочки для перевозки сжиженных газов и баллоны вместимостью до 100 литров включительно", "Трубопроводы пара и горячей воды категории Iэ с внутренним диаметром 70 мм и менее, а также категорий IIэ, IIIэ, IVэ с внутренним диаметром 100 мм и менее", "Паровые котлы с рабочим давлением 1,6 МПа и вместимостью 5 м³"], "ans": [0, 1, 2, 3], "ref": "П. 223 ФНП ОРПД (Приказ Ростехнадзора № 536)."}, {"id": 863, "block": "b8", "multi": false, "q": "В какой срок после принятия решения о вводе в эксплуатацию и пуске в работу оборудования под давлением (подлежащего учету) эксплуатирующая организация обязана направить информацию в территориальный орган Ростехнадзора для постановки его на учет?", "opts": ["Не позднее 10 рабочих дней со дня принятия решения о вводе оборудования в эксплуатацию", "В течение 6 месяцев после пуска котельной", "Только при прохождении первой плановой проверки через 3 года", "За 90 дней до покупки котла у завода-изготовителя"], "ans": [0], "ref": "П. 224 ФНП ОРПД (Приказ Ростехнадзора № 536)."}, {"id": 864, "block": "b8", "multi": false, "q": "Какой класс опасности присваивается ОПО, использующему оборудование под избыточным давлением более 0,07 МПа или при температуре нагрева воды более 115 °C (при отсутствии иных опасных веществ I–II классов)?", "opts": ["III класс опасности — при осуществлении теплоснабжения населения и социально значимых категорий потребителей, а также при давлении более 1,6 МПа (или температуре рабочей среды более 250 °C); IV класс опасности — в иных случаях", "Всегда I класс опасности независимо от давления", "Всегда II класс опасности", "Класс опасности котельным и сосудам не присваивается"], "ans": [0], "ref": "П. 2 Приложения 2 к Федеральному закону № 116-ФЗ."}, {"id": 865, "block": "b8", "multi": false, "q": "Какой класс точности должны иметь манометры, устанавливаемые на оборудовании под давлением (сосудах, котлах, трубопроводах)?", "opts": ["Не ниже 2,5 — при рабочем давлении до 2,5 МПа включительно; не ниже 1,5 — при рабочем давлении свыше 2,5 до 14 МПа включительно; не ниже 1,0 — при рабочем давлении свыше 14 МПа", "Класс точности 4,0 для любых давлений до 40 МПа", "Класс точности 0,1 для всех бытовых и промышленных сосудов", "Класс точности манометров правилами не регламентируется"], "ans": [0], "ref": "П. 319 и п. 354 ФНП ОРПД (Приказ Ростехнадзора № 536)."}, {"id": 866, "block": "b8", "multi": false, "q": "Каким должен быть минимальный номинальный диаметр корпуса манометра в зависимости от высоты его установки от уровня площадки наблюдения и допускается ли установка манометров на высоте более 5 метров?", "opts": ["На высоте до 2 м — не менее 100 мм; на высоте от 2 до 3 м — не менее 160 мм; на высоте от 3 до 5 м — не менее 250 мм (либо устанавливается дублирующий сниженный манометр); установка манометров на высоте более 5 м без сниженного дублирующего не допускается", "Диаметр 40 мм на любой высоте до 10 метров", "На высоте 4 м достаточно манометра диаметром 50 мм с биноклем у оператора", "Диаметр зависит только от цвета корпуса манометра"], "ans": [0], "ref": "П. 322 и п. 357 ФНП ОРПД (Приказ Ростехнадзора № 536)."}, {"id": 867, "block": "b8", "multi": true, "q": "В каких случаях манометр НЕ допускается к применению на оборудовании, работающем под избыточным давлением (выберите все верные варианты)?", "opts": ["Отсутствует пломба или клеймо с отметкой о проведении поверки либо истек срок поверки манометра", "Стрелка манометра при его отключении не возвращается к нулевой отметке шкалы на величину, превышающую половину допускаемой погрешности для данного манометра", "Разбито стекло или имеются повреждения корпуса, которые могут отразиться на правильности его показаний", "На шкале отсутствует красная черта (или закрепленная снаружи красная пластина), указывающая разрешенное рабочее давление", "Манометр прошел поверку 3 месяца назад и установлен через трехходовой кран"], "ans": [0, 1, 2, 3], "ref": "П. 326 и п. 361 ФНП ОРПД (Приказ Ростехнадзора № 536)."}, {"id": 868, "block": "b8", "multi": false, "q": "С какой периодичностью должна проводиться поверка манометров и дополнительная проверка рабочих манометров контрольным манометром на сосудах под давлением?", "opts": ["Поверка манометров — не реже 1 раза в 12 месяцев (если иное не установлено документацией на тип СИ); дополнительная проверка рабочих манометров контрольным — не реже 1 раза в 6 месяцев с записью в журнале контрольных проверок", "Поверка — 1 раз в 5 лет; проверка контрольным манометром не проводится", "Поверка — ежемесячно в собственной котельной", "Поверка — только после капитального ремонта сосуда"], "ans": [0], "ref": "П. 327 и п. 362 ФНП ОРПД (Приказ Ростехнадзора № 536)."}, {"id": 869, "block": "b8", "multi": false, "q": "Что должно быть установлено между манометром и сосудом (или паровым пространством котла) для возможности периодической продувки, проверки нуля и безопасного отключения манометра?", "opts": ["Трехходовой кран или заменяющее его устройство (а на паровых котлах и паропроводах — также сифонная трубка диаметром не менее 10 мм)", "Глухая сварная муфта без запорных устройств", "Резиновый садовый шланг на хомутах", "Обратный клапан без дренажа"], "ans": [0], "ref": "Пп. 324, 359 ФНП ОРПД (Приказ Ростехнадзора № 536)."}, {"id": 870, "block": "b8", "multi": false, "q": "На какое максимальное превышение давления в сосуде при полном открытии должны быть отрегулированы предохранительные клапаны согласно ФНП № 536?", "opts": ["Количество клапанов и их пропускная способность выбираются так, чтобы в сосуде не создавалось избыточное давление, превышающее расчетное более чем на: 0,05 МПа (для сосудов до 0,3 МПа), 15% (от 0,3 до 6,0 МПа включительно) и 10% (свыше 6,0 МПа)", "Допускается превышение расчетного давления в 2 раза для любых сосудов", "Предохранительный клапан затягивается до упора проволокой, чтобы не травил пар", "Не более 50% для сосудов свыше 10 МПа"], "ans": [0], "ref": "П. 346 ФНП ОРПД (Приказ Ростехнадзора № 536)."}, {"id": 871, "block": "b8", "multi": false, "q": "Сколько независимых указателей уровня воды прямого действия должно быть установлено на паровом котле (за исключением прямоточных и котлов малой паропроизводительности менее 0,7 т/ч)?", "opts": ["Не менее двух указателей уровня воды прямого действия, установленных самостоятельно (независимо друг от друга)", "Достаточно одного стеклянного водомерного стакана без защитного кожуха", "Уровень воды контролируется по звуку простукивания барабана молотком", "На паровых котлах устанавливается только термометр"], "ans": [0], "ref": "ФНП ОРПД (Приказ Ростехнадзора № 536) и ТР ТС 032/2013."}, {"id": 872, "block": "b8", "multi": true, "q": "В каких случаях паровой или водогрейный котел должен быть НЕМЕДЛЕННО остановлен и отключен персоналом (аварийный останов — выберите все верные варианты)?", "opts": ["Перестали действовать более 50% предохранительных клапанов или других заменяющих их предохранительных устройств", "Давление в барабане котла поднялось выше разрешенного на 10% и продолжает расти", "Упущен уровень воды ниже нижней допустимой границы (подпитка котла водой при этом КАТЕГОРИЧЕСКИ ЗАПРЕЩЕНА!)", "Прекращена подача электроэнергии при искусственной тяге, погасли факелы в топке при камерном сжигании топлива или обнаружены трещины/выпучины в основных элементах котла", "Наступило плановое время обеденного перерыва оператора котельной"], "ans": [0, 1, 2, 3], "ref": "П. 308 ФНП ОРПД (Приказ Ростехнадзора № 536): перечень случаев немедленного аварийного останова котла."}, {"id": 873, "block": "b8", "multi": false, "q": "Какое максимальное напряжение переносных электрических светильников допускается применять при внутреннем осмотре, чистке и ремонте внутри металлических барабанов котлов и сосудов?", "opts": ["Не выше 12 В (при работе вне котла/сосуда в сырых и стесненных помещениях котельной — не выше 50 В, при взрывоопасных средах — во взрывозащищенном исполнении)", "220 В через обычный бытовой удлинитель", "36 В переменного тока без разделительного трансформатора", "110 В постоянного тока"], "ans": [0], "ref": "Пп. 313, 391 ФНП ОРПД (Приказ Ростехнадзора № 536): внутри котлов и сосудов применяются светильники напряжением не выше 12 В."}, {"id": 874, "block": "b8", "multi": false, "q": "Как должно отключаться от действующих трубопроводов оборудование (котел, сосуд), внутри которого будут проводиться осмотр или ремонтные работы людьми?", "opts": ["По наряду-допуску: оборудование надежно отключается от всех трубопроводов с давлением, опасными или горячими средами металлическими стандартными заглушками с выступающими хвостовиками (пронумерованными, с записью об установке и снятии заглушек в журнале)", "Достаточно закрыть одну клиновую задвижку и повесить бумажную записку на маховик", "Отключение не требуется, если давление в коллекторе ниже 0,5 МПа", "Трубопровод перекрывается деревянной пробкой"], "ans": [0], "ref": "Пп. 310–312, 389–390 ФНП ОРПД (Приказ Ростехнадзора № 536)."}, {"id": 875, "block": "b8", "multi": false, "q": "Какие виды работ включает техническое освидетельствование сосудов под давлением и какова базовая периодичность наружного и внутреннего осмотров (НВО) и гидравлического испытания (ГИ), если в руководстве изготовителя не указано иное?", "opts": ["Наружный и внутренний осмотры (НВО) и гидравлическое испытание (ГИ); для сосудов, подлежащих учету в РТН (со средой, не вызывающей коррозию > 0,1 мм/год): НВО — не реже 1 раза в 4 года (ответственным лицом — раз в 2 года), ГИ — не реже 1 раза в 8 лет", "Только покраска корпуса 1 раз в 10 лет без гидравлических испытаний", "Пневматическое испытание кислородом каждые 6 месяцев", "ГИ проводится только на заводе-изготовителе и в эксплуатации никогда не повторяется"], "ans": [0], "ref": "Приложение № 4 и раздел VI ФНП ОРПД (Приказ Ростехнадзора № 536)."}, {"id": 876, "block": "b8", "multi": false, "q": "В каких случаях допускается замена гидравлического испытания сосуда или трубопровода пневматическим испытанием (сжатым воздухом или инертным газом)?", "opts": ["В технически обоснованных случаях (большие напряжения от массы воды в фундаменте/опорах, трудность удаления воды, минусовая температура, футеровка), при условии обязательного контроля пневмоиспытания методом акустической эмиссии (или иным согласованным методом НК) и удаления людей в безопасную зону", "По желанию слесаря в любой момент с использованием чистого кислорода", "Пневматические испытания в РФ полностью запрещены при любых условиях", "При пневматическом испытании разрешается обстукивание сварных швов кувалдой под давлением"], "ans": [0], "ref": "Пп. 191, 439–441 ФНП ОРПД (Приказ Ростехнадзора № 536): обстукивание стенок и швов при испытании категорически запрещено!"}, {"id": 877, "block": "b8", "multi": false, "q": "Какое минимальное остаточное избыточное давление газа обязательно должно оставляться потребителем в газовых баллонах при их срабатывании?", "opts": ["Не менее 0,05 МПа (0,5 кгс/см²), если иное не предусмотрено техническими условиями на газ", "Баллон необходимо стравливать строго до 0 МПа с открытым вентилем", "Не менее 5,0 МПа", "Только в пропановых баллонах — 2,0 МПа, а в кислородных — 0 МПа"], "ans": [0], "ref": "П. 545 и п. 574 ФНП ОРПД (Приказ Ростехнадзора № 536): остаточное давление в баллоне должно быть не менее 0,05 МПа для исключения подсоса воздуха/влаги и контроля среды на наполнительной станции."}, {"id": 878, "block": "b8", "multi": false, "q": "Какова стандартная отличительная окраска и цвет надписи на баллонах со сжатым КИСЛОРОДОМ, АЦЕТИЛЕНОМ и ПРОПАНОМ (горючими газами)?", "opts": ["Кислород — голубая окраска, черная надпись; Ацетилен — белая окраска, красная надпись; Пропан (другие горючие газы) — красная окраска, белая надпись", "Кислород — красная окраска; Пропан — голубая окраска; Ацетилен — желтая окраска", "Все баллоны окрашиваются в серый цвет с синей полосой", "Кислород — черная окраска; Ацетилен — зеленая окраска"], "ans": [0], "ref": "ТР ТС 032/2013 и ФНП ОРПД (Приказ Ростехнадзора № 536): цветовая идентификация газовых баллонов."}, {"id": 879, "block": "b8", "multi": true, "q": "Какие баллоны КАТЕГОРИЧЕСКИ ЗАПРЕЩАЕТСЯ наполнять газом на наполнительных станциях и эксплуатировать на рабочих местах (выберите все верные варианты)?", "opts": ["У которых истек назначенный срок освидетельствования или назначенный срок службы", "У которых неисправны вентили, поврежден корпус (трещины, сильная коррозия, вмятины, вздутия) или отсутствует/ослаблено башмачное и горловинное кольцо", "Отсутствуют установленные клейма (паспортные данные на сферической части) или надлежащая окраска и надписи", "В которых отсутствует избыточное остаточное давление газа (кроме новых и прошедших освидетельствование) либо на кислородных баллонах обнаружены следы жиров и масел", "Прошедшие освидетельствование 1 год назад с защитным колпаком и остаточным давлением 0,2 МПа"], "ans": [0, 1, 2, 3], "ref": "П. 556 и п. 575 ФНП ОРПД (Приказ Ростехнадзора № 536)."}, {"id": 880, "block": "b8", "multi": false, "q": "На каком минимальном расстоянии от радиаторов отопления (других отопительных приборов) и от источников тепла с открытым огнем должны размещаться газовые баллоны в помещениях?", "opts": ["Не менее 1 метра от радиаторов отопления и других отопительных приборов и печей, и не менее 5 метров от источников тепла с открытым огнем", "Не менее 0,2 м от батареи и 1 м от газовой горелки", "Допускается подогревать замерзший редуктор пропанового баллона открытым пламенем резака", "Не менее 15 метров от любого электроприбора"], "ans": [0], "ref": "П. 566 ФНП ОРПД (Приказ Ростехнадзора № 536): минимум 1 м от радиаторов отопления и минимум 5 м от источников открытого огня."}, {"id": 881, "block": "b8", "multi": false, "q": "Почему при обращении с кислородными баллонами, редукторами и трубопроводами смертельно опасен контакт с минеральными/растительными маслами, жирами и промасленной ветошью или перчатками?", "opts": ["Сжатый кислород при соприкосновении даже с малыми следами масел и жиров вызывает их мгновенное самовоспламенение и объемный взрыв", "Масло просто портит голубую краску на корпусе баллона", "Жир забивает фильтр редуктора без риска возгорания", "Масло снижает чистоту кислорода на 0,01%"], "ans": [0], "ref": "Пп. 562, 575 ФНП ОРПД (Приказ Ростехнадзора № 536): запрет контакта кислородного оборудования с маслами и жирами."}, {"id": 882, "block": "b8", "multi": false, "q": "С какой периодичностью проводится техническое освидетельствование стальных бесшовных баллонов средней вместимости со сжатым воздухом, кислородом, аргоном и азотом (при отсутствии коррозионного воздействия среды, точка росы -35 °C и ниже)?", "opts": ["Один раз в 5 лет (а для баллонов со средами, вызывающими коррозию со скоростью более 0,1 мм/год — 1 раз в 2 года)", "Один раз в 25 лет", "Каждые 3 месяца", "Освидетельствование баллонов не проводится в течение всего срока эксплуатации"], "ans": [0], "ref": "Раздел XII и таблицы периодичности освидетельствования баллонов ФНП ОРПД (Приказ Ростехнадзора № 536)."}, {"id": 883, "block": "b8", "multi": false, "q": "Какие специалисты назначаются распорядительным документом эксплуатирующей организации для обеспечения промышленной безопасности при эксплуатации сосудов, котлов и трубопроводов пара/горячей воды?", "opts": ["Лицо (специалист), ответственное за осуществление производственного контроля за безопасной эксплуатацией оборудования под давлением, а также специалисты, ответственные за исправное состояние и безопасную эксплуатацию оборудования под давлением (аттестованные по соответствующим областям Б.8)", "Только кочегар 2-го разряда без назначения ИТР", "Инженер по экологии с группой I по электробезопасности", "Ответственность несет исключительно завод-изготовитель котла"], "ans": [0], "ref": "Пп. 228–232 ФНП ОРПД (Приказ Ростехнадзора № 536)."}, {"id": 884, "block": "b8", "multi": false, "q": "Как должны открываться выходные двери из котельного зала (помещения котельной) наружу и допускается ли запирать их на засов или ключ во время работы котлов?", "opts": ["Двери из котельной должны открываться наружу от нажатия руки и во время работы котлов НЕ должны запираться на ключ или труднооткрываемые запоры", "Двери открываются внутрь котельной и закрываются на навесной замок снаружи для сохранности инструмента", "Направление открывания дверей не имеет значения", "В котельной достаточно одного эвакуационного люка в крыше"], "ans": [0], "ref": "П. 295 ФНП ОРПД (Приказ Ростехнадзора № 536)."}, {"id": 885, "block": "b8", "multi": false, "q": "Разрешается ли производить ремонт оборудования под давлением и его элементов (подтяжку болтов и шпилек фланцевых соединений, подварку швов), когда оборудование находится под избыточным давлением?", "opts": ["Категорически запрещается производить ремонт оборудования и его элементов, находящихся под избыточным давлением (за исключением специально регламентированных технологий устранения утечек без огневых работ по утвержденной инструкции, если это прямо предусмотрено проектом/ФНП)", "Разрешается подтягивать фланцы ударным ключом при давлении пара до 1,0 МПа", "Разрешается заваривать свищ электросваркой при снижении давления наполовину", "Разрешается по устному указанию начальника смены"], "ans": [0], "ref": "Пп. 309, 388 ФНП ОРПД (Приказ Ростехнадзора № 536)."}, {"id": 886, "block": "b8", "multi": false, "q": "Для какой цели на паровых и водогрейных котлах ведется водно-химический режим (ВХР)?", "opts": ["Для обеспечения работы котлов и питательного тракта без повреждения их элементов вследствие отложений накипи и шлама, повышения относительной щелочности котловой воды или коррозии металла", "Исключительно для ароматизации пара в системе отопления", "Для повышения давления пара выше расчетного паспортного значения", "ВХР обязателен только для электрокотлов объемом менее 10 литров"], "ans": [0], "ref": "Раздел «Водно-химический режим котлов» (пп. 300–306) ФНП ОРПД (Приказ Ростехнадзора № 536)."}, {"id": 887, "block": "b8", "multi": false, "q": "Какие сведения должны быть нанесены на табличку (паспортную табличку), прикрепленную на видном месте каждого сосуда, работающего под давлением, и у люка после постановки на учет?", "opts": ["На сосуде вывешиваются (наносятся) регистрационный/учетный номер, разрешенное давление, число, месяц и год следующих наружного и внутреннего осмотров (НВО) и гидравлического испытания (ГИ)", "Только инвентарный бухгалтерский номер и балансовая стоимость", "Фамилия сварщика и марка электродов", "Таблички на сосудах запрещены из-за коррозии под заклепками"], "ans": [0], "ref": "П. 220 и п. 370 ФНП ОРПД (Приказ Ростехнадзора № 536)."}, {"id": 888, "block": "b8", "multi": false, "q": "Как следует перемещать газовые баллоны от места выгрузки до места хранения или потребления внутри цеха и строительной площадки?", "opts": ["На специально приспособленных для этого тележках, носилках или в контейнерах (с навернутыми предохранительными колпаками); переноска баллонов на плечах и руках или перекатывание с ударами запрещаются", "Перекатыванием ногами по бетонному полу со снятым колпаком", "На плече одного рабочего за вентиль баллона", "Подъемом на крюке крана петлей стального стропа вокруг корпуса баллона"], "ans": [0], "ref": "Пп. 570–573 ФНП ОРПД (Приказ Ростехнадзора № 536)."}, {"id": 889, "block": "b8", "multi": false, "q": "Какие области аттестации Ростехнадзора по Приказу № 285 предусмотрены для специалистов, эксплуатирующих котлы, трубопроводы пара/горячей воды и сосуды под избыточным давлением?", "opts": ["Б.8.1 (с подобластями Б.8.1.1–Б.8.1.5 — котлы), Б.8.2 — трубопроводы пара и горячей воды, Б.8.3 — сосуды, работающие под избыточным давлением (а для наполнения, освидетельствования и ремонта баллонов — Б.8.7)", "Б.9.3 и Б.9.5", "Б.4.1 и Б.5.1", "А.1 достаточно без специальных областей Б.8"], "ans": [0], "ref": "Пп. 61–74 Перечня областей аттестации, утв. Приказом Ростехнадзора от 09.08.2023 № 285."}, {"id": 890, "block": "b8", "multi": false, "q": "С какой периодичностью проводится проверка знаний производственных инструкций у обслуживающего персонала (операторов котельной, аппаратчиков сосудов под давлением)?", "opts": ["Периодическая проверка знаний персонала проводится не реже 1 раза в 12 месяцев комиссией организации (внеочередная — при перерыве в работе по специальности более 12 месяцев, при переводе на другой тип оборудования или изменении инструкций)", "Один раз в 5 лет через ЕПТ Ростехнадзора наравне с директором", "Один раз при приеме на работу бессрочно", "Раз в 3 года без оформления протокола"], "ans": [0], "ref": "Пп. 244–247 ФНП ОРПД (Приказ Ростехнадзора № 536): рабочие проходят проверку знаний производственных инструкций не реже 1 раза в 12 месяцев."}, {"id": 891, "block": "b7", "multi": false, "q": "Как классифицируются газопроводы природного газа по рабочему давлению согласно Техническому регламенту о безопасности сетей газораспределения и газопотребления (ПП РФ № 870)?", "opts": ["Высокого давления Iа категории (свыше 1,2 МПа), высокого давления I категории (свыше 0,6 до 1,2 МПа включительно), высокого давления II категории (свыше 0,3 до 0,6 МПа включительно), среднего давления (свыше 0,005 до 0,3 МПа включительно) и низкого давления (до 0,005 МПа включительно)", "Только два класса: низкого (до 1 МПа) и высокого (свыше 1 МПа)", "Среднего давления — до 1,6 МПа, высокого — до 10 МПа", "Классификация зависит исключительно от диаметра трубы, а не от давления"], "ans": [0], "ref": "П. 8 Технического регламента о безопасности сетей газораспределения и газопотребления (утв. Постановлением Правительства РФ от 29.10.2010 № 870)."}, {"id": 892, "block": "b7", "multi": false, "q": "Какой класс опасности присваивается ОПО сетей газораспределения и сетей газопотребления в зависимости от рабочего давления природного газа или СУГ?", "opts": ["II класс опасности — для ОПО, предназначенных для транспортировки природного газа под давлением свыше 1,2 МПа или СУГ под давлением свыше 1,6 МПа; III класс опасности — для ОПО с природным газом под давлением свыше 0,005 до 1,2 МПа включительно или СУГ свыше 0,005 до 1,6 МПа включительно (газопроводы с давлением ≤ 0,005 МПа к ОПО не относятся)", "IV класс опасности для всех газопроводов любого давления", "I класс опасности для внутридомовых газовых плит низкого давления 0,003 МПа", "Газопроводы среднего давления 0,3 МПа не регистрируются как ОПО"], "ans": [0], "ref": "П. 4 Приложения 2 и Приложение 1 к Федеральному закону № 116-ФЗ."}, {"id": 893, "block": "b7", "multi": false, "q": "Какова ширина охранной зоны вдоль трасс наружных подземных газопроводов из стальных и полиэтиленовых труб и вокруг отдельно стоящих газорегуляторных пунктов (ГРП)?", "opts": ["Вдоль трасс наружных газопроводов — по 2 метра с каждой стороны газопровода (для полиэтиленовых газопроводов с медным проводом-спутником — 3 метра со стороны провода и 2 метра с противоположной стороны); вокруг отдельно стоящих ГРП — 10 метров от границ этих объектов", "По 0,5 метра от оси трубы и 2 метра от ГРП", "По 25 метров с каждой стороны любого газопровода низкого давления", "У подземных полиэтиленовых газопроводов охранной зоны нет"], "ans": [0], "ref": "П. 7 Правил охраны газораспределительных сетей, утв. Постановлением Правительства РФ от 20.11.2000 № 878."}, {"id": 894, "block": "b7", "multi": false, "q": "При какой объемной доле природного газа в воздухе человек с нормальным обонянием должен отчетливо ощущать запах одоранта (этилмеркаптана)?", "opts": ["Не более 1% объемной доли газа в воздухе (что соответствует 20% от нижнего концентрационного предела распространения пламени — 1/5 НКПР метана)", "Только при достижении 15% объемной доли газа в воздухе", "При 50% объемной доли газа", "Природный газ сам по себе имеет резкий запах без добавления одоранта"], "ans": [0], "ref": "ГОСТ 5542 и ФНП «Правила безопасности сетей газораспределения и газопотребления» (Приказ Ростехнадзора от 15.12.2020 № 531): интенсивность запаха газа должна ощущаться при концентрации не более 1% об. (20% НКПР)."}, {"id": 895, "block": "b7", "multi": false, "q": "На каких двух порогах загазованности по метану (CH4) должны срабатывать стационарные сигнализаторы загазованности в помещениях котельных и газифицированных производственных зданий?", "opts": ["1-й порог (предупредительный — световой и звуковой сигнал) при 10% НКПР; 2-й порог (аварийный — автоматическое закрытие быстродействующего запорного клапана на вводе газа) при 20% НКПР", "1-й порог при 50% НКПР; 2-й порог при 100% НКПР", "Только звуковой сигнал при 80% метана в помещении без перекрытия газа", "По температуре воздуха +40 °C"], "ans": [0], "ref": "ФНП № 531 и СП 62.13330: пороги срабатывания сигнализаторов загазованности по горючим газам — 10% и 20% НКПР."}, {"id": 896, "block": "b7", "multi": false, "q": "При каком остаточном содержании кислорода в выходящем газе продувка газопровода газом при пуске считается законченной?", "opts": ["Когда объемная доля кислорода в пробах газа не превышает 1% по объему, а сгорание газа происходит спокойно, без хлопков", "Когда объемная доля кислорода составляет 10%", "Когда кислорода в газопроводе ровно 21%", "Продувка прекращается сразу при появлении слабого запаха одоранта без отбора проб"], "ans": [0], "ref": "П. 166 ФНП «Правила безопасности сетей газораспределения и газопотребления» (Приказ Ростехнадзора № 531): объемная доля кислорода в газе после продувки не должна превышать 1%."}, {"id": 897, "block": "b7", "multi": false, "q": "При какой остаточной концентрации горючего газа в продувочном воздухе считается завершенной продувка освобождаемого от газа газопровода воздухом или инертным газом перед ремонтом/резкой?", "opts": ["Объемная доля газа в продувочном воздухе не должна превышать 20% от нижнего концентрационного предела распространения пламени (1/5 НКПР)", "Допускается остаточная концентрация до 90% НКПР", "Контроль приборами не требуется, достаточно продувать 2 минуты", "До появления голубого пламени на свече продувки"], "ans": [0], "ref": "П. 165 ФНП № 531: остаточная объемная доля газа в продувочном газе/воздухе не должна превышать 20% НКПР."}, {"id": 898, "block": "b7", "multi": false, "q": "Каким способом КАТЕГОРИЧЕСКИ ЗАПРЕЩАЕТСЯ проверять герметичность соединений газопроводов, арматуры и приборов при поиске утечек газа?", "opts": ["Применением открытого огня (спичек, зажигалок, факелов); проверка проводится только газоанализаторами/течеискателями или мыльной эмульсией", "Нанесением мыльной эмульсии кистью на резьбовые и фланцевые соединения", "Переносным взрывозащищенным течеискателем-газоанализатором", "Приборным методом контроля при обходе трассы"], "ans": [0], "ref": "Техрегламент ПП РФ № 870 и ФНП № 531: поиск утечек газа открытым огнем строго запрещен."}, {"id": 899, "block": "b7", "multi": false, "q": "В чем заключается ключевое физическое отличие паров сжиженных углеводородных газов (СУГ — пропан-бутан) от природного газа (метана), определяющее особые меры безопасности в колодцах и подвалах?", "opts": ["Пары СУГ в 1,5–2 раза тяжелее воздуха (плотность относительно воздуха ~1,5–2,0), поэтому при утечке они не поднимаются вверх, а стекают и скапливаются в нижних зонах, приямках, колодцах и подвалах, образуя взрывоопасную смесь (НКПР ~1,5%)", "Пары СУГ в 3 раза легче воздуха и мгновенно улетучиваются в стратосферу", "СУГ абсолютно негорюч при контакте с кислородом воздуха", "Природный газ в 2 раза тяжелее воздуха, а пропан легче воздуха"], "ans": [0], "ref": "ФНП «Правила безопасности для объектов, использующих сжиженные углеводородные газы» (Приказ Ростехнадзора от 15.12.2020 № 532)."}, {"id": 900, "block": "b7", "multi": false, "q": "До какой максимальной степени геометрического объема разрешается заполнять жидкой фазой резервуары и баллоны СУГ (пропан-бутана) во избежание разрыва сосуда от температурного расширения жидкости?", "opts": ["Не более 85% геометрического объема резервуара (баллона), с сохранением не менее 15% паровой подушки", "На 100% под самый вентиль без паровой подушки", "На 98% геометрического объема", "Не более 30% объема в любое время года"], "ans": [0], "ref": "ФНП № 532 (по объектам СУГ): максимальный уровень заполнения резервуаров и баллонов жидкой фазой СУГ — не более 85% геометрического объема."}, {"id": 901, "block": "b7", "multi": false, "q": "Какова минимальная численность бригады рабочих (под руководством специалиста) при выполнении газоопасных работ в колодцах, туннелях, коллекторах, а также в траншеях и котлованах глубиной более 1 метра на сетях газораспределения?", "opts": ["Бригада в составе не менее трех рабочих под руководством специалиста (при этом в колодце/котловане допускается одновременное нахождение не более двух человек в спасательных поясах/привязях со страховочными канатами и в шланговых/изолирующих противогазах, а наверху с наветренной стороны дежурят страхующие)", "Один слесарь единолично без страхующих наверху", "Два стажера без наряда-допуска и в фильтрующих респираторах-лепестках", "Пять человек одновременно внутри одного газового колодца без веревок"], "ans": [0], "ref": "Пп. 122, 151–156 ФНП № 531: работы в колодцах, туннелях и котлованах глубиной более 1 м выполняются бригадой не менее чем из 3 рабочих под руководством ИТР."}, {"id": 902, "block": "b7", "multi": false, "q": "Разрешается ли применять фильтрующие противогазы при выполнении газоопасных работ в газовых колодцах, приямках и закрытых емкостях?", "opts": ["Категорически запрещается! Применяются только шланговые (ПШ-1, ПШ-2) или изолирующие (воздушные/кислородные) противогазы, так как фильтрующий противогаз не защищает от недостатка кислорода и высоких концентраций углеводородов", "Разрешается применять бытовой угольный респиратор FFP2", "Разрешается применять марлевую повязку, смоченную водой", "В газовых колодцах СИЗОД не требуются"], "ans": [0], "ref": "П. 157 ФНП № 531: применение фильтрующих противогазов при газоопасных работах в колодцах и емкостях не допускается."}, {"id": 903, "block": "b7", "multi": false, "q": "В течение какого максимального непрерывного времени разрешается работать одному рабочему в шланговом противогазе внутри загазованного колодца/котлована без перерыва на чистом воздухе?", "opts": ["Не более 30 минут (после чего обязателен отдых на чистом воздухе не менее 15 минут)", "В течение всей 8-часовой смены без выхода из колодца", "Не более 4 часов подряд", "Время работы в шланговом противогазе не ограничивается"], "ans": [0], "ref": "ФНП № 531 и ФНП № 528: продолжительность единовременной работы в шланговом противогазе не должна превышать 30 минут."}, {"id": 904, "block": "b7", "multi": false, "q": "Какой инструмент и обувь обязаны применять работники при выполнении газоопасных работ в загазованной среде (в колодцах, ГРП, при врезках)?", "opts": ["Искробезопасный инструмент (из цветного металла или с омедненным покрытием; рабочая часть черного инструмента при необходимости обильно смазывается солидолом/тавотом) и обувь без стальных подковок и гвоздей", "Обычную стальную кувалду и углошлифовальную машину («болгарку»)", "Сапоги со стальными шипами на подошве", "Любой инструмент при открытом люке колодца"], "ans": [0], "ref": "П. 150 ФНП № 531: применение искробезопасного инструмента и обуви, исключающей искрообразование."}, {"id": 905, "block": "b7", "multi": false, "q": "Какой предохранительной арматурой оснащаются газорегуляторные пункты (ГРП, ГРПШ, ГРУ) для защиты газопроводов после регулятора от недопустимого повышения давления газа?", "opts": ["Предохранительным сбросным клапаном (ПСК) и предохранительным запорным клапаном (ПЗК); при этом ПСК должен срабатывать раньше ПЗК (обычно ПСК при превышении рабочего давления на 15%, а ПЗК — на 25%)", "Только манометром без клапанов", "Обратным водяным клапаном от бытового бойлера", "ПЗК настраивается на 5%, а ПСК — на 80% превышения давления"], "ans": [0], "ref": "ФНП № 531 и СП 62.13330: настройка ПСК (15%) ниже верхнего предела срабатывания ПЗК (25%), чтобы избежать ложного прекращения газоснабжения при кратковременных колебаниях."}, {"id": 906, "block": "b7", "multi": false, "q": "С какой периодичностью должны проводиться технический осмотр и текущий ремонт оборудования ГРП (ГРПШ, ГРУ) сетей газораспределения и газопотребления?", "opts": ["Технический осмотр ГРП — по графику (для ГРП без телемеханики, как правило, не реже 1 раза в 6 месяцев / по эксплуатационной документации), проверка параметров срабатывания ПЗК и ПСК — не реже 1 раза в 6 месяцев (и после каждого ремонта регулятора), текущий ремонт — не реже 1 раза в 12 месяцев", "Только 1 раз в 10 лет при замене счетчика газа", "Проверка ПЗК и ПСК проводится раз в 5 лет", "ГРПШ заводской готовности обслуживанию вообще не подлежат"], "ans": [0], "ref": "Раздел эксплуатации ГРП/ГРУ ФНП № 531 (Приказ Ростехнадзора № 531) и ГОСТ Р 54983."}, {"id": 907, "block": "b7", "multi": false, "q": "В течение какого максимального срока законченный строительством газопровод должен быть введен в эксплуатацию (заполнен газом) после проведения приемочных испытаний на герметичность, иначе потребуется повторное испытание?", "opts": ["Если газопровод не был заполнен газом в течение 6 месяцев со дня проведения испытания на герметичность, перед пуском газа испытания на герметичность должны быть проведены повторно", "В течение 5 лет повторные испытания не нужны", "В течение 24 часов", "Повторные испытания никогда не проводятся"], "ans": [0], "ref": "Техрегламент ПП РФ № 870 и СП 62.13330: при перерыве более 6 месяцев после испытания до пуска газа испытания на герметичность проводятся повторно."}, {"id": 908, "block": "b7", "multi": false, "q": "Для чего перед каждым розжигом газовой горелки котла или печи в обязательном порядке выполняется вентиляция топки и газоходов (дымоходов) и проверяется тяга?", "opts": ["Для удаления возможных скоплений газовоздушной взрывоопасной смеси из топочного пространства и газоходов во избежание взрыва (хлопка) при подаче запального импульса; при отсутствии тяги розжиг горелок категорически запрещен", "Для охлаждения кирпичной кладки котла до 0 °C", "Исключительно для сдувания пыли с заслонки шибера", "Вентиляция топки перед розжигом не требуется, если котел стоял менее суток"], "ans": [0], "ref": "ФНП № 531: обязательная предпусковая вентиляция топки и газоходов в течение расчетного времени (обычно не менее 10–15 минут при ручном пуске или по алгоритму автоматики безопасности) и контроль разрежения (тяги)."}, {"id": 909, "block": "b7", "multi": true, "q": "В каких случаях автоматика безопасности газоиспользующей установки (котла, печи) должна автоматически прекращать подачу газа к горелкам (выберите все верные варианты)?", "opts": ["При погасании пламени горелки", "При недопустимом повышении или понижении давления газа перед горелками", "При уменьшении разрежения в топке (нарушении тяги) или прекращении подачи воздуха к горелкам с принудительной подачей воздуха", "При отключении электроэнергии или исчезновении напряжения на устройствах автоматики безопасности и регулирования", "При открывании входной двери здания котельной на 5 секунд"], "ans": [0, 1, 2, 3], "ref": "Технический регламент о безопасности сетей газораспределения и газопотребления (ПП РФ № 870) и ФНП № 531."}, {"id": 910, "block": "b7", "multi": false, "q": "Какие земляные работы допускаются в охранной зоне действующего подземного газопровода и на каком расстоянии от стенки газопровода отрывка траншеи должна вестись исключительно вручную без ударных инструментов?", "opts": ["Земляные работы в охранной зоне проводятся только при наличии письменного разрешения эксплуатирующей газораспределительной организации и в присутствии ее представителя; разработка грунта на расстоянии менее 2 м по горизонтали (и 0,5 м над верхом трубы) выполняется с особыми мерами предосторожности, а в непосредственной близости — вручную лопатами без применения ломов, кирок и отбойных молотков", "Экскаватором на полную глубину вплотную к полиэтиленовой трубе без вызова газовой службы", "Гидромолотом при наличии схемы из интернета", "Разрешение газораспределительной организации требуется только при глубине раскопки более 5 метров"], "ans": [0], "ref": "Правила охраны газораспределительных сетей (Постановление Правительства РФ № 878)."}, {"id": 911, "block": "b7", "multi": false, "q": "В каком цветовом исполнении по общему правилу окрашиваются наружные надземные стальные газопроводы природного газа и опознавательные знаки трассы?", "opts": ["Наружные стальные газопроводы окрашиваются в желтый цвет (два слоя краски/эмали по грунтовке для защиты от коррозии и визуальной идентификации газопровода)", "В ярко-синий цвет, как кислородопроводы", "В зеленый цвет, как водопроводы технической воды", "В фиолетовый цвет"], "ans": [0], "ref": "ГОСТ 14202 и нормативно-техническая документация к сетям газораспределения (опознавательная окраска трубопроводов газов — желтая)."}, {"id": 912, "block": "b7", "multi": false, "q": "Для чего подземные стальные газопроводы в обязательном порядке оборудуются средствами электрохимической защиты (ЭХЗ — катодными станциями, протекторами и изолирующими фланцевыми соединениями)?", "opts": ["Для защиты стальных труб от подземной почвенной коррозии и коррозии блуждающими токами (при этом перерыв в действии установок ЭХЗ свыше нормативного срока не допускается)", "Для подогрева природного газа электрическим током зимой", "Для передачи интернет-сигнала по стальной трубе", "ЭХЗ ставится только на полиэтиленовые трубы"], "ans": [0], "ref": "Технический регламент ПП РФ № 870, ГОСТ 9.602 и ФНП № 531."}, {"id": 913, "block": "b7", "multi": false, "q": "Какие документы оформляются на проведение газоопасных работ на сетях газораспределения и газопотребления и сколько времени хранятся наряды-допуски?", "opts": ["На газоопасные работы выдается наряд-допуск (за исключением периодически повторяющихся работ, выполняемых постоянным составом по производственным инструкциям без наряда-допуска с регистрацией в специальном журнале); наряды-допуски хранятся не менее 1 года со дня закрытия (а на первичное заполнение газом, врезку и капремонт — постоянно в исполнительно-технической документации)", "Наряды-допуски уничтожаются сразу после окончания смены", "Все работы на действующих газопроводах выполняются устно", "Наряд-допуск хранится только 3 дня"], "ans": [0], "ref": "Пп. 129–136 ФНП «Правила безопасности сетей газораспределения и газопотребления» (Приказ Ростехнадзора № 531): специальная норма хранения нарядов-допусков на врезку/первичный пуск — постоянно в ИТД, остальных — не менее 1 года."}, {"id": 914, "block": "b7", "multi": false, "q": "Что необходимо сделать перед разъединением фланцевого или резьбового соединения на газопроводе (в том числе при установке/снятии заглушки или замене счетчика/арматуры) для защиты от искры блуждающих токов и статического электричества?", "opts": ["Установить гибкую металлическую шунтирующую перемычку (медный проводник достаточного сечения) в обход места разъединения газопровода", "Подключить к трубе сварочный аппарат", "Обмотать фланец полиэтиленовым пакетом", "Никаких перемычек на стальных газопроводах устанавливать не нужно"], "ans": [0], "ref": "П. 149 ФНП № 531: обязательная установка токопроводящей шунтирующей перемычки перед разъединением элементов газопровода."}, {"id": 915, "block": "b7", "multi": false, "q": "При каком давлении и в течение какого времени проводится контрольная опрессовка внутренних газопроводов и газового оборудования котельных и промышленных цехов перед пуском газа после ремонта/консервации?", "opts": ["Воздухом или инертным газом давлением 0,01 МПа (100 даПа / ~1000 мм вод. ст.); падение давления не должно превышать 60 даПа за 1 час (согласно требованиям ФНП № 531 для внутренних газопроводов промпредприятий и котельных)", "Природным газом под давлением 5,0 МПа в течение 5 секунд", "Кислородом из баллона под давлением 1,6 МПа", "Водой из пожарного гидранта с заполнением горелок котла"], "ans": [0], "ref": "Пп. 160–163 ФНП «Правила безопасности сетей газораспределения и газопотребления» (Приказ Ростехнадзора № 531)."}, {"id": 916, "block": "b7", "multi": false, "q": "В какое время суток по общему правилу должны выполняться плановые газоопасные работы по присоединению (врезке) вновь построенных газопроводов к действующим и пуску газа?", "opts": ["В светлое время суток (дневную рабочую смену); в темное время суток допускается выполнение только неотложных работ по локализации и ликвидации аварий при обеспечении взрывозащищенного освещения и дополнительных мер безопасности", "Преимущественно ночью с 01:00 до 05:00 при минимальном потреблении газа", "Во время сильной грозы и ливня", "В любое время суток при освещении мобильным телефоном"], "ans": [0], "ref": "П. 137 ФНП № 531."}, {"id": 917, "block": "b7", "multi": false, "q": "Какие области аттестации Ростехнадзора по Приказу № 285 изменили свою нумерацию в разделе Б.7 «Газораспределение и газопотребление» по сравнению со старым перечнем?", "opts": ["Б.7.1 — эксплуатация сетей газораспределения и газопотребления; Б.7.2 — сети ТЭС; Б.7.3 — сети ГТУ и ПГУ; Б.7.4 — эксплуатация объектов, использующих СУГ (прежний Б.7.2); Б.7.5 — проектирование, строительство, реконструкция и капремонт сетей газораспределения и газопотребления (прежний Б.7.3); Б.7.6 — АГЗС газомоторного топлива", "В разделе Б.7 осталась только одна область Б.7.0", "Все газопроводы перенесены в раздел Б.9", "Объекты СУГ перенесены в область В.4"], "ans": [0], "ref": "Пп. 55–60 Перечня областей аттестации, утв. Приказом Ростехнадзора от 09.08.2023 № 285."}, {"id": 918, "block": "b7", "multi": false, "q": "На какую величину расчётного давления должна быть рассчитана заглушка, устанавливаемая на газопроводе для его отключения при ремонте или консервации, и что выбивается на ее хвостовике?", "opts": ["Заглушка должна соответствовать максимальному давлению газа в газопроводе и иметь хвостовик, выступающий за пределы фланцев, на котором выбиваются клеймо с указанием давления газа и диаметра газопровода", "Допускается устанавливать паронитовую или фанерную прокладку толщиной 2 мм без хвостовика", "Заглушка вырезается из кровельной оцинкованной жести ножницами по месту", "Хвостовик срезается заподлицо с фланцем для эстетичного вида"], "ans": [0], "ref": "П. 148 ФНП № 531."}, {"id": 919, "block": "b7", "multi": false, "q": "Какую кратность воздухообмена должна обеспечивать постоянно действующая естественная вентиляция в помещении газифицированной котельной (без постоянного присутствия персонала или с ним)?", "opts": ["Не менее трехкратного воздухообмена в час в рабочем режиме (плюс объем воздуха, необходимый для горения газа в котлах!)", "Однократный воздухообмен в сутки", "Вентиляционные решетки котельной зимой плотно запениваются монтажной пеной для экономии тепла", "Только рециркуляционный кондиционер без притока наружного воздуха"], "ans": [0], "ref": "СП 89.13330, СП 62.13330 и ФНП № 531: не менее 3-кратного воздухообмена в час без учета расхода воздуха на горение."}, {"id": 920, "block": "b7", "multi": false, "q": "Что обязан немедленно сделать персонал при обнаружении концентрации газа в помещении котельной или цеха выше 20% НКПР (1% природного газа)?", "opts": ["Немедленно прекратить подачу газа в помещение (перекрыть вводное отключающее устройство), организовать интенсивное проветривание, не включать и не выключать электроосвещение/электроприборы невзрывозащищенного исполнения, не пользоваться открытым огнем, удалить людей и вызвать аварийно-диспетчерскую газовую службу", "Включить все выключатели света в помещении для осмотра труб", "Включить бытовой пылесос для отсоса газа у фланца", "Продолжать работу котла до окончания рабочей смены"], "ans": [0], "ref": "План локализации и ликвидации аварий и ФНП № 531."}, {"id": 921, "block": "b1", "multi": false, "q": "На какие две группы в зависимости от степени опасности подразделяются газоопасные работы на ОПО согласно ФНП № 528 (в ред. 2026 г., продленной до 01.09.2032)?", "opts": ["I группа — проводимые с оформлением наряда-допуска на проведение газоопасных работ; II группа — периодически повторяющиеся работы, являющиеся неотъемлемой частью техпроцесса, проводимые без наряда-допуска с обязательной регистрацией перед началом в журнале учета газоопасных работ", "А и Б — дневные и ночные газоопасные работы", "1, 2 и 3 группы — как работы на высоте", "Все газоопасные работы на ХОПО проводятся исключительно без документов"], "ans": [0], "ref": "П. 12 ФНП «Правила безопасного ведения газоопасных, огневых и ремонтных работ» (Приказ Ростехнадзора от 15.12.2020 № 528, в ред. Приказа РТН от 03.03.2026 № 62)."}, {"id": 922, "block": "b1", "multi": false, "q": "Как следует поступить, если на ОПО возникла необходимость провести газоопасную работу, НЕ включенную в утвержденный на предприятии Перечень газоопасных работ?", "opts": ["Такая работа должна выполняться строго по наряду-допуску в соответствии с ФНП № 528 с последующим ее внесением в утвержденный Перечень газоопасных работ в 10-дневный срок", "Такую работу разрешается провести без наряда-допуска, раз ее нет в перечне", "Необходимо остановить завод на 6 месяцев и ждать приказа Минтруда", "Перечень пересматривается только 1 раз в 5 лет без внесения дополнений"], "ans": [0], "ref": "П. 17 ФНП № 528."}, {"id": 923, "block": "b1", "multi": false, "q": "Начиная с какой глубины работы внутри приямков, колодцев, коллекторов и траншей на ОПО относятся к газоопасным работам (при наличии или неисключенной возможности выделения опасных паров/газов либо недостатка кислорода)?", "opts": ["Глубиной более 1 метра", "Только глубиной более 5 метров", "Глубиной более 3 метров", "Только при глубине свыше 10 метров"], "ans": [0], "ref": "П. 9 ФНП № 528: работы внутри емкостей, коллекторов, тоннелей, колодцев, приямков и траншей глубиной более 1 метра."}, {"id": 924, "block": "b1", "multi": false, "q": "В скольких экземплярах оформляется наряд-допуск на газоопасные работы I группы, с кем он согласовывается и кем утверждается?", "opts": ["В двух экземплярах (заполнение карандашом, исправления и факсимиле запрещены); подписывается руководителем подразделения, согласовывается с аттестованной ПАСС(Ф) (газоспасательной службой) и утверждается руководителем эксплуатирующей организации (филиала) или его уполномоченным заместителем", "В одном экземпляре карандашом, утверждается бригадиром слесарей без участия газоспасательной службы", "В трех экземплярах, согласовывается с налоговой инспекцией", "Утверждается исключительно инспектором Ростехнадзора"], "ans": [0], "ref": "Пп. 18, 23–24 ФНП № 528."}, {"id": 925, "block": "b1", "multi": false, "q": "Каков срок действия наряда-допуска на газоопасные работы и наряд-допуска на огневые работы на ОПО (вне планового капремонта объекта) и на какой срок допускается их разовое продление?", "opts": ["Наряд-допуск действителен в течение одной дневной рабочей смены; если работа не закончена и условия не изменились (что подтверждено анализом воздушной среды), он может быть продлен руководителем структурного подразделения не более чем на одну дневную рабочую смену", "Действителен 30 календарных дней с правом продления еще на 30 дней без замеров воздуха", "Действителен 15 рабочих смен круглосуточно", "Бессрочно до окончания квартала"], "ans": [0], "ref": "П. 20 (для газоопасных работ) и п. 71 (для огневых работ) ФНП № 528."}, {"id": 926, "block": "b1", "multi": false, "q": "Какой срок хранения установлен ФНП № 528 для закрытых нарядов-допусков на проведение газоопасных и огневых работ на бумажном носителе и в форме электронного документа?", "opts": ["Оба экземпляра бумажного наряда-допуска хранятся не менее 6 месяцев со дня его закрытия; наряд-допуск в форме электронного документа — в течение 1 года со дня его закрытия", "Бумажный наряд хранится 3 дня, электронный — 10 дней", "Хранятся 75 лет в кадровом архиве", "Хранению подлежит только титульный лист в течение 1 месяца"], "ans": [0], "ref": "Пп. 24, 64 и 92 ФНП № 528 (Приказ Ростехнадзора № 528)."}, {"id": 927, "block": "b1", "multi": false, "q": "При каких показателях воздушной среды разрешается работа внутри разгерметизированной емкости (аппарата) БЕЗ применения изолирующих средств индивидуальной защиты органов дыхания (по решению в наряде-допуске)?", "opts": ["Только если объемная доля кислорода составляет не менее 20%, содержание вредных паров и газов в емкости не превышает ПДК рабочей зоны, а концентрация взрывопожароопасных веществ не превышает 20% НКПР, и полностью исключена возможность их попадания извне (аппарат отглушен заглушками)", "При содержании кислорода 14% и превышении ПДК в 2 раза", "Внутри емкостей всегда разрешается работать без анализа воздуха, если люк открыт более 10 минут", "При содержании кислорода 35% (поддув чистым кислородом из баллона)"], "ans": [0], "ref": "Пп. 31, 45–47 ФНП № 528: подача кислорода для вентиляции емкости категорически запрещена; доля кислорода в воздухе — не менее 20% об."}, {"id": 928, "block": "b1", "multi": false, "q": "За сколько времени до начала газоопасных или огневых работ на ОПО должен проводиться отбор проб для анализа воздушной среды, а также как контролируется среда после перерывов?", "opts": ["Перед началом работ (не ранее чем за 30–60 минут согласно регламенту подготовки / непосредственно перед допуском бригады) и после каждого перерыва в работе; во время огневых работ периодический контроль проводится не реже чем через каждые 2 часа (либо непрерывный автоматический газоанализ)", "Один раз за трое суток до выписки наряда-допуска", "Только после завершения сварочных работ перед сдачей смены", "Оценка загазованности проводится по запаху ответственным производителем работ"], "ans": [0], "ref": "Пп. 31, 83–86 ФНП № 528."}, {"id": 929, "block": "b1", "multi": true, "q": "Какие виды работ на опасных производственных объектах относятся к ОГНЕВЫМ работам по ФНП № 528 и требуют оформления наряда-допуска на выполнение огневых работ (выберите все верные варианты)?", "opts": ["Газосварочные, электросварочные, газорезательные, электрорезательные, бензино- и керосинорезательные работы", "Огневой разогрев битума и работы с применением паяльных ламп и горелок", "Резка и зачистка металла механизированным инструментом (УШМ/шлифмашинками) с образованием искр", "Паяльные работы с открытым пламенем вне постоянных сварочных постов", "Холодная сборка болтового соединения бронзовым гаечным ключом"], "ans": [0, 1, 2, 3], "ref": "Раздел III ФНП № 528: определение огневых работ на взрывопожароопасных и химически опасных ОПО."}, {"id": 930, "block": "b1", "multi": false, "q": "В каком радиусе вокруг места проведения огневых работ на высоте 0 м (на уровне земли/пола) и на отметках 8–10 м необходимо очистить площадку от горючих материалов и закрыть канализационные колодцы/трапы?", "opts": ["На уровне земли/пола — в радиусе не менее 5 метров (на высоте 8 м — не менее 10 м, 10 м — не менее 12 м согласно таблице радиуса очистки ППР РФ № 1479 / ФНП № 528); при этом все смотровые колодцы, приямки и стоки канализации в радиусе не менее 15–20 м плотно закрываются крышками и засыпаются слоем песка (не менее 10 см) или смачиваются водой", "Достаточно подмести пол в радиусе 0,5 метра на любой высоте", "Колодцы промканализации открывают настежь для вентиляции рядом со сварщиком", "Радиус очистки не зависит от высоты проведения электросварки"], "ans": [0], "ref": "Пп. 79–82 ФНП № 528 и Приложение № 3 к ППР РФ № 1479."}, {"id": 931, "block": "b1", "multi": false, "q": "В каких случаях огневые работы на взрывопожароопасном объекте должны быть НЕМЕДЛЕННО прекращены?", "opts": ["При обнаружении отступлений от требований ФНП и мер в наряде-допуске, разгерметизации оборудования/трубопроводов в опасной зоне, появлении паров/газов (загазованности ≥ 20% НКПР или выше ПДК), срабатывании сигнализации, внезапном прекращении подачи воды/средств пожаротушения или объявлении аварийной ситуации на установке", "Только когда закончились электроды у сварщика", "Огневые работы не прерываются даже при срабатывании датчика загазованности, если осталось доварить 10 см шва", "Только при снижении температуры наружного воздуха ниже +10 °C"], "ans": [0], "ref": "Пп. 87–90 ФНП № 528."}, {"id": 932, "block": "b1", "multi": false, "q": "В течение какого времени после завершения огневых работ должно обеспечиваться наблюдение за местом их проведения на предмет отсутствия очагов тления?", "opts": ["В течение не менее 4 часов после окончания огневых работ (в соответствии с ППР РФ № 1479 в актуальной редакции и нарядом-допуском)", "Наблюдение не требуется — бригада уходит сразу после выключения сварочного инвертора", "В течение 5 минут", "В течение 30 календарных дней"], "ans": [0], "ref": "П. 318 Правил противопожарного режима в РФ (ПП РФ № 1479) и раздел III ФНП № 528."}, {"id": 933, "block": "b1", "multi": false, "q": "На сколько категорий взрывоопасности подразделяются технологические блоки химических, нефтехимических и нефтеперерабатывающих производств по относительному энергетическому потенциалу Qв согласно ФНП № 500?", "opts": ["На три категории взрывоопасности: I категория — при Qв > 37 (или массе парогазовой среды m > 5000 кг); II категория — при Qв = 27–37 (m = 2000–5000 кг); III категория — при Qв < 27 (m < 2000 кг)", "На пять категорий: А, Б, В1, В2, Д", "Только на две категории: опасные и безопасные", "Категория взрывоопасности технологических блоков определяется по числу операторов в смене"], "ans": [0], "ref": "Приложение № 1 и раздел II ФНП «Общие правила взрывобезопасности для взрывопожароопасных химических, нефтехимических и нефтеперерабатывающих производств» (Приказ Ростехнадзора от 15.12.2020 № 500)."}, {"id": 934, "block": "b1", "multi": false, "q": "Каким требованиям должны отвечать системы противоаварийной автоматической защиты (ПАЗ) для технологических блоков I категории взрывоопасности согласно ФНП № 500?", "opts": ["Система ПАЗ должна строиться на базе микропроцессорной техники, быть независимой от системы контроля и управления техпроцессом (РСУ), обеспечивать автоматический перевод объекта в безопасное состояние при выходе параметров за критические значения и исключать несанкционированное отключение блокировок оперативным персоналом", "Система ПАЗ может отключаться оператором тумблером на щите без регистрации при пуске установки", "Для блоков I категории достаточно визуального наблюдения аппаратчика за стрелочным термометром", "ПАЗ и РСУ объединяются на одном офисном компьютере с выходом в интернет"], "ans": [0], "ref": "Раздел VI ФНП «Общие правила взрывобезопасности...» (Приказ Ростехнадзора № 500)."}, {"id": 935, "block": "b1", "multi": false, "q": "Для чего резервуары хранения нефти и светлых нефтепродуктов со стационарной крышей (РВС) обязательно оснащаются дыхательными клапанами и встроенными огнепреградителями (ФНП № 529)?", "opts": ["Дыхательный клапан регулирует избыточное давление и вакуум в газовом пространстве резервуара при закачке/откачке и температурных «дыханиях», а огнепреградитель препятствует проникновению пламени внутрь резервуара при воспламенении паров снаружи", "Для слива подтоварной воды с крыши резервуара", "Для подачи пара высокого давления 4,0 МПа внутрь РВС", "Огнепреградитель служит только для улавливания пыли и зимой демонтируется без замены"], "ans": [0], "ref": "ФНП «Правила промышленной безопасности складов нефти и нефтепродуктов» (Приказ Ростехнадзора от 15.12.2020 № 529): снятие огнепреградителей при эксплуатации резервуаров запрещено."}, {"id": 936, "block": "b1", "multi": false, "q": "Для чего вокруг наземных резервуарных парков (групп резервуаров РВС) складов нефти и нефтепродуктов устраивается сплошное земляное обвалование или ограждающая стена?", "opts": ["Для удержания разлившегося нефтепродукта при аварийной разгерметизации (разрушении) наибольшего резервуара в группе и предотвращения растекания горящей жидкости на соседние объекты; высота обвалования должна быть на 0,2 м выше расчетного уровня разливашейся жидкости", "Для защиты территории нефтебазы от ветра и снежных заносов", "Для прокладки по гребню обвалования воздушных линий электропередачи 10 кВ", "Для заезда бензовозов без тормозов"], "ans": [0], "ref": "ФНП № 529 и СП 155.13130: устройство и расчет емкости обвалования резервуарных парков (нарушение целостности обвалования для прокладки труб без герметичных гильз запрещено)."}, {"id": 937, "block": "b1", "multi": false, "q": "Какое обязательное действие выполняется перед началом слива или налива автоцистерн (бензовозов) и железнодорожных цистерн легковоспламеняющимися и горючими жидкостями (ЛВЖ/ГЖ)?", "opts": ["Автоцистерна (ж/д цистерна), наливной стояк и рукава/устройства слива-налива надежно заземляются для отвода статического электричества ДО открытия люков/подсоединения рукавов, а отсоединение заземляющего проводника выполняется только ПОСЛЕ окончания операции и закрытия люков", "Слив начинается с падающей струей сверху через открытый люк без заземления автоцистерны", "Двигатель автоцистерны работает на максимальных оборотах без искрогасителя во время верхнего налива бензина", "Заземление подключается только во время грозы"], "ans": [0], "ref": "ФНП № 529 (склады нефти и нефтепродуктов) и ФНП № 500: защита от статического электричества и запрет налива свободно падающей струей ЛВЖ."}, {"id": 938, "block": "b1", "multi": false, "q": "Почему категорически запрещается налив легковоспламеняющихся нефтепродуктов и растворителей в резервуары и цистерны свободно падающей струей («разбрызгиванием сверху»)?", "opts": ["Свободно падающая и разбрызгивающаяся струя диэлектрической жидкости вызывает интенсивную электризацию (накопление зарядов статического электричества) и искровой разряд в паровоздушном пространстве резервуара", "Из-за потерь времени на вспенивание дизельного топлива", "Падающая струя смывает антикоррозионную краску со днища", "Налив падающей струей разрешен для всех автомобильных бензинов"], "ans": [0], "ref": "ФНП № 500 и ФНП № 529: налив ЛВЖ должен производиться под уровень жидкости (затопленной струей) или через нижний налив с ограничением начальной скорости потока (не более 1 м/с до затопления конца стояка)."}, {"id": 939, "block": "b1", "multi": false, "q": "Что обязан предпринять персонал на объекте нефтегазодобычи с возможным проявлением СЕРОВОДОРОДА (H2S) при срабатывании переносного или стационарного газоанализатора (ПДК рабочей зоны сероводорода — 10 мг/м³, а в смеси с углеводородами C1–C5 — 3 мг/м³)?", "opts": ["Немедленно надеть изолирующий дыхательный аппарат (СИЗОД), оповестить руководителя/диспетчера и выйти из опасной зоны перпендикулярно направлению ветра (или на возвышенное место с наветренной стороны — с учетом указателя ветра / ветрового конуса, так как сероводород тяжелее воздуха и парализует обоняние!)", "Определять концентрацию сероводорода дальше по запаху тухлых яиц и спуститься в овраг по ветру", "Надеть ватно-марлевую повязку и продолжать бурение", "ПДК сероводорода составляет 500 мг/м³, поэтому эвакуация не нужна"], "ans": [0], "ref": "ФНП «Правила безопасности в нефтяной и газовой промышленности» (Приказ Ростехнадзора от 15.12.2020 № 534): ПДК H2S в смеси с углеводородами — 3 мг/м³ (чистого — 10 мг/м³); сероводород тяжелее воздуха и быстро притупляет обонятельный нерв."}, {"id": 940, "block": "b1", "multi": false, "q": "Для чего устье бурящейся и ремонтируемой нефтяной или газовой скважины оборудуется противовыбросовым оборудованием (ПВО — превенторами)?", "opts": ["Для надежной герметизации устья скважины (как со спущенной колонной труб, так и при пустом стволе) в целях предупреждения открытых нефтегазовых фонтанов при газонефтеводопроявлениях (ГНВП)", "Для повышения скорости вращения бурового долота", "Для фильтрации глинистого бурового раствора от песка", "ПВО устанавливается только после ликвидации скважины"], "ans": [0], "ref": "ФНП «Правила безопасности в нефтяной и газовой промышленности» (Приказ Ростехнадзора № 534)."}, {"id": 941, "block": "b1", "multi": false, "q": "Какие специальные меры безопасности обязательны на химически опасных производственных объектах аммиачных холодильных установок (Б.1.6) и складах кислот/щелочей (Б.1.12) непосредственно вблизи рабочих зон?", "opts": ["Наличие аварийных фонтанчиков для промывки глаз и аварийных душей с подключением к хозяйственно-питьевому водопроводу, запаса нейтрализующих растворов, газоанализаторов аммиака, указателей направления ветра и аварийного комплекта изолирующих СИЗОД и защитных костюмов у входа в машинное отделение", "Хранение концентрированной серной кислоты в открытых алюминиевых ведрах в проходе", "При разбавлении серной кислоты воду тонкой струйкой льют прямо в концентрированную кислоту", "Аммиак не имеет запаха и не требует газоанализаторов"], "ans": [0], "ref": "ФНП «Правила безопасности химически опасных производственных объектов» (Приказ Ростехнадзора от 07.12.2020 № 500 / № 533): правило разбавления кислот — КИСЛОТУ льют в ВОДУ тонкой струей при перемешивании, а не наоборот!"}, {"id": 942, "block": "b1", "multi": false, "q": "Какое фундаментальное правило безопасности действует при приготовлении растворов неорганических кислот (например, серной кислоты) из концентрированной кислоты и воды?", "opts": ["Необходимо медленно вливать тонкой струей КИСЛОТУ в ВОДУ при непрерывном перемешивании (вливать воду в концентрированную серную кислоту категорически запрещено из-за бурного вскипания и выброса брызг кислоты!)", "Необходимо быстро вылить ведро воды в бутыль с концентрированной серной кислотой", "Смешивать кислоту со щелочью в закрытой стеклянной колбе под давлением", "Порядок смешивания кислоты и воды не влияет на тепловыделение"], "ans": [0], "ref": "ФНП «Правила безопасности химически опасных производственных объектов» (Приказ Ростехнадзора № 500 / ХОПО кислот и щелочей Б.1.12)."}, {"id": 943, "block": "b1", "multi": false, "q": "Как оформляется передача технологического оборудования или объекта ОПО в плановый ремонт подрядной ремонтной организации согласно разделу IV ФНП № 528?", "opts": ["Оборудование подготавливается эксплуатирующим персоналом (освобождается от продукта, пропаривается/промывается, продувается, отключается заглушками и обесточивается с разбором схемы и вывешиванием плакатов), после чего передается по акту сдачи оборудования в ремонт и оформляется наряд-допуск на проведение ремонтных работ", "Подрядная бригада сама перекрывает любые действующие задвижки цеха без участия технологического персонала", "Акт сдачи оборудования в ремонт оформляется только после пуска установки", "Достаточно пропуска на территорию предприятия для сварщиков подрядчика"], "ans": [0], "ref": "Раздел IV «Требования безопасности к ведению ремонтных работ» ФНП № 528."}, {"id": 944, "block": "b1", "multi": false, "q": "Разрешается ли совмещать в одном пространстве и в одно время проведение газоопасных работ (разгерметизацию аппаратов/трубопроводов с ЛВЖ и горючими газами) и огневых работ?", "opts": ["В помещениях и на наружных установках в зоне проведения огневых работ одновременное проведение газоопасных работ (вскрытие люков, дренирование ЛВЖ, разборка фланцев действующих линий) ЗАПРЕЩАЕТСЯ; при необходимости выполнения обоих видов работ в рамках ремонта оформляются отдельные наряды-допуски со строгим разнесением по времени/этапам и мерам безопасности", "Разрешается одновременно сливать бензин на пол и вести электросварку на соседнем фланце по одному общему наряду", "Один наряд-допуск на ремонт заменяет и огневой, и газоопасный наряды без согласования с ПАСС(Ф) и пожарной охраной", "Совмещение разрешается в ночную смену"], "ans": [0], "ref": "Пп. 21, 78 и 85 ФНП № 528."}, {"id": 945, "block": "b1", "multi": false, "q": "Какая обязательная документация прикладывается к наряду-допуску на выполнение огневых работ на действующем взрывопожароопасном объекте (п. 76 ФНП № 528)?", "opts": ["Схема места проведения огневых работ с указанием границ опасной зоны, мест установки заглушек и мест отбора проб воздушной среды, подписанная руководителем структурного подразделения (или лицом, его замещающим)", "Копия устава юридического лица на 40 листах", "Справка о средней заработной плате сварщика", "Никакие схемы к огневому наряду-допуску не прикладываются"], "ans": [0], "ref": "П. 76 ФНП № 528: обязательное приложение схемы места проведения огневых работ."}, {"id": 946, "block": "b1", "multi": false, "q": "Чем разрешается продувать технологические аппараты и трубопроводы с горючими и взрывоопасными парами/газами перед пуском в них воздуха или перед вскрытием люков для ремонта?", "opts": ["Инертным газом (азотом, диоксидом углерода) или водяным паром до вытеснения углеводородов и достижения безопасной остаточной концентрации, и только после этого — чистым воздухом до доведения содержания кислорода до ≥ 20%", "Сжатым воздухом под давлением 1,0 МПа прямо в парогазовую углеводородную среду без предварительной флегматизации", "Техническим кислородом из рампы", "Природным топливным газом"], "ans": [0], "ref": "ФНП № 500 и ФНП № 528: обязательная предварительная продувка инертным газом / пропарка во избежание образования взрывоопасной газовоздушной смеси внутри аппарата."}, {"id": 947, "block": "b1", "multi": false, "q": "Какой документ определяет параметры, нормы технологического режима, допустимые пределы безопасности, перечень блокировок и сигнализаций на химическом и нефтехимическом ОПО?", "opts": ["Технологический регламент на производство продукции, утвержденный эксплуатирующей организацией", "Правила внутреннего трудового распорядка", "Положение о премировании сменного персонала", "Паспорт отходов I–IV класса опасности"], "ans": [0], "ref": "Раздел XII ФНП «Общие правила взрывобезопасности...» (Приказ Ростехнадзора № 500): ведение технологических процессов осуществляется строго по утвержденным технологическим регламентам."}, {"id": 948, "block": "b1", "multi": false, "q": "Какова область аттестации Ростехнадзора по Приказу № 285 для ИТР, организующих и контролирующих газоопасные, огневые и ремонтные работы на опасных производственных объектах?", "opts": ["Шифр Б.1.11 — «Безопасное ведение газоопасных, огневых и ремонтных работ»", "Шифр Б.9.1 — «Эксплуатация эскалаторов в метрополитенах»", "Шифр Б.6.1 — «Маркшейдерское обеспечение»", "Шифр В.2 — «Гидротехнические сооружения»"], "ans": [0], "ref": "П. 12 Перечня областей аттестации, утв. Приказом Ростехнадзора от 09.08.2023 № 285 (область Б.1.11)."}, {"id": 949, "block": "b1", "multi": false, "q": "Какие требования предъявляются к взрывозащищенному электрооборудованию, применяемому во взрывоопасных зонах ОПО химической и нефтегазовой промышленности?", "opts": ["Оно должно соответствовать ТР ТС 012/2011, иметь маркировку взрывозащиты (Ex), соответствующую классу взрывоопасной зоны, категории (IIA, IIB, IIC) и температурному классу (T1–T6) взрывоопасной смеси; эксплуатация со снятыми болтами оболочки, поврежденными кабельными вводами или разбитыми колпаками светильников категорически запрещена", "Разрешается применять обычные офисные светильники IP20, обмотанные скотчем", "Температурный класс T1 является самым безопасным для сероуглерода (T6)", "Допускается оставлять незаглушенными свободные кабельные вводы взрывонепроницаемой оболочки Ex d"], "ans": [0], "ref": "ТР ТС 012/2011 «О безопасности оборудования для работы во взрывоопасных средах» и ФНП № 500."}, {"id": 950, "block": "b1", "multi": false, "q": "Разрешается ли в темное время суток проводить огневые работы на взрывопожароопасном объекте при возникновении аварии или неотложной ситуации?", "opts": ["Плановые огневые работы проводятся в дневное время; в темное время суток допускается проведение работ по ликвидации аварий (в соответствии с ПМЛА/ПЛАРН), а также неотложных огневых работ — только по письменному разрешению лица, утвердившего наряд-допуск, в присутствии представителей пожарной охраны / ПАСС(Ф) и с выполнением дополнительных мер безопасности (взрывозащищенное основное и аварийное освещение)", "В темное время суток запрещена даже ликвидация аварий до рассвета", "Любые плановые огневые работы проводятся ночью без письменных разрешений", "Освещение места сварки осуществляется открытыми факелами, смоченными керосином"], "ans": [0], "ref": "Пп. 74–75 ФНП № 528."}];
+
+let isPro = false;
+let activeKey = "";
+let wrongIds = [];
+let seenIds = [];
+let lastExamReport = null;
+
+function loadState() {
+  try {
+    const urlParams = new URLSearchParams(window.location.search);
+    const urlPro = urlParams.get("pro");
+    if (urlPro) {
+      const v = verifyProKey(urlPro);
+      if (v) localStorage.setItem("rudikov_prombez_pro_key", v);
+    }
+    const saved = localStorage.getItem("rudikov_prombez_pro_key")
+      || localStorage.getItem("rudikov_eisot_pro_key")
+      || localStorage.getItem("rudikov_hse_pro_key")
+      || "";
+    const valid = verifyProKey(saved);
+    if (valid) { isPro = true; activeKey = valid; }
+    wrongIds = JSON.parse(localStorage.getItem("rudikov_prombez_wrong") || "[]");
+    seenIds = JSON.parse(localStorage.getItem("rudikov_prombez_seen") || "[]");
+    lastExamReport = JSON.parse(localStorage.getItem("rudikov_prombez_last_report") || "null");
+  } catch (e) {}
+}
+
+function saveProgress() {
+  try {
+    localStorage.setItem("rudikov_prombez_wrong", JSON.stringify(wrongIds));
+    localStorage.setItem("rudikov_prombez_seen", JSON.stringify(seenIds));
+  } catch (e) {}
+}
+
+function escapeHtml(s) {
+  return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+}
+
+function shuffleArray(arr, seedMode) {
+  const a = arr.slice();
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = seedMode ? ((i * 7 + 3) % (i + 1)) : Math.floor(Math.random() * (i + 1));
+    const t = a[i]; a[i] = a[j]; a[j] = t;
+  }
+  return a;
+}
+
+function prepareQuestionInstance(q, deterministic) {
+  const indices = q.opts.map((_, idx) => idx);
+  const shuf = deterministic
+    ? indices.slice().sort((a, b) => ((a * 13 + q.id * 7) % 19) - ((b * 13 + q.id * 7) % 19))
+    : shuffleArray(indices, false);
+  return {
+    id: q.id,
+    block: q.block,
+    multi: q.multi,
+    q: q.q,
+    ref: q.ref,
+    opts: shuf.map(origIdx => q.opts[origIdx]),
+    ans: shuf.reduce((acc, origIdx, dispIdx) => {
+      if (q.ans.indexOf(origIdx) !== -1) acc.push(dispIdx);
+      return acc;
+    }, [])
+  };
+}
+
+function arraysEqualSorted(a, b) {
+  if (a.length !== b.length) return false;
+  const sa = a.slice().sort((x,y)=>x-y);
+  const sb = b.slice().sort((x,y)=>x-y);
+  for (let i = 0; i < sa.length; i++) if (sa[i] !== sb[i]) return false;
+  return true;
+}
+
+function updateProUI() {
+  const btn = document.getElementById("topProBtn");
+  if (isPro) {
+    btn.textContent = "✓ PRO АКТИВЕН (" + activeKey + ")";
+    btn.classList.add("unlocked");
+  } else {
+    btn.textContent = "⚡ Демо · Открыть PRO";
+    btn.classList.remove("unlocked");
+  }
+  const rPay = window.RUDIKOV_PAY || {};
+  const cUrl = rPay.course || PAYMENT_URL || "";
+  const bUrl = rPay.bundle || "";
+  if (cUrl || bUrl) {
+    document.getElementById("directPayWrap").style.display = "flex";
+    if (cUrl) { const cb = document.getElementById("directPayCourseBtn"); cb.style.display = "inline-flex"; cb.href = cUrl; }
+    if (bUrl) { const bb = document.getElementById("directPayBundleBtn"); bb.style.display = "inline-flex"; bb.href = bUrl; }
+  }
+  renderExamLobby();
+  renderTrainChips();
+  renderCertStatus();
+}
+
+function switchTab(tab) {
+  ["exam", "train", "search", "cert"].forEach(t => {
+    document.getElementById("tab" + t.charAt(0).toUpperCase() + t.slice(1)).style.display = (t === tab) ? "block" : "none";
+    const d = document.getElementById("dtab-" + t); if (d) d.classList.toggle("active", t === tab);
+    const m = document.getElementById("mtab-" + t); if (m) m.classList.toggle("active", t === tab);
+  });
+  if (tab === "train") renderTrainCard();
+  if (tab === "search") renderSearch();
+  if (tab === "cert") renderCertStatus();
+}
+
+/* ==================== EXAM ENGINE (20 Q / 20 MIN / >= 18 PASS) ==================== */
+let examState = null;
+let examInterval = null;
+
+function renderExamLobby() {
+  const grid = document.getElementById("examProgGrid");
+  grid.innerHTML = PROGRAMS.map(p => {
+    const count = p.id === "mix" ? QUESTIONS.length : QUESTIONS.filter(q => q.block === p.id).length;
+    const freeAvail = isPro || p.demoFree;
+    const badge = isPro
+      ? '<span class="prog-tag tag-free">✓ PRO открыт · Случайная выборка</span>'
+      : (p.demoFree
+          ? '<span class="prog-tag tag-free">✓ Бесплатно в Демо (20 вопр. / 20 мин)</span>'
+          : '<span class="prog-tag tag-pro">🔒 Спецобласть по PRO-ключу</span>');
+    const btnTxt = freeAvail
+      ? "▶ Сдать экзамен ЕПТ (20 вопр. / 20 мин)"
+      : "🔑 Открыть область по PRO-ключу";
+    const btnCls = freeAvail ? "btn-primary" : "btn-outline";
+    return `<div class="prog-card">
+      <div>
+        ${badge}
+        <h3>${escapeHtml(p.code)} — ${escapeHtml(p.name)}</h3>
+        <p>${escapeHtml(p.desc)} <br><b style="color:#334155;">Вопросов в базе области: ${count}</b></p>
+      </div>
+      <button type="button" class="btn ${btnCls}" style="width:100%;" onclick="startExam('${p.id}')">${btnTxt}</button>
+    </div>`;
+  }).join("");
+}
+
+function startExam(progId) {
+  const p = PROGRAMS.find(x => x.id === progId);
+  if (!p) return;
+  if (!isPro && !p.demoFree) {
+    openProModal();
+    return;
+  }
+
+  let pool = [];
+  if (progId === "mix") {
+    ["a1", "b9", "b8", "b7", "b1"].forEach(bid => {
+      const sub = QUESTIONS.filter(q => q.block === bid);
+      pool = pool.concat(isPro ? shuffleArray(sub, false).slice(0, 4) : sub.slice(0, 4));
+    });
+    if (isPro) pool = shuffleArray(pool, false);
+  } else {
+    const sub = QUESTIONS.filter(q => q.block === progId);
+    pool = (isPro ? shuffleArray(sub, false) : sub.slice()).slice(0, 20);
+  }
+
+  const items = pool.map(q => prepareQuestionInstance(q, !isPro));
+  examState = {
+    progId: progId,
+    title: p.code + " — " + p.name,
+    items: items,
+    answers: items.map(() => []),
+    flags: items.map(() => false),
+    cur: 0,
+    totalSec: 1200,
+    secLeft: 1200
+  };
+
+  document.getElementById("examLobby").style.display = "none";
+  document.getElementById("examResult").style.display = "none";
+  document.getElementById("examRunner").style.display = "block";
+  document.getElementById("examProgTitle").textContent = examState.title;
+
+  clearInterval(examInterval);
+  updateTimerDisplay();
+  examInterval = setInterval(() => {
+    examState.secLeft--;
+    updateTimerDisplay();
+    if (examState.secLeft <= 0) finishExam(true);
+  }, 1000);
+
+  renderExamStep();
+}
+
+function updateTimerDisplay() {
+  if (!examState) return;
+  const m = Math.floor(Math.max(0, examState.secLeft) / 60);
+  const s = Math.max(0, examState.secLeft) % 60;
+  const el = document.getElementById("examTimer");
+  el.textContent = (m < 10 ? "0" : "") + m + ":" + (s < 10 ? "0" : "") + s;
+  el.classList.toggle("warn", examState.secLeft < 180);
+}
+
+function renderExamStep() {
+  const st = examState;
+  const item = st.items[st.cur];
+  const ans = st.answers[st.cur];
+  const answeredCount = st.answers.filter(a => a.length > 0).length;
+
+  document.getElementById("examProgressTxt").textContent =
+    `Вопрос ${st.cur + 1} из ${st.items.length} · Отвечено: ${answeredCount}/${st.items.length} (нужно ≥ 18/20)`;
+
+  document.getElementById("examMatrix").innerHTML = st.items.map((_, idx) => {
+    const cls = ["q-num"];
+    if (st.answers[idx].length > 0) cls.push("answered");
+    if (st.flags[idx]) cls.push("flagged");
+    if (idx === st.cur) cls.push("current");
+    return `<button type="button" class="${cls.join(" ")}" onclick="jumpExam(${idx})">${idx + 1}</button>`;
+  }).join("");
+
+  const typeHtml = item.multi
+    ? `<div class="q-type-pill q-type-multi">☑ Несколько верных ответов — отметьте ВСЕ подходящие варианты</div>`
+    : `<div class="q-type-pill q-type-single">◉ Один верный ответ</div>`;
+
+  const optsHtml = item.opts.map((optTxt, idx) => {
+    const sel = ans.indexOf(idx) !== -1;
+    return `<div class="opt-row ${sel ? "selected" : ""}" onclick="toggleExamOpt(${idx})">
+      <div class="opt-marker ${item.multi ? "box" : ""}">${sel ? "✓" : ""}</div>
+      <div>${escapeHtml(optTxt)}</div>
+    </div>`;
+  }).join("");
+
+  document.getElementById("examQuestionBox").innerHTML =
+    typeHtml + `<div class="q-text">${st.cur + 1}. ${escapeHtml(item.q)}</div><div class="opt-list">${optsHtml}</div>`;
+
+  document.getElementById("flagBtn").textContent = st.flags[st.cur] ? "⚑ Снять метку" : "⚑ На проверку";
+  document.getElementById("nextExamBtn").textContent =
+    (st.cur === st.items.length - 1) ? "Завершить экзамен ЕПТ ✓" : "Сохранить и далее →";
+}
+
+function toggleExamOpt(optIdx) {
+  const st = examState;
+  const item = st.items[st.cur];
+  let curAns = st.answers[st.cur].slice();
+  if (item.multi) {
+    const pos = curAns.indexOf(optIdx);
+    if (pos === -1) curAns.push(optIdx); else curAns.splice(pos, 1);
+  } else {
+    curAns = [optIdx];
+  }
+  st.answers[st.cur] = curAns;
+  renderExamStep();
+}
+
+function toggleFlag() {
+  examState.flags[examState.cur] = !examState.flags[examState.cur];
+  renderExamStep();
+}
+
+function jumpExam(idx) { examState.cur = idx; renderExamStep(); }
+
+function stepExam(delta) {
+  const next = examState.cur + delta;
+  if (next < 0) return;
+  if (next >= examState.items.length) { finishExam(false); return; }
+  examState.cur = next;
+  renderExamStep();
+}
+
+function finishExam(byTimeout) {
+  if (!examState) return;
+  const unanswered = examState.answers.filter(a => a.length === 0).length;
+  if (!byTimeout && unanswered > 0) {
+    if (!confirm(`Неотвеченных вопросов: ${unanswered} шт. Завершить тестирование сейчас?`)) return;
+  }
+  clearInterval(examInterval);
+
+  let correctCount = 0;
+  const details = examState.items.map((item, idx) => {
+    const userAns = examState.answers[idx];
+    const ok = arraysEqualSorted(userAns, item.ans);
+    if (ok) {
+      correctCount++;
+      wrongIds = wrongIds.filter(x => x !== item.id);
+    } else {
+      if (wrongIds.indexOf(item.id) === -1) wrongIds.push(item.id);
+    }
+    if (seenIds.indexOf(item.id) === -1) seenIds.push(item.id);
+    return { num: idx + 1, item: item, userAns: userAns, ok: ok };
+  });
+  saveProgress();
+
+  const total = examState.items.length;
+  const pct = Math.round((correctCount / total) * 100);
+  const passed = correctCount >= 18;
+  const spentSec = Math.max(1, examState.totalSec - examState.secLeft);
+  const spentMin = Math.floor(spentSec / 60) + " мин " + (spentSec % 60) + " сек";
+  const nowStr = new Date().toLocaleString("ru-RU");
+
+  lastExamReport = {
+    date: nowStr,
+    program: examState.title,
+    total: total,
+    correct: correctCount,
+    pct: pct,
+    passed: passed,
+    spent: spentMin,
+    summaryRows: details.map(d => ({ num: d.num, id: d.item.id, block: d.item.block.toUpperCase(), ok: d.ok }))
+  };
+  try { localStorage.setItem("rudikov_prombez_last_report", JSON.stringify(lastExamReport)); } catch (e) {}
+
+  document.getElementById("examRunner").style.display = "none";
+  const resEl = document.getElementById("examResult");
+  resEl.style.display = "block";
+
+  const bannerBg = passed ? "linear-gradient(135deg,#065f46,#059669)" : "linear-gradient(135deg,#991b1b,#dc2626)";
+  const verdict = passed
+    ? "АТТЕСТАЦИЯ ПРОЙДЕНА (УДОВЛЕТВОРИТЕЛЬНО)"
+    : "АТТЕСТАЦИЯ НЕ ПРОЙДЕНА (ДОПУЩЕНО БОЛЕЕ 2 ОШИБОК)";
+
+  const reviewHtml = details.map(d => {
+    const optsRev = d.item.opts.map((o, oi) => {
+      const isRight = d.item.ans.indexOf(oi) !== -1;
+      const isPicked = d.userAns.indexOf(oi) !== -1;
+      let cls = "opt-row";
+      let mark = "";
+      if (isRight) { cls += " correct"; mark = "✓"; }
+      else if (isPicked && !isRight) { cls += " wrong"; mark = "✕"; }
+      return `<div class="${cls}" style="cursor:default;"><div class="opt-marker">${mark}</div><div>${escapeHtml(o)}</div></div>`;
+    }).join("");
+    return `<div class="card" style="border-left:5px solid ${d.ok ? '#059669' : '#dc2626'};">
+      <div style="font-size:12px;font-weight:800;color:${d.ok ? '#059669' : '#dc2626'};margin-bottom:6px;">
+        Вопрос № ${d.num} · ${d.ok ? '✓ ВЕРНО' : '✕ ОШИБКА'}
+      </div>
+      <div class="q-text" style="font-size:15.5px;">${escapeHtml(d.item.q)}</div>
+      <div class="opt-list">${optsRev}</div>
+      <div class="npa-box"><b>Нормативное обоснование (ФНП / 116-ФЗ):</b> ${escapeHtml(d.item.ref)}</div>
+    </div>`;
+  }).join("");
+
+  resEl.innerHTML = `
+    <div style="background:${bannerBg};color:#fff;border-radius:16px;padding:24px;margin-bottom:16px;">
+      <div style="font-size:12px;font-weight:800;text-transform:uppercase;opacity:0.9;">${escapeHtml(examState.title)} · ${nowStr}</div>
+      <h2 style="margin:6px 0 8px;font-size:24px;">${verdict} — ${correctCount} из ${total} (${pct}%)</h2>
+      <div style="font-size:14px;opacity:0.95;margin-bottom:16px;">Затрачено времени: <b>${spentMin}</b> · Норма ЕПТ Ростехнадзора (п. 41 ПП РФ № 13): минимум 18 из 20 верных ответов (90%)</div>
+      <div style="display:flex;flex-wrap:wrap;gap:10px;">
+        <button type="button" class="btn" style="background:#fff;color:#0f172a;" onclick="switchTab('cert')">🖨 Распечатать Ведомость А4 (PDF)</button>
+        <button type="button" class="btn" style="background:rgba(255,255,255,0.18);color:#fff;border:1px solid rgba(255,255,255,0.35);" onclick="backToLobby()">← Выбрать другую область</button>
+        ${!isPro ? `<button type="button" class="btn btn-amber" onclick="openProModal()">🔓 Открыть все области Б и случайные билеты (PRO)</button>` : `<button type="button" class="btn btn-amber" onclick="startExam('${examState.progId}')">🔄 Новый случайный билет ЕПТ</button>`}
+      </div>
+    </div>
+    <h3 style="margin:18px 0 10px;color:var(--navy);">Постатейный разбор билета со ссылками на ФНП и 116-ФЗ:</h3>
+    ${reviewHtml}
+  `;
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+function backToLobby() {
+  document.getElementById("examResult").style.display = "none";
+  document.getElementById("examRunner").style.display = "none";
+  document.getElementById("examLobby").style.display = "block";
+}
+
+/* ==================== TRAINING MODE ==================== */
+let trainBlock = "a1";
+let trainIdx = 0;
+let trainPicked = [];
+let trainChecked = false;
+let curTrainInst = null;
+
+function renderTrainChips() {
+  const bar = document.getElementById("trainBlockChips");
+  const tabs = [
+    { id: "a1",  lbl: "А.1 · Основы ПБ (30) ✓ Демо" },
+    { id: "b9",  lbl: isPro ? "Б.9.3/Б.9.4 · ПС и краны (30)" : "Б.9.3 · ПС и краны (10 Демо + PRO)" },
+    { id: "b8",  lbl: (isPro ? "" : "🔒 ") + "Б.8 · Давление, котлы, сосуды (30)" },
+    { id: "b7",  lbl: (isPro ? "" : "🔒 ") + "Б.7.1/Б.7.4 · Газ и СУГ (30)" },
+    { id: "b1",  lbl: (isPro ? "" : "🔒 ") + "Б.1.11/Б.1/Б.2 · Огневые, газоопасные, ХОПО (30)" },
+    { id: "err", lbl: `❌ Мои ошибки (${wrongIds.length})` }
+  ];
+  bar.innerHTML = tabs.map(t =>
+    `<button type="button" class="chip ${trainBlock === t.id ? 'active' : ''}" onclick="selectTrainBlock('${t.id}')">${escapeHtml(t.lbl)}</button>`
+  ).join("");
+  document.getElementById("trainStatsLbl").textContent = `Пройдено вопросов: ${seenIds.length} / ${QUESTIONS.length}`;
+}
+
+function getTrainPool() {
+  if (trainBlock === "err") return QUESTIONS.filter(q => wrongIds.indexOf(q.id) !== -1);
+  const sub = QUESTIONS.filter(q => q.block === trainBlock);
+  if (isPro || trainBlock === "a1") return sub;
+  if (trainBlock === "b9") return sub.slice(0, 10);
+  return [];
+}
+
+function selectTrainBlock(bid) {
+  if (!isPro && ["b8", "b7", "b1"].indexOf(bid) !== -1) {
+    openProModal();
+    return;
+  }
+  trainBlock = bid;
+  trainIdx = 0;
+  trainPicked = [];
+  trainChecked = false;
+  curTrainInst = null;
+  renderTrainChips();
+  renderTrainCard();
+}
+
+function renderTrainCard() {
+  renderTrainChips();
+  const wrap = document.getElementById("trainCardWrap");
+  const pool = getTrainPool();
+  if (pool.length === 0) {
+    wrap.innerHTML = `<div style="padding:24px;text-align:center;color:var(--muted);">
+      ${trainBlock === "err" ? "У вас пока нет вопросов с ошибками — отличный результат!" : "Эта специальная область аттестации доступна по PRO-ключу."}
+    </div>`;
+    return;
+  }
+  if (trainIdx >= pool.length) trainIdx = 0;
+  const rawQ = pool[trainIdx];
+  if (!curTrainInst || curTrainInst.id !== rawQ.id) {
+    curTrainInst = prepareQuestionInstance(rawQ, true);
+    trainPicked = [];
+    trainChecked = false;
+  }
+
+  const item = curTrainInst;
+  const isOk = trainChecked && arraysEqualSorted(trainPicked, item.ans);
+
+  const optsHtml = item.opts.map((optTxt, idx) => {
+    let cls = "opt-row";
+    let mark = "";
+    if (!trainChecked) {
+      if (trainPicked.indexOf(idx) !== -1) { cls += " selected"; mark = "✓"; }
+    } else {
+      if (item.ans.indexOf(idx) !== -1) { cls += " correct"; mark = "✓"; }
+      else if (trainPicked.indexOf(idx) !== -1) { cls += " wrong"; mark = "✕"; }
+    }
+    return `<div class="${cls}" onclick="toggleTrainOpt(${idx})">
+      <div class="opt-marker ${item.multi ? 'box' : ''}">${mark}</div>
+      <div>${escapeHtml(optTxt)}</div>
+    </div>`;
+  }).join("");
+
+  const npaHtml = trainChecked
+    ? `<div class="npa-box ${isOk ? '' : 'err'}">
+         <b>${isOk ? '✓ Верно!' : '✕ Обратите внимание на правильный ответ!'} Нормативное обоснование:</b><br>
+         ${escapeHtml(item.ref)}
+       </div>`
+    : "";
+
+  wrap.innerHTML = `
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;font-size:12.5px;color:var(--muted);font-weight:700;">
+      <span>Вопрос ${trainIdx + 1} из ${pool.length} (ID #${item.id})</span>
+      <span>${item.multi ? '☑ Множественный выбор' : '◉ Одиночный выбор'}</span>
+    </div>
+    <div class="q-text">${escapeHtml(item.q)}</div>
+    <div class="opt-list">${optsHtml}</div>
+    ${npaHtml}
+    <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-top:14px;">
+      <button type="button" class="btn btn-outline" onclick="stepTrain(-1)">← Предыдущий</button>
+      <div style="display:flex;gap:8px;">
+        ${!trainChecked ? `<button type="button" class="btn btn-primary" onclick="checkTrain()">Проверить ответ</button>` : `<button type="button" class="btn btn-green" onclick="stepTrain(1)">Следующий вопрос →</button>`}
+      </div>
+    </div>
+  `;
+}
+
+function toggleTrainOpt(idx) {
+  if (trainChecked) return;
+  if (curTrainInst.multi) {
+    const p = trainPicked.indexOf(idx);
+    if (p === -1) trainPicked.push(idx); else trainPicked.splice(p, 1);
+  } else {
+    trainPicked = [idx];
+    checkTrain();
+    return;
+  }
+  renderTrainCard();
+}
+
+function checkTrain() {
+  if (trainPicked.length === 0) return;
+  trainChecked = true;
+  const ok = arraysEqualSorted(trainPicked, curTrainInst.ans);
+  if (ok) wrongIds = wrongIds.filter(x => x !== curTrainInst.id);
+  else if (wrongIds.indexOf(curTrainInst.id) === -1) wrongIds.push(curTrainInst.id);
+  if (seenIds.indexOf(curTrainInst.id) === -1) seenIds.push(curTrainInst.id);
+  saveProgress();
+  renderTrainCard();
+}
+
+function stepTrain(delta) {
+  const pool = getTrainPool();
+  if (!pool.length) return;
+  trainIdx = (trainIdx + delta + pool.length) % pool.length;
+  curTrainInst = null;
+  renderTrainCard();
+}
+
+/* ==================== SMART CHEAT SHEET ==================== */
+function quickSearch(term) {
+  document.getElementById("searchInput").value = term;
+  renderSearch();
+}
+
+function renderSearch() {
+  const qStr = (document.getElementById("searchInput").value || "").trim().toLowerCase();
+  const box = document.getElementById("searchResults");
+  const matched = !qStr
+    ? QUESTIONS.slice(0, isPro ? 20 : 4)
+    : QUESTIONS.filter(q =>
+        q.q.toLowerCase().indexOf(qStr) !== -1 ||
+        q.ref.toLowerCase().indexOf(qStr) !== -1 ||
+        q.opts.some(o => o.toLowerCase().indexOf(qStr) !== -1)
+      );
+
+  if (matched.length === 0) {
+    box.innerHTML = `<div style="padding:18px;color:var(--muted);text-align:center;">По запросу «${escapeHtml(qStr)}» совпадений не найдено. Попробуйте ввести корень слова (например: <i>ПМЛА, декларац, кран, строп, манометр, баллон, одорант, заглушк</i>).</div>`;
+    return;
+  }
+
+  const limit = isPro ? matched.length : Math.min(4, matched.length);
+  const shown = matched.slice(0, limit);
+  const areaLabels = { a1: "А.1 · Основы ПБ", b9: "Б.9.3/Б.9.4 · ПС", b8: "Б.8 · Давление", b7: "Б.7 · Газ и СУГ", b1: "Б.1.11/Б.1/Б.2 · Огневые/Газоопасные/ХОПО" };
+
+  const cardsHtml = shown.map(q => {
+    const rightList = q.ans.map(ai => `<li style="margin-bottom:4px;color:#065f46;font-weight:700;">✓ ${escapeHtml(q.opts[ai])}</li>`).join("");
+    return `<div style="border:1px solid #cbd5e1;border-radius:12px;padding:14px 16px;margin-bottom:10px;background:#fff;">
+      <div style="font-size:11.5px;font-weight:800;color:#0f766e;text-transform:uppercase;margin-bottom:4px;">🏭 ${escapeHtml(areaLabels[q.block] || q.block)} · Вопрос #${q.id}</div>
+      <div style="font-size:15px;font-weight:800;color:#0f172a;margin-bottom:8px;">${escapeHtml(q.q)}</div>
+      <ul style="list-style:none;padding:8px 12px;margin:0 0 8px;background:#ecfdf5;border-radius:9px;">${rightList}</ul>
+      <div style="font-size:12.8px;color:#475569;"><b>НПА:</b> ${escapeHtml(q.ref)}</div>
+    </div>`;
+  }).join("");
+
+  const lockBanner = (!isPro && matched.length > limit)
+    ? `<div style="padding:16px;border-radius:12px;background:linear-gradient(135deg,#091526,#0f766e);color:#fff;text-align:center;">
+         <div style="font-size:15px;font-weight:800;margin-bottom:6px;">Найдено ещё ${matched.length - limit} вопросов по вашему запросу!</div>
+         <div style="font-size:13px;color:#cbd5e1;margin-bottom:10px;">Активируйте PRO-ключ, чтобы пользоваться умной шпаргалкой без ограничений по всем областям А.1 и Б.</div>
+         <button type="button" class="btn btn-amber" onclick="openProModal()">🔓 Открыть полный поиск по PRO-ключу</button>
+       </div>`
+    : `<div style="font-size:12.5px;color:var(--muted);text-align:right;">Показано вопросов: ${shown.length} из ${matched.length}</div>`;
+
+  box.innerHTML = cardsHtml + lockBanner;
+}
+
+/* ==================== PRINTABLE PROTOCOL (A4) ==================== */
+function renderCertStatus() {
+  const box = document.getElementById("certStatusBox");
+  if (!lastExamReport) {
+    box.innerHTML = `⚠️ Завершите экзаменационный билет во вкладке <b>«Экзамен ЕПТ (20 мин)»</b>, чтобы его результат автоматически подставился в печатную ведомость А4.`;
+  } else {
+    const r = lastExamReport;
+    box.innerHTML = `Последний зафиксированный экзамен: <b>${escapeHtml(r.program)}</b> от ${escapeHtml(r.date)} — <b style="color:${r.passed ? '#059669' : '#dc2626'};">${r.passed ? 'СДАНО (≥ 18/20)' : 'НЕ СДАНО (< 18/20)'} (${r.correct} из ${r.total}, ${r.pct}%)</b>, время: ${escapeHtml(r.spent)}.`;
+  }
+}
+
+function printProtocol() {
+  if (!isPro) { openProModal(); return; }
+  if (!lastExamReport) {
+    alert("Сначала сдайте экзаменационный билет во вкладке «Экзамен ЕПТ (20 мин)»!");
+    switchTab("exam");
+    return;
+  }
+  const fio = (document.getElementById("certFio").value || "").trim() || "________________________________________";
+  const role = (document.getElementById("certRole").value || "").trim() || "________________________________________";
+  const org = (document.getElementById("certOrg").value || "").trim() || "________________________________________";
+  const r = lastExamReport;
+
+  const cells = r.summaryRows.map(row =>
+    `<td style="text-align:center;font-size:9.5pt;padding:3px;"><b>${row.num}</b><br>${row.ok ? 'Верно' : 'Ошиб.'}</td>`
+  );
+  const row1 = cells.slice(0, 10).join("");
+  const row2 = cells.slice(10, 20).join("");
+
+  document.getElementById("printArea").innerHTML = `
+    <div style="text-align:center;border-bottom:2px solid #000;padding-bottom:8px;margin-bottom:12px;">
+      <div style="font-size:10pt;text-transform:uppercase;">Цифровая платформа промышленной безопасности и охраны труда · https://rudikov-hse.ru/</div>
+      <h1 style="font-size:13.5pt;margin:6px 0 2px;text-transform:uppercase;">КОНТРОЛЬНАЯ ВЕДОМОСТЬ ПРЕДАТТЕСТАЦИОННОЙ ПОДГОТОВКИ</h1>
+      <div style="font-size:10pt;">(подготовка к компьютерному тестированию в ЕПТ Ростехнадзора по промышленной безопасности · ст. 14.1 ФЗ № 116-ФЗ, ПП РФ № 13, Приказ РТН № 285)</div>
+    </div>
+
+    <table class="pr-table">
+      <tr><th style="width:34%;">Дата и время тестирования:</th><td>${escapeHtml(r.date)} (затрачено времени: ${escapeHtml(r.spent)})</td></tr>
+      <tr><th>ФИО аттестуемого специалиста:</th><td><b>${escapeHtml(fio)}</b></td></tr>
+      <tr><th>Должность и области аттестации:</th><td>${escapeHtml(role)}</td></tr>
+      <tr><th>Организация / подразделение:</th><td>${escapeHtml(org)}</td></tr>
+      <tr><th>Проверенная область аттестации:</th><td>${escapeHtml(r.program)}</td></tr>
+      <tr><th>Результат тестирования:</th><td><b>${r.correct} верных ответов из ${r.total} (${r.pct}%) — ${r.passed ? 'УДОВЛЕТВОРИТЕЛЬНО / ГОТОВ К АТТЕСТАЦИИ В ЕПТ (порог ≥ 18/20 выполнен)' : 'НЕУДОВЛЕТВОРИТЕЛЬНО (менее 18 из 20)'}</b></td></tr>
+      <tr><th>Код верификации PRO-доступа:</th><td>${escapeHtml(activeKey)}</td></tr>
+    </table>
+
+    <div style="font-size:10.5pt;font-weight:bold;margin:10px 0 4px;">Матрица ответов контрольного билета (№ 1–20):</div>
+    <table class="pr-table">
+      <tr>${row1}</tr>
+      <tr>${row2}</tr>
+    </table>
+
+    <p style="font-size:9.5pt;margin:10px 0 16px;text-align:justify;">
+      <i>Примечание: настоящая контрольная ведомость сформирована автоматически электронным тренажёром ИП Рудикова Н.Н. (ИНН 263119657674, ОГРНИП 326237500589229, https://rudikov-hse.ru/prombez.html) для внутреннего контроля готовности ИТР перед направлением на государственную аттестацию в ТАК Ростехнадзора либо аттестационную комиссию организации (АКО) на ЕПТ. Официальное подтверждение аттестации осуществляется записью в государственном реестре аттестованных лиц Ростехнадзора.</i>
+    </p>
+
+    <table style="width:100%;border-collapse:collapse;font-size:11pt;margin-top:18px;">
+      <tr>
+        <td style="width:50%;padding:8px 0;">Аттестуемый специалист:<br><br>_________________ / ${escapeHtml(fio)} /</td>
+        <td style="width:50%;padding:8px 0;">Ответственный за ПК / Служба ПБ:<br><br>_________________ / _______________________ /</td>
+      </tr>
+    </table>
+  `;
+  window.print();
+}
+
+function openProModal() { document.getElementById("proModal").classList.add("active"); }
+function closeProModal() { document.getElementById("proModal").classList.remove("active"); }
+
+function activateKey() {
+  const raw = document.getElementById("proKeyInp").value;
+  const msg = document.getElementById("keyMsg");
+  const valid = verifyProKey(raw);
+  msg.style.display = "block";
+  if (valid) {
+    isPro = true;
+    activeKey = valid;
+    try {
+      localStorage.setItem("rudikov_prombez_pro_key", valid);
+      localStorage.setItem("rudikov_eisot_pro_key", valid);
+    } catch (e) {}
+    msg.style.color = "#15803d";
+    msg.textContent = "✓ Ключ " + valid + " активирован! Все области А.1 и Б открыты.";
+    updateProUI();
+    setTimeout(closeProModal, 1100);
+  } else {
+    msg.style.color = "#dc2626";
+    msg.textContent = "✕ Ключ не распознан. Проверьте формат HSE-XXXX-XXXX.";
+  }
+}
+
+function sendOrder(ch) {
+  const cnt = (document.getElementById("orderContact").value || "").trim() || "укажу в чате";
+  const txt = "Здравствуйте, Николай!\nХочу получить PRO-доступ к Тренажёру Промышленной безопасности Ростехнадзора (rudikov-hse.ru/prombez.html).\nМой контакт / ИНН: " + cnt;
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(txt).catch(()=>{});
+  }
+  if (ch === "max") {
+    window.open(MAX_URL, "_blank", "noopener");
+  } else {
+    window.location.href = "mailto:" + EMAIL_FULL +
+      "?subject=" + encodeURIComponent("PRO-доступ к Тренажёру Промышленной безопасности РТН") +
+      "&body=" + encodeURIComponent(txt);
+  }
+}
+
+loadState();
+updateProUI();
+renderTrainCard();
+renderSearch();
+</script>
+</body>
+</html>

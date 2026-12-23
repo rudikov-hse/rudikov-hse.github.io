@@ -2,4 +2,6 @@ User-agent: *
 Allow: /
 Disallow: /oferta.html
 Disallow: /privacy.html
+Disallow: /dvrcot-ref-3874.pdf
+
 Sitemap: https://rudikov-hse.ru/sitemap.xml
